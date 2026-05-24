@@ -1,8 +1,11 @@
 
 import { StockQuote, CompanyFundamentals, OptionsChain, OptionContract, NewsItem, BacktestResult, EquityPoint, TradeLog, Greeks, WhisperData, WhisperSource, InsiderTradingSummary, EarningsEvent, DividendEvent, AnalystRecommendation, OptionsChainRow, ChainAggregateStats } from '../types';
+import { analyzeSentiment } from './sentimentAnalysisService';
 
 // NOTE: Keys are now securely stored in server/index.js
 // We fetch from our local backend proxy /api/...
+const STOCK_NEWS_CACHE_TTL_MS = 7 * 60 * 1000;
+const stockNewsCache = new Map<string, { data: NewsItem[]; expiresAt: number }>();
 
 const createBackendError = async (response: Response, fallback: string) => {
   let message = fallback;
@@ -140,32 +143,21 @@ export const fetchCompanyFundamentals = async (ticker: string): Promise<CompanyF
   }
 };
 
-// --- Sentiment Analysis Engine ---
-const analyzeSentiment = (text: string): { sentiment: 'Positive' | 'Negative' | 'Neutral', score: number } => {
-    const lowerText = text.toLowerCase();
-    
-    const positiveWords = ['beat', 'surge', 'jump', 'rise', 'gain', 'profit', 'upgrade', 'bull', 'growth', 'record', 'higher', 'strong', 'buy', 'outperform', 'deal', 'agreement', 'launch', 'approval'];
-    const negativeWords = ['miss', 'drop', 'plunge', 'fall', 'loss', 'decline', 'downgrade', 'bear', 'weak', 'risk', 'crash', 'concern', 'fail', 'lawsuit', 'investigation', 'sell', 'cut'];
-
-    let score = 0;
-    positiveWords.forEach(word => {
-        if (lowerText.includes(word)) score += 1;
-    });
-    negativeWords.forEach(word => {
-        if (lowerText.includes(word)) score -= 1;
-    });
-
-    const normalizedScore = Math.max(-1, Math.min(1, score / 3));
-
-    let sentiment: 'Positive' | 'Negative' | 'Neutral' = 'Neutral';
-    if (normalizedScore > 0.2) sentiment = 'Positive';
-    else if (normalizedScore < -0.2) sentiment = 'Negative';
-
-    return { sentiment, score: normalizedScore };
+export const clearStockNewsCache = (ticker?: string) => {
+    if (ticker) {
+        stockNewsCache.delete(ticker.toUpperCase());
+        return;
+    }
+    stockNewsCache.clear();
 };
 
-export const fetchStockNews = async (ticker: string): Promise<NewsItem[]> => {
+export const fetchStockNews = async (ticker: string, options: { forceRefresh?: boolean } = {}): Promise<NewsItem[]> => {
     const upperTicker = ticker.toUpperCase();
+    const cached = stockNewsCache.get(upperTicker);
+    if (!options.forceRefresh && cached && cached.expiresAt > Date.now()) {
+        return cached.data.map((item) => ({ ...item }));
+    }
+
     try {
         const response = await fetch(`/api/news/${upperTicker}`);
         if (!response.ok) throw await createBackendError(response, `Backend Error: ${response.status}`);
@@ -173,7 +165,7 @@ export const fetchStockNews = async (ticker: string): Promise<NewsItem[]> => {
         const data = await response.json();
         throwIfProviderStatus(data);
         
-        return data.map((item: any) => {
+        const newsItems = data.map((item: any) => {
             const { sentiment, score } = analyzeSentiment(item.title + ' ' + item.text);
             return {
                 title: item.title,
@@ -186,6 +178,11 @@ export const fetchStockNews = async (ticker: string): Promise<NewsItem[]> => {
                 sentimentScore: score
             };
         });
+        stockNewsCache.set(upperTicker, {
+            data: newsItems,
+            expiresAt: Date.now() + STOCK_NEWS_CACHE_TTL_MS,
+        });
+        return newsItems.map((item: NewsItem) => ({ ...item }));
     } catch (error) {
         if (shouldPropagateMarketDataStatus(error)) throw error;
 

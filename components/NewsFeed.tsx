@@ -2,12 +2,14 @@
 import React from 'react';
 import { NewsItem } from '../types';
 import { ExternalLink, TrendingUp, TrendingDown, Minus } from 'lucide-react';
+import { Language, t } from '../i18n';
 
 interface NewsFeedProps {
   news: NewsItem[];
+  language?: Language;
 }
 
-const NewsFeed: React.FC<NewsFeedProps> = ({ news }) => {
+const NewsFeed: React.FC<NewsFeedProps> = ({ news, language = 'en' }) => {
   if (!news || news.length === 0) return null;
 
   return (
@@ -18,9 +20,9 @@ const NewsFeed: React.FC<NewsFeedProps> = ({ news }) => {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
             </span>
-            Market Intelligence
-         </h3>
-         <span className="text-[10px] text-slate-500 uppercase tracking-wider font-semibold">Live Sentiment Feed</span>
+	            {t(language, 'news.marketIntelligence')}
+	         </h3>
+	         <span className="text-[10px] text-slate-500 uppercase tracking-wider font-semibold">{t(language, 'news.liveSentimentFeed')}</span>
       </div>
 
       <div className="divide-y divide-white/5">
@@ -49,7 +51,7 @@ const NewsFeed: React.FC<NewsFeedProps> = ({ news }) => {
                    <p className="text-xs text-slate-400 mt-2 line-clamp-2">{item.text}</p>
                 </div>
                 {item.image && (
-                   <img src={item.image} alt="news" className="w-16 h-16 object-cover rounded-lg opacity-80 group-hover:opacity-100 transition-opacity border border-white/5" />
+	                   <img src={item.image} alt={t(language, 'news.imageAlt')} className="w-16 h-16 object-cover rounded-lg opacity-80 group-hover:opacity-100 transition-opacity border border-white/5" />
                 )}
              </div>
              
@@ -69,7 +71,7 @@ const NewsFeed: React.FC<NewsFeedProps> = ({ news }) => {
                     ></div>
                 </div>
                 <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-[10px] text-indigo-400 hover:text-indigo-300 flex items-center gap-1">
-                   Read <ExternalLink className="w-3 h-3" />
+	                   {t(language, 'news.read')} <ExternalLink className="w-3 h-3" />
                 </a>
              </div>
           </div>

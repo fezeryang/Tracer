@@ -126,7 +126,7 @@ export const MessageList: React.FC<MessageListProps> = ({
             {/* Data Cards */}
             {msg.quote && <QuoteCard quote={msg.quote} />}
             {msg.fundamentals && <FundamentalsCard data={msg.fundamentals} />}
-            {msg.news && <NewsFeed news={msg.news} />}
+            {msg.news && <NewsFeed news={msg.news} language={language} />}
 
             {/* News Impact Analysis Card */}
             {msg.impactAnalysis && (

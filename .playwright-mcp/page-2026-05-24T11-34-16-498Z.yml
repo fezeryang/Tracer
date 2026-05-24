@@ -1,0 +1,218 @@
+- generic [ref=e26]:
+  - complementary [ref=e27]:
+    - generic [ref=e28]:
+      - generic [ref=e29]: "N"
+      - generic [ref=e30]:
+        - generic [ref=e31]: NUX
+        - generic [ref=e32]: AI Research Terminal
+    - navigation [ref=e33]:
+      - button "总览" [ref=e34] [cursor=pointer]:
+        - img [ref=e35]
+        - text: 总览
+      - button "智能报告" [ref=e40] [cursor=pointer]:
+        - img [ref=e41]
+        - text: 智能报告
+      - button "聊天分析" [ref=e44] [cursor=pointer]:
+        - img [ref=e45]
+        - text: 聊天分析
+      - button "期权链" [ref=e47] [cursor=pointer]:
+        - img [ref=e48]
+        - text: 期权链
+      - button "策略回测" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: 策略回测
+      - button "新闻影响" [ref=e57] [cursor=pointer]:
+        - img [ref=e58]
+        - text: 新闻影响
+      - button "宏观数据" [ref=e64] [cursor=pointer]:
+        - img [ref=e65]
+        - text: 宏观数据
+      - button "模拟交易" [ref=e68] [cursor=pointer]:
+        - img [ref=e69]
+        - text: 模拟交易
+      - button "时间机器" [ref=e73] [cursor=pointer]:
+        - img [ref=e74]
+        - text: 时间机器
+      - button "市场情绪" [ref=e77] [cursor=pointer]:
+        - img [ref=e78]
+        - text: 市场情绪
+      - button "学院" [ref=e83] [cursor=pointer]:
+        - img [ref=e84]
+        - text: 学院
+      - button "反馈" [ref=e87] [cursor=pointer]:
+        - img [ref=e88]
+        - text: 反馈
+      - button "管理后台" [ref=e90] [cursor=pointer]:
+        - img [ref=e91]
+        - text: 管理后台
+    - generic [ref=e94]:
+      - generic [ref=e95]: 风险概览
+      - generic [ref=e96]: "42"
+      - generic [ref=e97]: 中等
+  - generic [ref=e98]:
+    - generic [ref=e100]:
+      - generic [ref=e101]:
+        - generic [ref=e102]:
+          - img
+          - textbox "搜索资产、市场、报告..." [ref=e103]
+        - generic [ref=e104]:
+          - generic [ref=e107]:
+            - generic [ref=e108]: 市场已收盘
+            - generic [ref=e109]: "当前时间: 07:34:16 PM"
+          - button "English" [ref=e110] [cursor=pointer]:
+            - img [ref=e111]
+            - text: English
+          - button [ref=e116] [cursor=pointer]:
+            - img [ref=e117]
+          - button [ref=e120] [cursor=pointer]:
+            - img [ref=e121]
+          - button [ref=e124] [cursor=pointer]:
+            - img [ref=e125]
+      - generic [ref=e448]:
+        - generic [ref=e451]:
+          - generic [ref=e452]: NUX 智能金融研究终端
+          - heading "AI 聊天分析" [level=1] [ref=e453]
+          - paragraph [ref=e454]: 围绕行情、新闻、期权和策略进行交互式研究。
+        - generic [ref=e455]: "当前研究对象: —"
+        - generic [ref=e501]: "当前上下文: AAPL · 最近查看: 新闻"
+        - generic [ref=e476]:
+          - img [ref=e478]
+          - generic [ref=e481]:
+            - paragraph [ref=e502]: NUX 智能金融研究终端已启动。市场数据链路已连接，等待你的指令。
+            - button "朗读" [ref=e483] [cursor=pointer]:
+              - img [ref=e484]
+        - paragraph [ref=e506]: /news AAPL
+        - generic [ref=e507]:
+          - img [ref=e509]
+          - generic [ref=e511]:
+            - generic [ref=e512]:
+              - paragraph [ref=e513]: 已获取 AAPL 相关新闻。新闻情绪为启发式估计，需结合原始来源核验。
+              - button "朗读" [ref=e514] [cursor=pointer]:
+                - img [ref=e515]
+            - generic [ref=e519]:
+              - generic [ref=e520]:
+                - heading "市场情报" [level=3] [ref=e521]: 市场情报
+                - generic [ref=e525]: 实时情绪流
+              - generic [ref=e526]:
+                - generic [ref=e527]:
+                  - generic [ref=e528]:
+                    - generic [ref=e529]:
+                      - generic [ref=e530]:
+                        - generic [ref=e531]:
+                          - img [ref=e532]
+                          - text: Positive
+                        - generic [ref=e535]: The Motley Fool
+                        - generic [ref=e536]: •
+                        - generic [ref=e537]: 5/24/2026
+                      - heading "3 Reasons to Buy Roku Stock Like There's No Tomorrow" [level=4] [ref=e538]
+                      - paragraph [ref=e539]: Roku's stock has underperformed despite strong business fundamentals. The streaming platform has grown to over 100 million households and is shifting focus from device sales to monetizing users through advertising and subscriptions. Platform revenue surged 28% year-over-year, with advertising and subscription revenues both showing strong growth, positioning Roku for continued upside despite cyclical ad market risks.
+                    - img "新闻图片" [ref=e540]
+                  - link "阅读" [ref=e544] [cursor=pointer]:
+                    - /url: https://www.fool.com/investing/2026/05/24/3-reasons-buy-roku-stock-like-no-tomorrow/?source=iedfolrf0000001
+                    - text: 阅读
+                    - img [ref=e545]
+                - generic [ref=e549]:
+                  - generic [ref=e550]:
+                    - generic [ref=e551]:
+                      - generic [ref=e552]:
+                        - generic [ref=e553]:
+                          - img [ref=e554]
+                          - text: Positive
+                        - generic [ref=e557]: The Motley Fool
+                        - generic [ref=e558]: •
+                        - generic [ref=e559]: 5/24/2026
+                      - heading "37.4% of Berkshire Hathaway's $330 Billion Portfolio Is Parked in 3 Artificial Intelligence (AI) Stocks" [level=4] [ref=e560]
+                      - paragraph [ref=e561]: "Despite not chasing trends, Berkshire Hathaway has over one-third of its $330 billion portfolio invested in three AI-focused stocks: Apple (20.7% weighting), Alphabet (6.8% weighting), and Coca-Cola. Under new CEO Greg Abel, Berkshire nearly tripled its Alphabet position in Q1 2026. All three companies are leveraging AI to enhance their core businesses—Apple through Apple Intelligence features, Alphabet through AI-enhanced Google Search generating record revenue, and Coca-Cola through AI-driven product development and cloud partnerships."
+                    - img "新闻图片" [ref=e562]
+                  - link "阅读" [ref=e566] [cursor=pointer]:
+                    - /url: https://www.fool.com/investing/2026/05/23/374-berkshire-hathaways-330-billion-3-ai-stocks/?source=iedfolrf0000001
+                    - text: 阅读
+                    - img [ref=e567]
+                - generic [ref=e571]:
+                  - generic [ref=e572]:
+                    - generic [ref=e573]:
+                      - generic [ref=e574]:
+                        - generic [ref=e575]:
+                          - img [ref=e576]
+                          - text: Positive
+                        - generic [ref=e579]: The Motley Fool
+                        - generic [ref=e580]: •
+                        - generic [ref=e581]: 5/24/2026
+                      - heading "This \"Magnificent Seven\" Stock Is the Worst Performer of 2026. Is It Finally a Buy?" [level=4] [ref=e582]
+                      - paragraph [ref=e583]: Microsoft is the worst-performing Magnificent Seven stock in 2026, down 13% despite accelerating business fundamentals. The company's fiscal Q3 revenue grew 18% with AI products generating a $37 billion annual run rate, but massive capital expenditures ($190 billion expected in 2026) are pressuring margins. Trading at a relatively low forward P/E of 22, Microsoft may offer value for long-term investors willing to tolerate near-term risks from its costly AI infrastructure build-out.
+                    - img "新闻图片" [ref=e584]
+                  - link "阅读" [ref=e588] [cursor=pointer]:
+                    - /url: https://www.fool.com/investing/2026/05/23/this-magnificent-seven-stock-is-the-worst-performe/?source=iedfolrf0000001
+                    - text: 阅读
+                    - img [ref=e589]
+                - generic [ref=e593]:
+                  - generic [ref=e594]:
+                    - generic [ref=e595]:
+                      - generic [ref=e596]:
+                        - generic [ref=e597]:
+                          - img [ref=e598]
+                          - text: Neutral
+                        - generic [ref=e599]: Benzinga
+                        - generic [ref=e600]: •
+                        - generic [ref=e601]: 5/23/2026
+                      - heading "Oura's IPO Could Reveal Whether Wellness Tech Is Finally Wall Street-Ready" [level=4] [ref=e602]
+                      - paragraph [ref=e603]: Smart ring maker Oura Health is preparing for an IPO that could serve as a key test for whether public markets are ready to support consumer-facing health technology companies. Unlike earlier wearable makers, Oura relies on a subscription model for health insights rather than just device sales. The company's debut comes as the digital health sector has undergone a repricing after pandemic-era excesses, with 620 digital health ventures exiting between 2023-2025 for $36.3 billion. However, Oura faces competition from tech giants like Apple and Samsung, and must prove it can scale beyond its core enthusiast base.
+                    - img "新闻图片" [ref=e604]
+                  - link "阅读" [ref=e607] [cursor=pointer]:
+                    - /url: https://www.benzinga.com/markets/private-markets/26/05/52758922/ouras-ipo-could-reveal-whether-wellness-tech-is-finally-wall-street-ready?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel
+                    - text: 阅读
+                    - img [ref=e608]
+                - generic [ref=e612]:
+                  - generic [ref=e613]:
+                    - generic [ref=e614]:
+                      - generic [ref=e615]:
+                        - generic [ref=e616]:
+                          - img [ref=e617]
+                          - text: Positive
+                        - generic [ref=e620]: The Motley Fool
+                        - generic [ref=e621]: •
+                        - generic [ref=e622]: 5/23/2026
+                      - heading "Market Indexes Shake Off the Blues for a Green Friday Finish" [level=4] [ref=e623]
+                      - paragraph [ref=e624]: U.S. stock market indexes reached record highs on Friday, with the Dow Jones gaining 0.9%, S&P 500 up 0.7%, and Nasdaq Composite rising 0.5%. Bond yields fell as Secretary of State Marco Rubio signaled progress in Iran peace talks, easing geopolitical tensions and oil price pressures. The S&P 500 is on track for its eighth consecutive weekly gain, driven by tech stocks and strong individual performers like Qualcomm and Apple.
+                    - img "新闻图片" [ref=e625]
+                  - link "阅读" [ref=e629] [cursor=pointer]:
+                    - /url: https://www.fool.com/investing/2026/05/22/market-indexes-shake-off-the-blues-for-a-green-fri/?source=iedfolrf0000001
+                    - text: 阅读
+                    - img [ref=e630]
+            - generic [ref=e635]:
+              - heading "数据质量" [level=4] [ref=e636]:
+                - img [ref=e637]
+                - text: 数据质量
+              - generic [ref=e639]:
+                - generic [ref=e640]:
+                  - generic [ref=e641]:
+                    - img [ref=e642]
+                    - generic [ref=e646]: 行情
+                  - generic [ref=e647]: 暂无数据
+                - generic [ref=e648]:
+                  - generic [ref=e649]:
+                    - img [ref=e650]
+                    - generic [ref=e654]: 基本面
+                  - generic [ref=e655]: 暂无数据
+                - generic [ref=e656]:
+                  - generic [ref=e657]:
+                    - img [ref=e658]
+                    - generic [ref=e660]: 新闻
+                  - generic [ref=e661]: 5 items (5 real)
+            - generic [ref=e662]:
+              - img [ref=e663]
+              - generic [ref=e666]: 聊天操作
+              - generic [ref=e667]: · 2 步骤
+              - button "查看证据" [ref=e668] [cursor=pointer]:
+                - img [ref=e669]
+                - text: 查看证据
+                - img [ref=e672]
+    - contentinfo [ref=e488]:
+      - generic [ref=e489]:
+        - generic [ref=e490]:
+          - button "语音指令" [ref=e491] [cursor=pointer]:
+            - img [ref=e492]
+          - textbox "描述你的市场观点..." [active] [ref=e495]
+          - button [disabled] [ref=e496]:
+            - img [ref=e497]
+        - paragraph [ref=e500]: NUX 是一个 AI 金融研究工作台，不构成投资建议。期权交易具有高风险。

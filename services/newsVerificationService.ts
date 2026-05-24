@@ -70,6 +70,31 @@ const normalizeText = (value: string) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+const normalizeUrlDomain = (url: string | undefined) => {
+  if (!url) return '';
+  try {
+    return new URL(url).hostname.replace(/^www\./, '').toLowerCase();
+  } catch {
+    return '';
+  }
+};
+
+const toWordSet = (value: string) => new Set(
+  normalizeText(value)
+    .split(' ')
+    .filter((word) => word.length > 2)
+);
+
+export const calculateTitleJaccardSimilarity = (leftTitle: string, rightTitle: string) => {
+  const left = toWordSet(leftTitle);
+  const right = toWordSet(rightTitle);
+  if (left.size === 0 || right.size === 0) return 0;
+
+  const intersection = [...left].filter((word) => right.has(word)).length;
+  const union = new Set([...left, ...right]).size;
+  return intersection / union;
+};
+
 const buildReliabilityNotes = (item: Omit<VerifiedNewsItem, 'confidenceScore' | 'reliabilityNotes'>): string[] => {
   const notes: string[] = [];
 
@@ -130,8 +155,24 @@ const toVerifiedNewsItem = (item: NewsItem, ticker: string): VerifiedNewsItem =>
 const areSimilarTitles = (leftTitle: string, rightTitle: string) => {
   if (!leftTitle || !rightTitle) return false;
   if (leftTitle === rightTitle) return true;
-  if (leftTitle.length < 20 || rightTitle.length < 20) return false;
-  return leftTitle.includes(rightTitle) || rightTitle.includes(leftTitle);
+  if (leftTitle.length < 24 || rightTitle.length < 24) return false;
+  if (leftTitle.includes(rightTitle) || rightTitle.includes(leftTitle)) return true;
+  return calculateTitleJaccardSimilarity(leftTitle, rightTitle) >= 0.72;
+};
+
+const areSameSourceUrl = (leftUrl: string | undefined, rightUrl: string | undefined) => {
+  if (!leftUrl || !rightUrl) return false;
+  if (leftUrl === rightUrl) return true;
+  const leftDomain = normalizeUrlDomain(leftUrl);
+  const rightDomain = normalizeUrlDomain(rightUrl);
+  if (!leftDomain || !rightDomain || leftDomain !== rightDomain) return false;
+  try {
+    const leftPath = new URL(leftUrl).pathname.replace(/\/$/, '');
+    const rightPath = new URL(rightUrl).pathname.replace(/\/$/, '');
+    return Boolean(leftPath && rightPath && leftPath === rightPath);
+  } catch {
+    return false;
+  }
 };
 
 export const deduplicateNews = (items: VerifiedNewsItem[]): VerifiedNewsItem[] => {
@@ -139,7 +180,7 @@ export const deduplicateNews = (items: VerifiedNewsItem[]): VerifiedNewsItem[] =
     const normalizedTitle = normalizeText(item.title);
     const existingIndex = dedupedItems.findIndex((existingItem) => {
       const existingTitle = normalizeText(existingItem.title);
-      const sameUrl = Boolean(item.url && existingItem.url && item.url === existingItem.url);
+      const sameUrl = areSameSourceUrl(item.url, existingItem.url);
       return sameUrl || areSimilarTitles(existingTitle, normalizedTitle);
     });
 
@@ -199,9 +240,34 @@ export const summarizeNewsVerification = (
   };
 };
 
-export const fetchVerifiedStockNews = async (ticker: string): Promise<VerifiedNewsItem[]> => {
-  const news = await fetchStockNews(ticker);
-  return verifyStockNewsItems(ticker, news);
+const VERIFIED_NEWS_CACHE_TTL_MS = 5 * 60 * 1000;
+const verifiedNewsCache = new Map<string, { data: VerifiedNewsItem[]; expiresAt: number }>();
+
+export const clearVerifiedNewsCache = (ticker?: string) => {
+  if (ticker) {
+    verifiedNewsCache.delete(ticker.toUpperCase());
+    return;
+  }
+  verifiedNewsCache.clear();
+};
+
+export const fetchVerifiedStockNews = async (
+  ticker: string,
+  options: { forceRefresh?: boolean } = {}
+): Promise<VerifiedNewsItem[]> => {
+  const upperTicker = ticker.toUpperCase();
+  const cached = verifiedNewsCache.get(upperTicker);
+  if (!options.forceRefresh && cached && cached.expiresAt > Date.now()) {
+    return cached.data.map((item) => ({ ...item, verifiedBySources: [...item.verifiedBySources], reliabilityNotes: [...(item.reliabilityNotes || [])] }));
+  }
+
+  const news = await fetchStockNews(upperTicker, options);
+  const verified = verifyStockNewsItems(upperTicker, news);
+  verifiedNewsCache.set(upperTicker, {
+    data: verified,
+    expiresAt: Date.now() + VERIFIED_NEWS_CACHE_TTL_MS,
+  });
+  return verified.map((item) => ({ ...item, verifiedBySources: [...item.verifiedBySources], reliabilityNotes: [...(item.reliabilityNotes || [])] }));
 };
 
 export const verifyStockNewsItems = (ticker: string, news: NewsItem[]): VerifiedNewsItem[] => {

@@ -1,34 +1,31 @@
-# Progress
+# Progress Log
 
-## 2026-05-13
-- Started D-5A on `feature/system-connected-ai-chat`
-- Recreated `task_plan.md`, `findings.md`, and `progress.md`
-- Confirmed current `/api/chat` route exists and command mode is still a passthrough stub
-- Implemented command-mode executor wiring in chatRouteService and index.js
-- Added `chatToolExecutorService` unit tests and updated `chatRouteService` integration tests
-- D-5A focused vitest passed: `chatToolExecutorService` + `chatRouteService`
-- API smoke verified `/help`, `/quote`, `/history`, `/sec`, unsupported `/evidence`, analysis regression, `/official`, and `/fundamentals`
-- Frontend regression passed: starter prompt buttons visible, `/quote AAPL`, natural-language quote, `/evidence AAPL`, `/chart NVDA`, and long-term NVDA analysis remained on the existing frontend path with no temporary implementation text leakage and no console errors
-- Full verification passed: `npm run lint`, `npm run build`, `npx vitest run`
+## Session: 2026-05-24
 
-## 2026-05-15
-- Resumed after context loss and read `task_plan.md`, `findings.md`, and `progress.md`
-- Confirmed branch `feature/system-connected-ai-chat` and found uncommitted D-5C/D-6B chat migration changes
-- Verified the shared chat core wrapper pattern and the server-local JS modules for route, tool execution, block/evidence/trace building, model provider, and safety filtering
-- Verified frontend feature-gated server command bridge in `App.tsx`, `services/serverChatClient.ts`, `services/serverChatResponseAdapter.ts`, and `services/serverChatCommandRouting.ts`
-- Focused verification passed: 5 Vitest files, 43 tests
-- Full verification passed: `npm run lint`, `npm run test` with 26 files and 217 tests, and `npm run build`
-- API smoke passed against the running local server: `/api/chat` `/help` returned `provider: local`, `model: backend-tool-executor`
-- API smoke passed against the running local server: `/api/chat` `/evidence AAPL` returned blocks, trace, evidence items, source trust context, and no model-provider route
-- Updated planning files to reflect D-5C/D-6B actual scope and verification status
-- Continued D-6C to D-10 completion checks
-- Fixed TS lib compatibility in `chatStreamService.test.ts` by replacing `Array.prototype.at`
-- Removed temporary implementation wording from Server Chat API errors, trace labels, model-unavailable text, and tests
-- Full verification passed: `npm run lint`, `npm run test` with 29 files and 225 tests, and `npm run build`
-- Merge-readiness scans passed: `git diff --check`, no temporary implementation markers in code/docs, no debug markers in new chat files, no visible VOLT UI copy beyond legacy storage keys
-- API smoke passed against the local server: `/api/chat` `/help`, `/api/chat` `/sec AAPL`, and `/api/chat/stream` analysis SSE start/delta/done
-- Cleaned backend `/help` and unsupported-command copy to remove phase/migration wording from user-visible responses
-- Added a regression assertion that backend command help/unsupported text does not expose phase or migration terminology
-- Cleaned analysis prompt and model-unavailable copy to remove phase/provider implementation wording from runtime responses
-- Final verification rerun passed after copy cleanup: focused server chat/model tests, `npm run lint`, `npm run test` with 29 files and 225 tests, and `npm run build`
-- Final API smoke passed against a temporary local dev server: `/api/chat` `/help`, `/api/chat` `/sec AAPL`, and `/api/chat/stream` analysis SSE start/delta/done
+### Current Status
+- **Phase:** Implementation and verification complete
+- **Branch:** feature/news
+
+### Actions Taken
+- Added unified client sentiment analysis with word-boundary matching, weighted financial keywords, negation handling, degree modifiers, and aggregate headline scoring.
+- Rewired stock news and chat impact analysis to use the unified sentiment service.
+- Added server-side news impact route with DeepSeek JSON analysis, validated normalization, and deterministic local fallback.
+- Updated the Impact view to analyze all available headlines, call the server route, render top headlines, compute sentiment velocity from news, and derive gauge marker positions from actual move data.
+- Added TTL caching for stock news and verified news with explicit force-refresh support.
+- Completed news/impact i18n keys for English and Chinese UI copy.
+- Improved verified news deduplication with Jaccard title similarity and normalized URL-domain/path matching.
+- Added unit tests for sentiment analysis, aggregation, server fallback/normalization, cache behavior, and deduplication.
+- Added Playwright acceptance coverage for server-backed news impact analysis and aggregate headlines.
+
+### Test Results
+| Test | Result | Notes |
+|------|--------|-------|
+| `npm run test` | PASS | 7 files, 49 tests |
+| `npm run lint` | PASS | `tsc --noEmit` |
+| `npm run build` | PASS | Vite large chunk warning only |
+| `npx playwright test e2e/news-impact-acceptance.spec.ts` | PASS | 1 test |
+| `npx playwright test e2e/report.spec.ts` | PASS | 9 tests; required temporary local proxy `5175 -> 3000` because Playwright config baseURL is 5175 while app server uses 3000 |
+
+### Notes
+- `report.spec.ts` fails with `ERR_CONNECTION_REFUSED` unless a service is available at port 5175 or a proxy forwards 5175 to the app server on 3000.
+- Running the server touched the local `volt_local.db` runtime database.

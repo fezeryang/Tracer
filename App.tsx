@@ -11,7 +11,7 @@ import {
   X,
 } from 'lucide-react';
 import { createChatSession, GEMINI_KEY_MISSING_MESSAGE } from './services/geminiService';
-import { ChatRenderBlock, Message, OptionContract, StockAnalysisReport, UserSession, ChatIntent } from './types';
+import { ChatRenderBlock, Message, OptionContract, StockAnalysisReport, UserSession, ChatIntent, NewsImpactAnalysis, NewsSentimentAggregate } from './types';
 import EducationView from './components/EducationView';
 import OptionsChainView from './components/OptionsChainView';
 import BacktestView from './components/BacktestView';
@@ -346,6 +346,12 @@ const App: React.FC = () => {
   const [selectedTicker, setSelectedTicker] = useState(() => loadSelectedTicker() || '');
   const [lastReport, setLastReport] = useState<StockAnalysisReport | null>(() => loadCachedReport());
   const [chatContext, setChatContext] = useState<ChatContext>(() => createEmptyChatContext());
+  const [lastImpactResult, setLastImpactResult] = useState<{
+    analysis: NewsImpactAnalysis;
+    aggregate: NewsSentimentAggregate;
+    ticker: string;
+    timestamp: number;
+  } | null>(null);
 
   // C-4: Trace & Evidence Drawer state
   const [chatTraces, setChatTraces] = useState<ChatTrace[]>([]);
@@ -1246,7 +1252,14 @@ const App: React.FC = () => {
       case 'whisper':
         return <WhisperView language={language} />;
       case 'news-impact':
-        return <NewsImpactView language={language} selectedTicker={selectedTicker} />;
+        return (
+          <NewsImpactView
+            language={language}
+            selectedTicker={selectedTicker}
+            lastImpactResult={lastImpactResult}
+            onImpactResult={setLastImpactResult}
+          />
+        );
       case 'macro':
         return <MacroView language={language} selectedTicker={selectedTicker} />;
       case 'trading':

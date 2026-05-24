@@ -109,6 +109,21 @@ export interface NewsItem {
   sentimentScore: number; // -1 to 1 range
 }
 
+export interface NewsSentimentAggregate {
+  aggregateScore: number;
+  dominantDirection: 'Positive' | 'Negative' | 'Neutral';
+  confidenceSpread: number;
+  counts: Record<'Positive' | 'Negative' | 'Neutral', number>;
+  topHeadlines: Array<{
+    title: string;
+    sentiment: 'Positive' | 'Negative' | 'Neutral';
+    score: number;
+    source?: string;
+    publishedDate?: string;
+  }>;
+  velocity: number[];
+}
+
 export type NewsSourceTier =
   | 'official'
   | 'finance_api'
@@ -315,6 +330,7 @@ export interface HistoricalEvent {
     ticker: string;
     movePercent: number;
     similarity: number; // 0-100 match
+    description?: string;
 }
 
 export interface NewsImpactAnalysis {

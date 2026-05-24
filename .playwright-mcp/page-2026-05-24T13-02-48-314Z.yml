@@ -1,0 +1,204 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]: "N"
+      - generic [ref=e8]:
+        - generic [ref=e9]: NUX
+        - generic [ref=e10]: AI Research Terminal
+    - navigation [ref=e11]:
+      - button "总览" [ref=e12] [cursor=pointer]:
+        - img [ref=e13]
+        - text: 总览
+      - button "智能报告" [ref=e18] [cursor=pointer]:
+        - img [ref=e19]
+        - text: 智能报告
+      - button "聊天分析" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+        - text: 聊天分析
+      - button "期权链" [ref=e25] [cursor=pointer]:
+        - img [ref=e26]
+        - text: 期权链
+      - button "策略回测" [ref=e30] [cursor=pointer]:
+        - img [ref=e31]
+        - text: 策略回测
+      - button "新闻影响" [ref=e35] [cursor=pointer]:
+        - img [ref=e36]
+        - text: 新闻影响
+      - button "宏观数据" [ref=e42] [cursor=pointer]:
+        - img [ref=e43]
+        - text: 宏观数据
+      - button "模拟交易" [ref=e46] [cursor=pointer]:
+        - img [ref=e47]
+        - text: 模拟交易
+      - button "时间机器" [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+        - text: 时间机器
+      - button "市场情绪" [ref=e55] [cursor=pointer]:
+        - img [ref=e56]
+        - text: 市场情绪
+      - button "学院" [ref=e61] [cursor=pointer]:
+        - img [ref=e62]
+        - text: 学院
+      - button "反馈" [ref=e65] [cursor=pointer]:
+        - img [ref=e66]
+        - text: 反馈
+      - button "管理后台" [ref=e68] [cursor=pointer]:
+        - img [ref=e69]
+        - text: 管理后台
+    - generic [ref=e72]:
+      - generic [ref=e73]: 风险概览
+      - generic [ref=e74]: "42"
+      - generic [ref=e75]: 中等
+  - generic [ref=e78]:
+    - generic [ref=e79]:
+      - generic [ref=e80]:
+        - img
+        - textbox "搜索资产、市场、报告..." [ref=e81]
+      - generic [ref=e82]:
+        - generic [ref=e85]:
+          - generic [ref=e86]: 市场已收盘
+          - generic [ref=e87]: "当前时间: 09:02:47 PM"
+        - button "English" [ref=e88] [cursor=pointer]:
+          - img [ref=e89]
+          - text: English
+        - button [ref=e94] [cursor=pointer]:
+          - img [ref=e95]
+        - button [ref=e98] [cursor=pointer]:
+          - img [ref=e99]
+        - button [ref=e102] [cursor=pointer]:
+          - img [ref=e103]
+    - generic [ref=e247]:
+      - generic [ref=e250]:
+        - generic [ref=e251]: NUX 智能金融研究终端
+        - heading "新闻影响分析" [level=1] [ref=e252]
+        - paragraph [ref=e253]: 估算突发新闻对短期价格波动的潜在影响。
+      - generic [ref=e254]:
+        - generic [ref=e255]:
+          - heading "新闻影响分析" [level=2] [ref=e323]:
+            - img [ref=e257]
+            - text: 新闻影响分析
+          - paragraph [ref=e263]: 估算突发新闻对短期价格波动的潜在影响。
+        - generic [ref=e264]:
+          - textbox "股票代码" [ref=e265]: NVDA
+          - button "预测" [ref=e266] [cursor=pointer]:
+            - img [ref=e324]
+            - text: 预测
+      - generic [ref=e326]:
+        - generic [ref=e327]:
+          - generic [ref=e328]:
+            - img [ref=e330]
+            - generic [ref=e333]:
+              - generic [ref=e334]:
+                - generic [ref=e335]: 突发
+                - generic [ref=e336]: 6:20:00 PM
+              - heading "\"This Artificial Intelligence (AI) Stock Just Became Too Cheap to Ignore\"" [level=3] [ref=e337]
+              - generic [ref=e338]:
+                - generic [ref=e339]:
+                  - generic [ref=e340]: "结论: 正面事件信号"
+                  - generic: AI 研判
+                - generic [ref=e341]:
+                  - generic [ref=e342]:
+                    - img [ref=e343]
+                    - text: "置信度:"
+                  - generic [ref=e347]:
+                    - generic [ref=e350]: 1%
+                    - generic [ref=e351]: 低置信
+                  - generic [ref=e352]:
+                    - img [ref=e353]
+                    - generic: 置信度基于关键词匹配强度和 AI 分析质量综合评估。低置信表示信号较弱，建议参考更多数据源。
+          - generic [ref=e355]:
+            - heading "AI 研判" [level=4] [ref=e356]:
+              - img [ref=e357]
+              - text: AI 研判
+            - paragraph [ref=e359]: Positive sentiment from multiple sources suggesting the stock is undervalued, with high news velocity. Despite current negative move, the news could trigger a short-term rebound, but market context and technical factors may limit upside.
+          - generic [ref=e360]:
+            - heading "价格影响速度" [level=4] [ref=e361]:
+              - img [ref=e362]
+              - text: 价格影响速度
+            - generic [ref=e364]:
+              - generic [ref=e366]:
+                - generic: "AI 预测的短期波动范围: -2.5% ~ 1.5%"
+              - generic [ref=e367]:
+                - generic [ref=e368]: 当前
+                - generic [ref=e371]: "-1.88%"
+                - generic: 新闻发布后的实际价格变动
+              - generic [ref=e372]:
+                - generic [ref=e373]: 预测
+                - generic [ref=e376]: "-2.5% - 1.5%"
+                - generic: AI 基于历史模式估算的可能波动中点
+              - generic [ref=e377]:
+                - generic [ref=e378]: +1.38% 剩余 Alpha
+                - generic: 剩余 Alpha = 预测均值 - 当前变动，代表尚未反映的潜在空间
+            - paragraph [ref=e379]: 紫色区域为预测范围，白色标记为当前实际变动，蓝色标记为预测中点。Alpha 表示尚未反映的潜在空间。
+        - generic [ref=e380]:
+          - generic [ref=e381]:
+            - heading "历史模式" [level=4] [ref=e382]:
+              - img [ref=e383]
+              - text: 历史模式
+            - generic [ref=e387]:
+              - img [ref=e388]
+              - generic: AI 基于新闻内容和历史数据库找到的类似事件，匹配度表示相似程度。非实际回测数据。
+          - generic [ref=e390]:
+            - generic [ref=e391]:
+              - button "Motley Fool says 'too cheap to ignore' for AI stock 2026-03-10 1% 匹配 +2.1%" [expanded] [ref=e392] [cursor=pointer]:
+                - generic [ref=e393]:
+                  - generic [ref=e394]: Motley Fool says 'too cheap to ignore' for AI stock
+                  - generic [ref=e395]: 2026-03-10
+                - generic [ref=e396]:
+                  - generic [ref=e399]: 1% 匹配
+                  - generic [ref=e400]:
+                    - generic [ref=e401]: +2.1%
+                    - img [ref=e402]
+              - generic [ref=e404]:
+                - paragraph [ref=e405]: 暂无详细描述
+                - paragraph [ref=e406]: "与当前新闻的相似之处: 1%"
+            - button "AI stock called undervalued by analyst 2026-02-20 1% 匹配 +1.8%" [ref=e408] [cursor=pointer]:
+              - generic [ref=e409]:
+                - generic [ref=e410]: AI stock called undervalued by analyst
+                - generic [ref=e411]: 2026-02-20
+              - generic [ref=e412]:
+                - generic [ref=e415]: 1% 匹配
+                - generic [ref=e416]:
+                  - generic [ref=e417]: +1.8%
+                  - img [ref=e418]
+          - generic [ref=e420]:
+            - heading "前三条新闻" [level=4] [ref=e421]
+            - generic [ref=e422]:
+              - generic [ref=e423]:
+                - generic [ref=e424]: This Artificial Intelligence (AI) Stock Just Became Too Cheap to Ignore
+                - generic [ref=e425]:
+                  - generic [ref=e426]: The Motley Fool
+                  - generic [ref=e427]: Positive · +1
+              - generic [ref=e428]:
+                - generic [ref=e429]: Nvidia's Jensen Huang Just Delivered Big News to Shareholders. And It May Influence Your Decision on Whether to Buy Nvidia Stock Right Now.
+                - generic [ref=e430]:
+                  - generic [ref=e431]: The Motley Fool
+                  - generic [ref=e432]: Positive · +0.867
+              - generic [ref=e433]:
+                - generic [ref=e434]: The AI Stock I'm Buying for My Retirement Portfolio -- and Why It Has Nothing to Do With Hype
+                - generic [ref=e435]:
+                  - generic [ref=e436]: The Motley Fool
+                  - generic [ref=e437]: Positive · +0.667
+          - generic [ref=e438]:
+            - generic [ref=e439]:
+              - heading "情绪速度" [level=4] [ref=e440]
+              - generic [ref=e441]:
+                - img [ref=e442]
+                - generic: 每根柱代表一条新闻的情绪得分 (0-100)。50 为中性，越高越正面，越低越负面。按时间从早到晚排列。
+            - generic [ref=e444]:
+              - generic [ref=e446]:
+                - generic: "情绪得分: 50 · 中性"
+              - generic [ref=e447]:
+                - generic: "情绪得分: 83 · 正面"
+              - generic [ref=e448]:
+                - generic: "情绪得分: 93 · 正面"
+              - generic [ref=e449]:
+                - generic: "情绪得分: 53 · 中性"
+              - generic [ref=e450]:
+                - generic: "情绪得分: 100 · 正面"
+            - generic [ref=e451]:
+              - generic [ref=e452]: 新闻发布
+              - generic [ref=e453]: 当前
+      - generic [ref=e312]:
+        - img [ref=e313]
+        - generic [ref=e315]: 仅供学习与研究，不构成投资建议。

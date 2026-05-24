@@ -66,63 +66,334 @@
   },
   "suites": [
     {
-      "title": "manual-academy-explore.spec.ts",
-      "file": "manual-academy-explore.spec.ts",
+      "title": "report.spec.ts",
+      "file": "report.spec.ts",
       "column": 0,
       "line": 0,
-      "specs": [
+      "specs": [],
+      "suites": [
         {
-          "title": "manual headed exploration across academy modules",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Phase 4F-2 Report Layout Polish",
+          "file": "report.spec.ts",
+          "line": 94,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 180000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "ZH: Hero — NUX branding, no VOLT, cached notice, NVDA ticker",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 20939,
-                  "errors": [],
-                  "stdout": [
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
                     {
-                      "text": "ACADEMY_MANUAL_RESULTS=[{\"module\":\"pricing\",\"lesson\":\"Moneyness and Breakeven\",\"observations\":[\"pricing_inputs_changed:stock=108,strike=100,vol=0.55,dte=14\",\"remotion_rendered:true\",\"agent_visible:DIAGNOSIS\\n\\nThe current step changed the lesson state in a way the learner can explain.\",\"tutor_visible:HINT\\n\\nConnect the parameter change to payoff, timing, or volatility.\"]},{\"module\":\"surface\",\"lesson\":\"Surface, Skew, and Term Structure\",\"observations\":[\"surface_inputs_changed:strike=110,type=put,vol=0.75,rate=0.08\",\"remotion_rendered:true\",\"agent_visible:DIAGNOSIS\\n\\nThe current step changed the lesson state in a way the learner can explain.\",\"tutor_visible:HINT\\n\\nConnect the parameter change to payoff, timing, or volatility.\"]},{\"module\":\"lab\",\"lesson\":\"Vertical Spread Risk Boundaries\",\"observations\":[\"lab_strategy_updated:added_second_leg,second_leg=sell_put,stock=120,iv=0.45,dte=21\",\"remotion_rendered:false\",\"agent_visible:DIAGNOSIS\\n\\nThe current step changed the lesson state in a way the learner can explain.\",\"tutor_visible:HINT\\n\\nConnect the parameter change to payoff, timing, or volatility.\"]},{\"module\":\"game\",\"lesson\":\"SPY CPI Reversal Replay\",\"observations\":[\"game_flow_started:opened_call_and_closed_position\",\"remotion_rendered:true\",\"agent_visible:DIAGNOSIS\\n\\nThe current step changed the lesson state in a way the learner can explain.\",\"tutor_visible:HINT\\n\\nConnect the parameter change to payoff, timing, or volatility.\"]}]\n"
-                    },
-                    {
-                      "text": "ACADEMY_CONSOLE_ERRORS=[\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.%s \\n    at VolatilitySurface (http://localhost:3000/components/VolatilitySurface.tsx:21:30)\\n    at div\\n    at div\\n    at SurfaceView (http://localhost:3000/components/academy/SurfaceView.tsx:23:3)\\n    at section\\n    at main\\n    at div\\n    at div\\n    at AcademyWorkspace (http://localhost:3000/components/academy/AcademyWorkspace.tsx:102:3)\\n    at div\\n    at EducationView (http://localhost:3000/components/EducationView.tsx:23:26)\\n    at div\\n    at div\\n    at div\\n    at div\\n    at div\\n    at AppShell (http://localhost:3000/components/AppShell.tsx:57:3)\\n    at div\\n    at ErrorBoundary (http://localhost:3000/App.tsx:116:5)\\n    at App (http://localhost:3000/App.tsx:371:35)\",\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.\",\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.%s \\n    at VolatilitySurface (http://localhost:3000/components/VolatilitySurface.tsx:21:30)\\n    at div\\n    at div\\n    at SurfaceView (http://localhost:3000/components/academy/SurfaceView.tsx:23:3)\\n    at section\\n    at main\\n    at div\\n    at div\\n    at AcademyWorkspace (http://localhost:3000/components/academy/AcademyWorkspace.tsx:102:3)\\n    at div\\n    at EducationView (http://localhost:3000/components/EducationView.tsx:23:26)\\n    at div\\n    at div\\n    at div\\n    at div\\n    at div\\n    at AppShell (http://localhost:3000/components/AppShell.tsx:57:3)\\n    at div\\n    at ErrorBoundary (http://localhost:3000/App.tsx:116:5)\\n    at App (http://localhost:3000/App.tsx:371:35)\",\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.%s \\n    at VolatilitySurface (http://localhost:3000/components/VolatilitySurface.tsx:21:30)\\n    at div\\n    at div\\n    at SurfaceView (http://localhost:3000/components/academy/SurfaceView.tsx:23:3)\\n    at section\\n    at main\\n    at div\\n    at div\\n    at AcademyWorkspace (http://localhost:3000/components/academy/AcademyWorkspace.tsx:102:3)\\n    at div\\n    at EducationView (http://localhost:3000/components/EducationView.tsx:23:26)\\n    at div\\n    at div\\n    at div\\n    at div\\n    at div\\n    at AppShell (http://localhost:3000/components/AppShell.tsx:57:3)\\n    at div\\n    at ErrorBoundary (http://localhost:3000/App.tsx:116:5)\\n    at App (http://localhost:3000/App.tsx:371:35)\",\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.%s \\n    at StrategyBuilder (http://localhost:3000/components/StrategyBuilder.tsx:90:28)\\n    at LabView (http://localhost:3000/components/academy/LabView.tsx:18:20)\\n    at section\\n    at main\\n    at div\\n    at div\\n    at AcademyWorkspace (http://localhost:3000/components/academy/AcademyWorkspace.tsx:102:3)\\n    at div\\n    at EducationView (http://localhost:3000/components/EducationView.tsx:23:26)\\n    at div\\n    at div\\n    at div\\n    at div\\n    at div\\n    at AppShell (http://localhost:3000/components/AppShell.tsx:57:3)\\n    at div\\n    at ErrorBoundary (http://localhost:3000/App.tsx:116:5)\\n    at App (http://localhost:3000/App.tsx:371:35)\"]\n"
-                    },
-                    {
-                      "text": "ACADEMY_PAGE_ERRORS=[]\n"
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13946,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:18:13.567Z",
+                      "annotations": [],
+                      "attachments": []
                     }
                   ],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-05-24T10:30:59.649Z",
-                  "annotations": [],
-                  "attachments": []
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "de0b0b91aa0163f47401-e30d1045b77d6d25553e",
+              "file": "report.spec.ts",
+              "line": 96,
+              "column": 3
+            },
+            {
+              "title": "ZH: Evidence Panel — price trend, sentiment, data availability, fundamentals",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13386,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:18:27.618Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-808261796c248dd2c00f",
+              "file": "report.spec.ts",
+              "line": 114,
+              "column": 3
+            },
+            {
+              "title": "ZH: Source Trust Center — score 85, high confidence, official sources",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13128,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:18:41.019Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-fbe2cd2c4a05575a333e",
+              "file": "report.spec.ts",
+              "line": 131,
+              "column": 3
+            },
+            {
+              "title": "ZH: AI Research Report — executive summary, price, fundamentals, risks, checklist, conclusion",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13423,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:18:54.163Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-6c1bcb158430c970c91d",
+              "file": "report.spec.ts",
+              "line": 146,
+              "column": 3
+            },
+            {
+              "title": "ZH: No undefined text visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13238,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:19:07.597Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-d7c56f5e30b019f7dacd",
+              "file": "report.spec.ts",
+              "line": 164,
+              "column": 3
+            },
+            {
+              "title": "ZH: Risk disclaimer and research notice",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13482,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:19:20.848Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-f939ceac0b9256e7600d",
+              "file": "report.spec.ts",
+              "line": 173,
+              "column": 3
+            },
+            {
+              "title": "EN: Language switch — AI Research Report, Source Trust, Executive Summary, Disclaimer",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17159,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:19:34.344Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-cb1ff03561ca4e46a3c4",
+              "file": "report.spec.ts",
+              "line": 183,
+              "column": 3
+            },
+            {
+              "title": "EN: Price Trend and Fundamentals visible in English mode",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17190,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:19:51.519Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-58cc4aa5631d1c41f60d",
+              "file": "report.spec.ts",
+              "line": 201,
+              "column": 3
+            },
+            {
+              "title": "ZH: Switch back to Chinese from English",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19802,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:20:08.727Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-76c6c8a7a07dad6af4ad",
+              "file": "report.spec.ts",
+              "line": 218,
+              "column": 3
             }
-          ],
-          "id": "221fc4d50b9c29cb91f7-897c21d17d4db554fb80",
-          "file": "manual-academy-explore.spec.ts",
-          "line": 55,
-          "column": 1
+          ]
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-05-24T10:30:58.407Z",
-    "duration": 22752.127,
-    "expected": 1,
+    "startTime": "2026-05-24T11:18:12.809Z",
+    "duration": 135864.44,
+    "expected": 9,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

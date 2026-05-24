@@ -1,6 +1,8 @@
 
 import { GoogleGenAI, FunctionDeclaration, Type, GenerateContentResponse } from "@google/genai";
 import { fetchStockQuote, fetchCompanyFundamentals, fetchStockNews, fetchWhisperData, fetchStockTwitsData } from './marketDataService';
+import { analyzeSentiment } from './sentimentAnalysisService';
+import { analyzeNewsImpact } from './newsImpactClient';
 import { StrategyRecommendation, OptionLeg, CompanyFundamentals, NewsItem, WhisperData, NewsImpactAnalysis, StockQuote } from '../types';
 import { vectorStore } from './ragService';
 
@@ -318,65 +320,15 @@ export const createChatSession = (): ChatSession => {
             toolParts.push({ functionResponse: { name: call.name, id: call.id, response: { stocktwits } } });
           }
           else if (call.name === 'predictNewsImpact') {
-              console.log("[Gemini] Predicting News Impact");
               const { ticker, headline, currentMovePercent } = call.args as any;
-              
-              // Enhanced sentiment logic for better simulation handling
-              const lower = headline.toLowerCase();
-              const positiveKeywords = ['beat', 'launch', 'approval', 'upgrade', 'record', 'partnership', 'surge', 'jump', 'buy', 'revolutionary', 'exceed', 'strong'];
-              const negativeKeywords = ['miss', 'delay', 'lawsuit', 'investigation', 'crash', 'drop', 'downgrade', 'sell', 'short', 'weak', 'constraint', 'headwind'];
-              
-              let sentimentScore = 50;
-              let isPositive = false;
-              let isNegative = false;
-
-              if (positiveKeywords.some(k => lower.includes(k))) {
-                  sentimentScore = 85;
-                  isPositive = true;
-              } else if (negativeKeywords.some(k => lower.includes(k))) {
-                  sentimentScore = 25;
-                  isNegative = true;
-              } else {
-                  // If neutral or unknown, give it a slight bias or random for "Analysis" feel
-                  sentimentScore = Math.floor(Math.random() * 40) + 30;
-                  if (sentimentScore > 50) isPositive = true;
-              }
-
-              // Calculate predicted move based on sentiment
-              let predictedLow, predictedHigh;
-              if (isPositive) {
-                  predictedLow = currentMovePercent + 1.5;
-                  predictedHigh = currentMovePercent + 5.0;
-              } else if (isNegative) {
-                  predictedLow = currentMovePercent - 5.0;
-                  predictedHigh = currentMovePercent - 1.5;
-              } else {
-                  predictedLow = currentMovePercent - 1.0;
-                  predictedHigh = currentMovePercent + 1.0;
-              }
-              
-              const analysis: NewsImpactAnalysis = {
-                  headline,
+              const sentimentAnalysis = analyzeSentiment(headline);
+              const response = await analyzeNewsImpact({
                   ticker,
-                  publishedTime: new Date().toISOString(),
-                  sentimentScore,
-                  predictedMoveLow: parseFloat(predictedLow.toFixed(2)),
-                  predictedMoveHigh: parseFloat(predictedHigh.toFixed(2)),
+                  headline,
                   currentMove: currentMovePercent,
-                  remainingAlpha: parseFloat(((predictedLow + predictedHigh)/2 - currentMovePercent).toFixed(2)),
-                  confidence: 78,
-                  reasoning: isPositive
-                    ? "Keyword analysis detects strong positive momentum signals. Historical comparables suggest a continuation pattern worth monitoring."
-                    : isNegative
-                    ? "Negative sentiment keywords detected. Further observation is warranted to assess broader market reaction."
-                    : "Mixed signals detected. Market participants may need additional context before a clear directional signal emerges.",
-                  similarEvents: [
-                      { event: "Q3 Earnings Report", date: "2023-11-14", ticker, movePercent: isPositive ? 8.2 : -4.5, similarity: 90 },
-                      { event: "Strategic Announcement", date: "2022-05-20", ticker, movePercent: isPositive ? 4.5 : -2.1, similarity: 75 }
-                  ],
-                  verdict: (predictedLow + predictedHigh)/2 > currentMovePercent + 2 ? 'Positive Event Signal' : isNegative ? 'Negative Event Signal' : 'Mixed Event Signal'
-              };
-              
+                  sentimentPreScore: sentimentAnalysis,
+              });
+              const analysis = response.analysis;
               fetchedImpact = analysis;
               toolParts.push({ functionResponse: { name: call.name, id: call.id, response: { analysis } } });
           }

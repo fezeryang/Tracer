@@ -1,0 +1,205 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]: "N"
+      - generic [ref=e8]:
+        - generic [ref=e9]: NUX
+        - generic [ref=e10]: AI Research Terminal
+    - navigation [ref=e11]:
+      - button "总览" [active] [ref=e12] [cursor=pointer]:
+        - img [ref=e13]
+        - text: 总览
+      - button "智能报告" [ref=e18] [cursor=pointer]:
+        - img [ref=e19]
+        - text: 智能报告
+      - button "聊天分析" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+        - text: 聊天分析
+      - button "期权链" [ref=e25] [cursor=pointer]:
+        - img [ref=e26]
+        - text: 期权链
+      - button "策略回测" [ref=e30] [cursor=pointer]:
+        - img [ref=e31]
+        - text: 策略回测
+      - button "新闻影响" [ref=e35] [cursor=pointer]:
+        - img [ref=e36]
+        - text: 新闻影响
+      - button "宏观数据" [ref=e42] [cursor=pointer]:
+        - img [ref=e43]
+        - text: 宏观数据
+      - button "模拟交易" [ref=e46] [cursor=pointer]:
+        - img [ref=e47]
+        - text: 模拟交易
+      - button "时间机器" [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+        - text: 时间机器
+      - button "市场情绪" [ref=e55] [cursor=pointer]:
+        - img [ref=e56]
+        - text: 市场情绪
+      - button "学院" [ref=e61] [cursor=pointer]:
+        - img [ref=e62]
+        - text: 学院
+      - button "反馈" [ref=e65] [cursor=pointer]:
+        - img [ref=e66]
+        - text: 反馈
+      - button "管理后台" [ref=e68] [cursor=pointer]:
+        - img [ref=e69]
+        - text: 管理后台
+    - generic [ref=e72]:
+      - generic [ref=e73]: 风险概览
+      - generic [ref=e74]: "42"
+      - generic [ref=e75]: 中等
+  - generic [ref=e78]:
+    - generic [ref=e79]:
+      - generic [ref=e80]:
+        - img
+        - textbox "搜索资产、市场、报告..." [ref=e81]
+      - generic [ref=e82]:
+        - generic [ref=e85]:
+          - generic [ref=e86]: 市场已收盘
+          - generic [ref=e87]: "当前时间: 08:12:43 PM"
+        - button "English" [ref=e88] [cursor=pointer]:
+          - img [ref=e89]
+          - text: English
+        - button [ref=e94] [cursor=pointer]:
+          - img [ref=e95]
+        - button [ref=e98] [cursor=pointer]:
+          - img [ref=e99]
+        - button [ref=e102] [cursor=pointer]:
+          - img [ref=e103]
+    - generic [ref=e384]:
+      - generic [ref=e385]:
+        - generic [ref=e386]:
+          - heading "市场总览" [level=1] [ref=e387]
+          - paragraph [ref=e388]: 面向研究、监控和分发的金融工作台首页。
+        - generic [ref=e389]: "最近更新: 2 分钟前 · 5/24/2026"
+      - generic [ref=e523]:
+        - generic [ref=e524]:
+          - generic [ref=e525]: S&P 500
+          - generic [ref=e526]:
+            - generic [ref=e527]:
+              - generic [ref=e528]: "745.92"
+              - generic [ref=e529]: +0.43%
+            - img [ref=e530]
+        - generic [ref=e532]:
+          - generic [ref=e533]: NASDAQ 100
+          - generic [ref=e534]:
+            - generic [ref=e535]:
+              - generic [ref=e536]: "717.25"
+              - generic [ref=e537]: +0.40%
+            - img [ref=e538]
+        - generic [ref=e540]:
+          - generic [ref=e541]: DOW JONES
+          - generic [ref=e542]:
+            - generic [ref=e543]:
+              - generic [ref=e544]: "506.13"
+              - generic [ref=e545]: +0.61%
+            - img [ref=e546]
+      - generic [ref=e390]:
+        - generic [ref=e391]:
+          - heading "市场表现" [level=3] [ref=e393]
+          - generic [ref=e394]:
+            - generic [ref=e395]:
+              - generic [ref=e396]:
+                - generic [ref=e397]: $2,847,632.18
+                - generic [ref=e398]: +24,729.18 (0.88%)
+              - generic [ref=e399]: 1D · 1W · 1M · YTD
+            - img [ref=e401]
+        - generic [ref=e404]:
+          - generic [ref=e405]:
+            - heading "资产配置" [level=3] [ref=e407]
+            - generic [ref=e410]:
+              - generic [ref=e411]: Assets
+              - generic [ref=e412]: $2.85M
+            - generic [ref=e413]:
+              - generic [ref=e414]:
+                - generic [ref=e415]: Equities
+                - generic [ref=e416]: 58.0%
+              - generic [ref=e417]:
+                - generic [ref=e418]: Fixed Income
+                - generic [ref=e419]: 16.0%
+              - generic [ref=e420]:
+                - generic [ref=e421]: Alternatives
+                - generic [ref=e422]: 10.0%
+              - generic [ref=e423]:
+                - generic [ref=e424]: Commodities
+                - generic [ref=e425]: 8.0%
+              - generic [ref=e426]:
+                - generic [ref=e427]: Cash
+                - generic [ref=e428]: 8.0%
+          - generic [ref=e429]:
+            - heading "风险概览" [level=3] [ref=e431]
+            - generic [ref=e432]:
+              - generic [ref=e433]:
+                - generic [ref=e434]: "42"
+                - generic [ref=e435]: 中等
+              - generic [ref=e438]:
+                - generic [ref=e439]:
+                  - generic [ref=e440]: Volatility
+                  - generic [ref=e441]: 12.45%
+                - generic [ref=e442]:
+                  - generic [ref=e443]: VaR (95%)
+                  - generic [ref=e444]: "-$78,430"
+                - generic [ref=e445]:
+                  - generic [ref=e446]: Max DD
+                  - generic [ref=e447]: "-12.32%"
+        - generic [ref=e448]:
+          - generic [ref=e449]:
+            - generic [ref=e450]:
+              - heading "市场观察" [level=3] [ref=e451]
+              - paragraph [ref=e452]: 核心资产的实时追踪与快速分发。
+            - button "自定义" [ref=e453] [cursor=pointer]
+          - generic [ref=e548]:
+            - generic [ref=e549]:
+              - generic [ref=e550]:
+                - generic [ref=e551]: AAPL
+                - generic [ref=e552]: Alpaca Markets (IEX)
+              - generic [ref=e553]:
+                - generic [ref=e554]: $308.81
+                - generic [ref=e555]: +3.74 / 1.23%
+            - generic [ref=e556]:
+              - generic [ref=e557]:
+                - generic [ref=e558]: NVDA
+                - generic [ref=e559]: Alpaca Markets (IEX)
+              - generic [ref=e560]:
+                - generic [ref=e561]: $215.34
+                - generic [ref=e562]: "-4.13 / -1.88%"
+      - generic [ref=e454]:
+        - generic [ref=e455]:
+          - generic [ref=e456]:
+            - heading "市场图表" [level=3] [ref=e457]
+            - paragraph [ref=e458]: 用于快速判断趋势、波动和关键价位。
+          - generic [ref=e460]:
+            - generic [ref=e461]: AAPL · 1D · NASDAQ
+            - generic [ref=e462]: 193.92 → 195.89
+        - generic [ref=e500]:
+          - generic [ref=e501]:
+            - heading "AI 市场洞察" [level=3] [ref=e503]
+            - generic [ref=e504]:
+              - img [ref=e506]
+              - generic [ref=e508]:
+                - generic [ref=e509]: AI
+                - paragraph [ref=e510]: 科技与大盘风格资产保持相对强势，当前更适合把注意力放在盈利兑现、波动扩张和资金轮动信号上。
+          - generic [ref=e511]:
+            - generic [ref=e512]:
+              - heading "市场新闻" [level=3] [ref=e513]
+              - paragraph [ref=e514]: 用于快速扫描宏观、政策与科技板块 headline。
+            - generic [ref=e515]:
+              - generic [ref=e563]:
+                - generic [ref=e564]:
+                  - img [ref=e565]
+                  - text: The Motley Fool Cached
+                - generic [ref=e568]: Why Patient Investors Should Not Read Too Much Into Late May Volatility
+                - generic [ref=e569]: Despite current market volatility driven by geopolitical conflicts, inflation concerns, and recession fears, patient long-term investors should ignore short-term emotional swings. Historical data shows the S&P 500 has consistently recovered from recessions and bear markets since the 1950s. The article recommends a simple strategy of buying index funds and maintaining discipline through market cycles, emphasizing that temperament matters more than intelligence in investing.
+              - generic [ref=e570]:
+                - generic [ref=e571]:
+                  - img [ref=e572]
+                  - text: The Motley Fool Cached
+                - generic [ref=e575]: 3 Ways to Become a Millionaire by Retirement
+                - generic [ref=e576]: "The article outlines three investment strategies to accumulate $1 million by retirement: investing in S&P 500 ETFs for steady long-term growth, diversifying across growth-focused ETFs for faster accumulation, and curating a personalized stock portfolio for maximum returns. Consistency and time are key factors, with starting early allowing compound growth to work in investors' favor."
+              - generic [ref=e577]:
+                - generic [ref=e578]:
+                  - img [ref=e579]
+                  - text: Benzinga Cached
+                - generic [ref=e582]: "Eight Weeks Up, And Even A Hawkish Fed Can't Stop It: This Week On Wall Street"
+                - generic [ref=e583]: The S&P 500 achieved its eighth consecutive weekly gain despite a hawkish Federal Reserve signaling potential rate hikes if inflation remains sticky. Markets now price in an 82% probability of a rate hike by year-end. While manufacturing PMI hit a 48-month high driven by AI infrastructure spending, consumer sentiment plummeted to a historic low of 44.8, creating a disconnect between record stock markets and depressed Main Street conditions. Nvidia delivered record earnings with $81.62B revenue and $91B Q2 guidance, along with an $80B buyback.

@@ -1,0 +1,787 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e26]:
+    - complementary [ref=e27]:
+      - generic [ref=e28]:
+        - generic [ref=e29]: "N"
+        - generic [ref=e30]:
+          - generic [ref=e31]: NUX
+          - generic [ref=e32]: AI Research Terminal
+      - navigation [ref=e33]:
+        - button "总览" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+          - text: 总览
+        - button "智能报告" [ref=e40] [cursor=pointer]:
+          - img [ref=e41]
+          - text: 智能报告
+        - button "聊天分析" [ref=e44] [cursor=pointer]:
+          - img [ref=e45]
+          - text: 聊天分析
+        - button "期权链" [ref=e47] [cursor=pointer]:
+          - img [ref=e48]
+          - text: 期权链
+        - button "策略回测" [ref=e52] [cursor=pointer]:
+          - img [ref=e53]
+          - text: 策略回测
+        - button "新闻影响" [ref=e57] [cursor=pointer]:
+          - img [ref=e58]
+          - text: 新闻影响
+        - button "宏观数据" [ref=e64] [cursor=pointer]:
+          - img [ref=e65]
+          - text: 宏观数据
+        - button "模拟交易" [ref=e68] [cursor=pointer]:
+          - img [ref=e69]
+          - text: 模拟交易
+        - button "时间机器" [ref=e73] [cursor=pointer]:
+          - img [ref=e74]
+          - text: 时间机器
+        - button "市场情绪" [ref=e77] [cursor=pointer]:
+          - img [ref=e78]
+          - text: 市场情绪
+        - button "学院" [ref=e83] [cursor=pointer]:
+          - img [ref=e84]
+          - text: 学院
+        - button "反馈" [ref=e87] [cursor=pointer]:
+          - img [ref=e88]
+          - text: 反馈
+        - button "管理后台" [ref=e90] [cursor=pointer]:
+          - img [ref=e91]
+          - text: 管理后台
+      - generic [ref=e94]:
+        - generic [ref=e95]: 风险概览
+        - generic [ref=e96]: "42"
+        - generic [ref=e97]: 中等
+    - generic [ref=e100]:
+      - generic [ref=e101]:
+        - generic [ref=e102]:
+          - img
+          - textbox "搜索资产、市场、报告..." [ref=e103]
+        - generic [ref=e104]:
+          - generic [ref=e107]:
+            - generic [ref=e108]: 市场已收盘
+            - generic [ref=e109]: "当前时间: 07:41:20 PM"
+          - button "English" [ref=e110] [cursor=pointer]:
+            - img [ref=e111]
+            - text: English
+          - button [ref=e116] [cursor=pointer]:
+            - img [ref=e117]
+          - button [ref=e120] [cursor=pointer]:
+            - img [ref=e121]
+          - button [ref=e124] [cursor=pointer]:
+            - img [ref=e125]
+      - generic [ref=e818]:
+        - generic [ref=e821]:
+          - generic [ref=e822]:
+            - generic [ref=e825]: NUX
+            - heading "AI 股票分析报告" [level=2] [ref=e826]
+            - paragraph [ref=e827]: 整合行情、基本面、新闻与实验性另类信号的研究型报告。
+            - generic [ref=e828]:
+              - generic [ref=e863]: DeepSeek
+              - generic [ref=e864]: AAPL 当前研究对象
+              - generic [ref=e829]: 仅供学习与研究，不构成投资建议。
+          - generic [ref=e830]:
+            - generic [ref=e831]: 股票代码
+            - generic [ref=e832]:
+              - generic [ref=e833]:
+                - img
+                - textbox "NVDA" [ref=e834]: AAPL
+              - button "重新生成报告" [ref=e865] [cursor=pointer]:
+                - img [ref=e866]
+                - text: 重新生成报告
+        - generic [ref=e868]:
+          - generic [ref=e869]:
+            - img [ref=e871]
+            - heading "继续研究" [level=3] [ref=e873]
+          - generic [ref=e875]:
+            - button "查看期权链" [ref=e876] [cursor=pointer]
+            - button "运行回测" [ref=e877] [cursor=pointer]
+            - button "分析新闻影响" [ref=e878] [cursor=pointer]
+            - button "查看宏观背景" [ref=e879] [cursor=pointer]
+            - button "打开聊天追问" [ref=e880] [cursor=pointer]
+        - generic [ref=e881]:
+          - generic [ref=e882]: 数据源状态
+          - generic [ref=e883]:
+            - generic [ref=e884]:
+              - generic [ref=e886]:
+                - generic [ref=e887]: Quote
+                - generic [ref=e888]: 成功
+              - paragraph [ref=e890]: Alpaca Markets (IEX)
+            - generic [ref=e893]:
+              - generic [ref=e894]: Fundamentals
+              - generic [ref=e895]: 成功
+            - generic [ref=e897]:
+              - generic [ref=e899]:
+                - generic [ref=e900]: News
+                - generic [ref=e901]: 成功
+              - paragraph [ref=e903]: 5 items
+            - generic [ref=e904]:
+              - generic [ref=e906]:
+                - generic [ref=e907]: Verified News
+                - generic [ref=e908]: 成功
+              - paragraph [ref=e910]: 5 items
+            - generic [ref=e911]:
+              - generic [ref=e913]:
+                - generic [ref=e914]: SEC Filings
+                - generic [ref=e915]: 成功
+              - paragraph [ref=e917]: available
+            - generic [ref=e918]:
+              - generic [ref=e920]:
+                - generic [ref=e921]: Official Sources
+                - generic [ref=e922]: 成功
+              - paragraph [ref=e924]: available
+            - generic [ref=e925]:
+              - generic [ref=e927]:
+                - generic [ref=e928]: Price History
+                - generic [ref=e929]: 成功
+              - paragraph [ref=e931]: 90 real historical close points
+            - generic [ref=e934]:
+              - generic [ref=e935]: Whisper
+              - generic [ref=e936]: 成功
+            - generic [ref=e938]:
+              - generic [ref=e940]:
+                - generic [ref=e941]: Insider Trading
+                - generic [ref=e942]: 成功
+              - paragraph [ref=e944]: 20 trades
+            - generic [ref=e945]:
+              - generic [ref=e947]:
+                - generic [ref=e948]: AI Analysis
+                - generic [ref=e949]: 成功
+              - paragraph [ref=e951]: deepseek-v4-pro
+        - generic [ref=e952]:
+          - generic [ref=e953]:
+            - img [ref=e955]
+            - heading "市场快照" [level=3] [ref=e957]
+          - generic [ref=e960]:
+            - generic [ref=e961]:
+              - generic [ref=e962]: 市场快照
+              - generic [ref=e963]:
+                - generic [ref=e964]:
+                  - generic [ref=e965]: AAPL
+                  - generic [ref=e966]: "来源: Alpaca Markets (IEX)"
+                  - generic [ref=e967]: 真实行情
+                - generic [ref=e968]:
+                  - generic [ref=e969]: $308.81
+                  - generic [ref=e970]: +3.74 (1.23%)
+            - generic [ref=e971]:
+              - generic [ref=e972]: 估算隐含波动率
+              - generic [ref=e973]: 17.0%
+              - paragraph [ref=e974]: 基于当前行情服务的启发式波动率估算，仅用于研究参考。
+            - generic [ref=e975]:
+              - generic [ref=e976]: 数据质量
+              - generic [ref=e977]: 真实行情
+              - paragraph [ref=e978]: 当前行情来自已识别的数据源，仍需注意延迟和覆盖范围。
+        - generic [ref=e979]:
+          - generic [ref=e980]:
+            - img [ref=e982]
+            - heading "公司基本面" [level=3] [ref=e986]
+          - generic [ref=e988]:
+            - generic [ref=e989]:
+              - generic [ref=e990]:
+                - heading "Apple Inc." [level=4] [ref=e991]
+                - paragraph [ref=e992]: AAPL
+                - paragraph [ref=e993]: Apple is among the largest companies in the world, with a broad portfolio of hardware and software products targeted at consumers and businesses. Apple's iPhone makes up a majority of the firm sales, and Apple's other products like Mac, iPad, and Watch are designed around the iPhone as the focal point of an expansive software ecosystem. Apple has progressively worked to add new applications, like streaming video, subscription bundles, and augmented reality. The firm designs its own software and semiconductors while working with subcontractors like Foxconn and TSMC to build its products and chips. Slightly less than half of Apple's sales come directly through its flagship stores, with a majority of sales coming indirectly through partnerships and distribution.
+              - link "公司官网" [ref=e994] [cursor=pointer]:
+                - /url: https://www.apple.com
+                - img [ref=e995]
+                - text: 公司官网
+            - generic [ref=e1000]:
+              - generic [ref=e1001]:
+                - generic [ref=e1002]: 市值
+                - generic [ref=e1003]: $4.54T
+              - generic [ref=e1004]:
+                - generic [ref=e1005]: 板块
+                - generic [ref=e1006]: ELECTRONIC COMPUTERS
+              - generic [ref=e1007]:
+                - generic [ref=e1008]: 行业
+                - generic [ref=e1009]: ELECTRONIC COMPUTERS
+              - generic [ref=e1010]:
+                - generic [ref=e1011]: Beta / 市盈率
+                - generic [ref=e1012]: 1.08 / 37.0
+              - generic [ref=e1013]:
+                - generic [ref=e1014]: 每股收益
+                - generic [ref=e1015]: $8.29
+              - generic [ref=e1016]:
+                - generic [ref=e1017]: 营收
+                - generic [ref=e1018]: $451.44B
+        - generic [ref=e1019]:
+          - generic [ref=e1020]:
+            - img [ref=e1022]
+            - heading "最新新闻" [level=3] [ref=e1025]
+          - generic [ref=e1027]:
+            - generic [ref=e1028]:
+              - generic [ref=e1029]: 新闻情绪基于可获得的标题与摘要自动估计，可能并不完整。
+              - generic [ref=e1030]:
+                - generic [ref=e1031]: 新闻情绪分布
+                - generic [ref=e1034]:
+                  - img [ref=e1035]:
+                    - generic [ref=e1037]:
+                      - generic [ref=e1923]: 正面
+                      - generic [ref=e1925]: 中性
+                      - generic [ref=e1927]: 负面
+                    - generic [ref=e1045]:
+                      - generic [ref=e1047]: "0"
+                      - generic [ref=e1049]: "1"
+                      - generic [ref=e1051]: "2"
+                      - generic [ref=e1053]: "3"
+                      - generic [ref=e1055]: "4"
+                  - generic:
+                    - generic:
+                      - paragraph: 中性
+                      - list:
+                        - listitem: "value : 1"
+              - generic [ref=e1063]:
+                - article [ref=e1064]:
+                  - generic [ref=e1065]:
+                    - generic [ref=e1066]: The Motley Fool Cached
+                    - generic [ref=e1067]: •
+                    - generic [ref=e1068]: 5/24/2026, 5:25:00 PM
+                    - generic [ref=e1069]: •
+                    - generic [ref=e1070]: 正面
+                  - generic [ref=e1071]: 英文原文标题
+                  - heading "3 Reasons to Buy Roku Stock Like There's No Tomorrow" [level=4] [ref=e1072]
+                  - paragraph [ref=e1073]: 以下为来源提供的英文摘要，后续可启用 AI 中文摘要。
+                  - paragraph [ref=e1074]: Roku's stock has underperformed despite strong business fundamentals. The streaming platform has grown to over 100 million households and is shifting focus from device sales to monetizing users through advertising and subscriptions. Platform revenue surged 28% year-over-year, with advertising and subscription revenues both showing strong growth, positioning Roku for continued upside despite cyclical ad market risks.
+                  - generic [ref=e1075]:
+                    - generic [ref=e1076]: "来源: The Motley Fool Cached"
+                    - link "打开原文" [ref=e1077] [cursor=pointer]:
+                      - /url: https://www.fool.com/investing/2026/05/24/3-reasons-buy-roku-stock-like-no-tomorrow/?source=iedfolrf0000001
+                      - text: 打开原文
+                      - img [ref=e1078]
+                - article [ref=e1082]:
+                  - generic [ref=e1083]:
+                    - generic [ref=e1084]: The Motley Fool Cached
+                    - generic [ref=e1085]: •
+                    - generic [ref=e1086]: 5/24/2026, 2:30:00 AM
+                    - generic [ref=e1087]: •
+                    - generic [ref=e1088]: 正面
+                  - generic [ref=e1089]: 英文原文标题
+                  - heading "37.4% of Berkshire Hathaway's $330 Billion Portfolio Is Parked in 3 Artificial Intelligence (AI) Stocks" [level=4] [ref=e1090]
+                  - paragraph [ref=e1091]: 以下为来源提供的英文摘要，后续可启用 AI 中文摘要。
+                  - paragraph [ref=e1092]: "Despite not chasing trends, Berkshire Hathaway has over one-third of its $330 billion portfolio invested in three AI-focused stocks: Apple (20.7% weighting), Alphabet (6.8% weighting), and Coca-Cola. Under new CEO Greg Abel, Berkshire nearly tripled its Alphabet position in Q1 2026. All three companies are leveraging AI to enhance their core businesses—Apple through Apple Intelligence features, Alphabet through AI-enhanced Google Search generating record revenue, and Coca-Cola through AI-driven product development and cloud partnerships."
+                  - generic [ref=e1093]:
+                    - generic [ref=e1094]: "来源: The Motley Fool Cached"
+                    - link "打开原文" [ref=e1095] [cursor=pointer]:
+                      - /url: https://www.fool.com/investing/2026/05/23/374-berkshire-hathaways-330-billion-3-ai-stocks/?source=iedfolrf0000001
+                      - text: 打开原文
+                      - img [ref=e1096]
+                - article [ref=e1100]:
+                  - generic [ref=e1101]:
+                    - generic [ref=e1102]: The Motley Fool Cached
+                    - generic [ref=e1103]: •
+                    - generic [ref=e1104]: 5/24/2026, 12:03:00 AM
+                    - generic [ref=e1105]: •
+                    - generic [ref=e1106]: 正面
+                  - generic [ref=e1107]: 英文原文标题
+                  - heading "This \"Magnificent Seven\" Stock Is the Worst Performer of 2026. Is It Finally a Buy?" [level=4] [ref=e1108]
+                  - paragraph [ref=e1109]: 以下为来源提供的英文摘要，后续可启用 AI 中文摘要。
+                  - paragraph [ref=e1110]: Microsoft is the worst-performing Magnificent Seven stock in 2026, down 13% despite accelerating business fundamentals. The company's fiscal Q3 revenue grew 18% with AI products generating a $37 billion annual run rate, but massive capital expenditures ($190 billion expected in 2026) are pressuring margins. Trading at a relatively low forward P/E of 22, Microsoft may offer value for long-term investors willing to tolerate near-term risks from its costly AI infrastructure build-out.
+                  - generic [ref=e1111]:
+                    - generic [ref=e1112]: "来源: The Motley Fool Cached"
+                    - link "打开原文" [ref=e1113] [cursor=pointer]:
+                      - /url: https://www.fool.com/investing/2026/05/23/this-magnificent-seven-stock-is-the-worst-performe/?source=iedfolrf0000001
+                      - text: 打开原文
+                      - img [ref=e1114]
+                - article [ref=e1118]:
+                  - generic [ref=e1119]:
+                    - generic [ref=e1120]: Benzinga Cached
+                    - generic [ref=e1121]: •
+                    - generic [ref=e1122]: 5/23/2026, 4:53:17 AM
+                    - generic [ref=e1123]: •
+                    - generic [ref=e1124]: 中性
+                  - generic [ref=e1125]: 英文原文标题
+                  - heading "Oura's IPO Could Reveal Whether Wellness Tech Is Finally Wall Street-Ready" [level=4] [ref=e1126]
+                  - paragraph [ref=e1127]: 以下为来源提供的英文摘要，后续可启用 AI 中文摘要。
+                  - paragraph [ref=e1128]: Smart ring maker Oura Health is preparing for an IPO that could serve as a key test for whether public markets are ready to support consumer-facing health technology companies. Unlike earlier wearable makers, Oura relies on a subscription model for health insights rather than just device sales. The company's debut comes as the digital health sector has undergone a repricing after pandemic-era excesses, with 620 digital health ventures exiting between 2023-2025 for $36.3 billion. However, Oura faces competition from tech giants like Apple and Samsung, and must prove it can scale beyond its core enthusiast base.
+                  - generic [ref=e1129]:
+                    - generic [ref=e1130]: "来源: Benzinga Cached"
+                    - link "打开原文" [ref=e1131] [cursor=pointer]:
+                      - /url: https://www.benzinga.com/markets/private-markets/26/05/52758922/ouras-ipo-could-reveal-whether-wellness-tech-is-finally-wall-street-ready?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel
+                      - text: 打开原文
+                      - img [ref=e1132]
+                - article [ref=e1136]:
+                  - generic [ref=e1137]:
+                    - generic [ref=e1138]: The Motley Fool Cached
+                    - generic [ref=e1139]: •
+                    - generic [ref=e1140]: 5/23/2026, 2:23:49 AM
+                    - generic [ref=e1141]: •
+                    - generic [ref=e1142]: 正面
+                  - generic [ref=e1143]: 英文原文标题
+                  - heading "Market Indexes Shake Off the Blues for a Green Friday Finish" [level=4] [ref=e1144]
+                  - paragraph [ref=e1145]: 以下为来源提供的英文摘要，后续可启用 AI 中文摘要。
+                  - paragraph [ref=e1146]: U.S. stock market indexes reached record highs on Friday, with the Dow Jones gaining 0.9%, S&P 500 up 0.7%, and Nasdaq Composite rising 0.5%. Bond yields fell as Secretary of State Marco Rubio signaled progress in Iran peace talks, easing geopolitical tensions and oil price pressures. The S&P 500 is on track for its eighth consecutive weekly gain, driven by tech stocks and strong individual performers like Qualcomm and Apple.
+                  - generic [ref=e1147]:
+                    - generic [ref=e1148]: "来源: The Motley Fool Cached"
+                    - link "打开原文" [ref=e1149] [cursor=pointer]:
+                      - /url: https://www.fool.com/investing/2026/05/22/market-indexes-shake-off-the-blues-for-a-green-fri/?source=iedfolrf0000001
+                      - text: 打开原文
+                      - img [ref=e1150]
+            - generic [ref=e1154]:
+              - generic [ref=e1155]: Whisper 背景
+              - paragraph [ref=e1156]: "StockTwits (RapidAPI) social sentiment: 1 real sources with 98 total signal strength. Overall mood is bullish. Whisper 数据来自 Finnhub 的真实社交媒体信号，属于实验性另类信号，不应视为完整或经过验证的社交媒体数据集。"
+        - generic [ref=e1157]:
+          - generic [ref=e1158]:
+            - img [ref=e1160]
+            - heading "内幕交易监控" [level=3] [ref=e1165]
+          - generic [ref=e1167]:
+            - generic [ref=e1168]:
+              - generic [ref=e1169]:
+                - generic [ref=e1170]: 净流向
+                - generic [ref=e1171]: +35.2M
+              - generic [ref=e1172]:
+                - generic [ref=e1173]: 总买入
+                - generic [ref=e1174]: 64.1M
+              - generic [ref=e1175]:
+                - generic [ref=e1176]: 总卖出
+                - generic [ref=e1177]: 28.9M
+              - generic [ref=e1178]:
+                - generic [ref=e1179]: 情绪
+                - generic [ref=e1180]: Bullish 🟢
+            - generic [ref=e1181]:
+              - generic [ref=e1182]: 近期交易
+              - table [ref=e1184]:
+                - rowgroup [ref=e1185]:
+                  - row "姓名 职位 类型 股数 价格 日期" [ref=e1186]:
+                    - columnheader "姓名" [ref=e1187]
+                    - columnheader "职位" [ref=e1188]
+                    - columnheader "类型" [ref=e1189]
+                    - columnheader "股数" [ref=e1190]
+                    - columnheader "价格" [ref=e1191]
+                    - columnheader "日期" [ref=e1192]
+                - rowgroup [ref=e1193]:
+                  - row "WAGNER SUSAN Officer BUY 1.1K $0 2026-02-24" [ref=e1194]:
+                    - cell "WAGNER SUSAN" [ref=e1195]
+                    - cell "Officer" [ref=e1196]
+                    - cell "BUY" [ref=e1197]:
+                      - generic [ref=e1198]: BUY
+                    - cell "1.1K" [ref=e1199]
+                    - cell "$0" [ref=e1200]
+                    - cell "2026-02-24" [ref=e1201]
+                  - row "SUGAR RONALD D Officer BUY 1.1K $0 2026-02-24" [ref=e1202]:
+                    - cell "SUGAR RONALD D" [ref=e1203]
+                    - cell "Officer" [ref=e1204]
+                    - cell "BUY" [ref=e1205]:
+                      - generic [ref=e1206]: BUY
+                    - cell "1.1K" [ref=e1207]
+                    - cell "$0" [ref=e1208]
+                    - cell "2026-02-24" [ref=e1209]
+                  - row "LOZANO MONICA C Officer BUY 1.1K $0 2026-02-24" [ref=e1210]:
+                    - cell "LOZANO MONICA C" [ref=e1211]
+                    - cell "Officer" [ref=e1212]
+                    - cell "BUY" [ref=e1213]:
+                      - generic [ref=e1214]: BUY
+                    - cell "1.1K" [ref=e1215]
+                    - cell "$0" [ref=e1216]
+                    - cell "2026-02-24" [ref=e1217]
+                  - row "LEVINSON ARTHUR D Officer SELL 1.1K $0 2026-02-26" [ref=e1218]:
+                    - cell "LEVINSON ARTHUR D" [ref=e1219]
+                    - cell "Officer" [ref=e1220]
+                    - cell "SELL" [ref=e1221]:
+                      - generic [ref=e1222]: SELL
+                    - cell "1.1K" [ref=e1223]
+                    - cell "$0" [ref=e1224]
+                    - cell "2026-02-26" [ref=e1225]
+                  - row "LEVINSON ARTHUR D Officer BUY 1.0K $0 2026-02-24" [ref=e1226]:
+                    - cell "LEVINSON ARTHUR D" [ref=e1227]
+                    - cell "Officer" [ref=e1228]
+                    - cell "BUY" [ref=e1229]:
+                      - generic [ref=e1230]: BUY
+                    - cell "1.0K" [ref=e1231]
+                    - cell "$0" [ref=e1232]
+                    - cell "2026-02-24" [ref=e1233]
+        - generic [ref=e1234]:
+          - generic [ref=e1235]:
+            - img [ref=e1237]
+            - heading "来源可信度中心" [level=3] [ref=e1240]
+          - generic [ref=e1242]:
+            - generic [ref=e1243]:
+              - generic [ref=e1245]: AAPL / 来源可信度中心
+              - generic [ref=e1247]:
+                - generic [ref=e1250]:
+                  - img [ref=e1251]
+                  - generic [ref=e1254]: "82"
+                  - generic [ref=e1255]: HIGH
+                - generic [ref=e1257]: 综合评分
+              - generic [ref=e1259]: "模式: 规则 + AI 审查"
+              - generic [ref=e1260]:
+                - generic [ref=e1261]:
+                  - generic [ref=e1262]: 官方来源
+                  - generic [ref=e1263]: "4"
+                - generic [ref=e1264]:
+                  - generic [ref=e1265]: SEC 文件
+                  - generic [ref=e1266]: "10"
+                - generic [ref=e1267]:
+                  - generic [ref=e1268]: 可信新闻
+                  - generic [ref=e1269]: "5"
+                - generic [ref=e1270]:
+                  - generic [ref=e1271]: 高可信新闻
+                  - generic [ref=e1272]: "0"
+            - generic [ref=e1273]: 来源可信度评分基于已有报告数据自动汇总，仅供学习研究使用，不构成投资建议。
+            - generic [ref=e1274]:
+              - generic [ref=e1275]:
+                - generic [ref=e1276]:
+                  - img [ref=e1277]
+                  - text: 优势信号
+                - list [ref=e1280]:
+                  - listitem [ref=e1281]: 暂无可解释信号。
+                  - listitem [ref=e1282]: 暂无可解释信号。
+                  - listitem [ref=e1283]: 暂无可解释信号。
+                  - listitem [ref=e1284]: 暂无可解释信号。
+                  - listitem [ref=e1285]: 暂无可解释信号。
+                  - listitem [ref=e1286]: 暂无可解释信号。
+              - generic [ref=e1287]:
+                - generic [ref=e1288]:
+                  - img [ref=e1289]
+                  - text: 风险提示
+                - list [ref=e1291]:
+                  - listitem [ref=e1292]: 暂无明显风险提示。
+              - generic [ref=e1293]:
+                - generic [ref=e1294]:
+                  - img [ref=e1295]
+                  - text: 说明
+                - list [ref=e1298]:
+                  - listitem [ref=e1299]: 暂无可解释信号。
+                  - listitem [ref=e1300]: 暂无可解释信号。
+                  - listitem [ref=e1301]: 已包含 DeepSeek 权威性审查信号。
+            - button "详细来源数据 +" [ref=e1303] [cursor=pointer]:
+              - generic [ref=e1304]: 详细来源数据
+              - generic [ref=e1305]: +
+        - generic [ref=e1306]:
+          - generic [ref=e1307]:
+            - img [ref=e1309]
+            - heading "报告数据证据层" [level=3] [ref=e1311]
+          - generic [ref=e1313]:
+            - generic [ref=e1314]:
+              - generic [ref=e1315]:
+                - generic [ref=e1316]: 报告数据证据层
+                - paragraph [ref=e1317]: 用真实可用的数据支撑 AI 解读，包括价格历史、新闻情绪、数据源状态、基本面和来源可信度。
+              - generic [ref=e1318]: 仅供研究
+            - generic [ref=e1319]:
+              - generic [ref=e1320]:
+                - generic [ref=e1321]:
+                  - heading "价格趋势" [level=4] [ref=e1322]
+                  - generic [ref=e1323]:
+                    - img [ref=e1324]
+                    - button "1M" [ref=e1326] [cursor=pointer]
+                    - button "3M" [ref=e1327] [cursor=pointer]
+                    - button "6M" [ref=e1328] [cursor=pointer]
+                    - button "MAX" [ref=e1329] [cursor=pointer]
+                - img [ref=e1333]:
+                  - generic [ref=e1335]:
+                    - generic [ref=e1934]: 2026-01-23
+                    - generic [ref=e1936]: 2026-02-17
+                    - generic [ref=e1938]: 2026-03-11
+                    - generic [ref=e1940]: 2026-04-02
+                    - generic [ref=e1942]: 2026-04-27
+                    - generic [ref=e1944]: 2026-05-22
+                  - generic [ref=e1351]:
+                    - generic [ref=e1353]: "242"
+                    - generic [ref=e1355]: "262"
+                    - generic [ref=e1357]: "282"
+                    - generic [ref=e1359]: "313"
+                - generic [ref=e1549]:
+                  - generic [ref=e1552]: 收盘
+                  - generic [ref=e1555]: SMA 5
+                  - generic [ref=e1558]: SMA 20
+              - generic [ref=e1559]:
+                - generic [ref=e1560]:
+                  - img [ref=e1561]
+                  - heading "新闻情绪分布" [level=4] [ref=e1564]
+                - img [ref=e1568]:
+                  - generic [ref=e1569]:
+                    - generic [ref=e2129]:
+                      - img [ref=e2131]
+                      - img [ref=e2133]
+                    - generic [ref=e2134]:
+                      - generic [ref=e2136]: 80.0%
+                      - generic [ref=e2138]: 20.0%
+                - generic [ref=e1580]:
+                  - generic [ref=e1581]: "5"
+                  - generic [ref=e1582]: 新闻情绪分布
+                - generic [ref=e1583]:
+                  - generic [ref=e1584]:
+                    - generic [ref=e1585]: 正面
+                    - generic [ref=e1586]: 80.0%
+                  - generic [ref=e1587]:
+                    - generic [ref=e1588]: 中性
+                    - generic [ref=e1589]: 20.0%
+            - generic [ref=e1590]:
+              - generic [ref=e1591]:
+                - img [ref=e1592]
+                - heading "数据可用性" [level=4] [ref=e1596]
+              - generic [ref=e1597]:
+                - generic [ref=e1600]:
+                  - generic [ref=e1601]: 行情
+                  - generic [ref=e1602]: 可用
+                - generic [ref=e1606]:
+                  - generic [ref=e1607]: 基本面
+                  - generic [ref=e1608]: 可用
+                - generic [ref=e1612]:
+                  - generic [ref=e1613]: 新闻
+                  - generic [ref=e1614]: 可用
+                - generic [ref=e1618]:
+                  - generic [ref=e1619]: 可信新闻
+                  - generic [ref=e1620]: 可用
+                - generic [ref=e1624]:
+                  - generic [ref=e1625]: 官方文件
+                  - generic [ref=e1626]: 可用
+                - generic [ref=e1630]:
+                  - generic [ref=e1631]: 官方来源
+                  - generic [ref=e1632]: 可用
+                - generic [ref=e1636]:
+                  - generic [ref=e1637]: AI 引擎
+                  - generic [ref=e1638]: 可用
+            - generic [ref=e1640]:
+              - generic [ref=e1641]:
+                - img [ref=e1642]
+                - heading "基本面快照" [level=4] [ref=e1646]
+              - generic [ref=e1647]:
+                - generic [ref=e1650]:
+                  - img [ref=e1652]
+                  - generic [ref=e1656]:
+                    - generic [ref=e1657]: 市值
+                    - generic [ref=e1658]: $4.54T
+                    - generic [ref=e1659]: ELECTRONIC COMPUTERS
+                - generic [ref=e1661]:
+                  - generic [ref=e1662]:
+                    - img [ref=e1664]
+                    - generic [ref=e1667]:
+                      - generic [ref=e1668]: 市盈率
+                      - generic [ref=e1669]: "37.0"
+                  - generic [ref=e1671]: High
+                - generic [ref=e1673]:
+                  - generic [ref=e1674]:
+                    - img [ref=e1676]
+                    - generic [ref=e1678]:
+                      - generic [ref=e1679]: Beta
+                      - generic [ref=e1680]: "1.08"
+                  - img [ref=e1683]
+                - generic [ref=e1687]:
+                  - img [ref=e1689]
+                  - generic [ref=e1691]:
+                    - generic [ref=e1692]: 每股收益
+                    - generic [ref=e1693]: $8.29
+                    - generic [ref=e1694]: ELECTRONIC COMPUTERS
+                - generic [ref=e1697]:
+                  - img [ref=e1699]
+                  - generic [ref=e1701]:
+                    - generic [ref=e1702]: 营收
+                    - generic [ref=e1703]: $451.44B
+            - generic [ref=e1704]:
+              - generic [ref=e1705]:
+                - img [ref=e1706]
+                - heading "来源可信度摘要" [level=4] [ref=e1709]
+              - generic [ref=e1710]:
+                - generic [ref=e1711]:
+                  - generic [ref=e1712]: 综合评分
+                  - generic [ref=e1713]: 82/100
+                - generic [ref=e1714]:
+                  - generic [ref=e1715]: 可信等级
+                  - generic [ref=e1716]: 高可信
+                - generic [ref=e1717]:
+                  - generic [ref=e1718]: 官方来源
+                  - generic [ref=e1719]: "4"
+                - generic [ref=e1720]:
+                  - generic [ref=e1721]: 可信新闻
+                  - generic [ref=e1722]: "5"
+                - generic [ref=e1723]:
+                  - generic [ref=e1724]: SEC 文件
+                  - generic [ref=e1725]: "10"
+        - generic [ref=e1726]:
+          - generic [ref=e1728]:
+            - heading "AI 研究报告" [level=2] [ref=e1729]
+            - generic [ref=e1730]:
+              - generic [ref=e1731]: DeepSeek
+              - generic [ref=e1732]: 良好
+          - generic [ref=e1733]:
+            - generic [ref=e1734] [cursor=pointer]:
+              - text: 01研究背景
+              - img [ref=e1736]
+            - paragraph [ref=e1739]: 本报告基于提供的结构化数据生成，覆盖苹果公司（AAPL）。可用数据主要包括：来自Alpaca Markets（IEX）的实时行情（价格308.81美元，涨幅1.23%），基础财务指标（市值4.54万亿美元、市盈率37.0倍、每股收益8.29美元、营收4514亿美元），90个交易日的历史价格，5条近期新闻（含已验证新闻），官方来源（苹果官网、投资者关系、新闻室）以及SEC EDGAR提交的10份文件（10-K、10-Q、8-K）。此外，还包括Stocktwits的社交情绪数据和内部交易记录。然而，报告缺乏详细的财务报表（如毛利率、净利润、现金流、资产负债表）、行业可比数据、分析师预期、期权链以及长期历史估值范围等深度分析所需信息。因此，本报告适合用于了解苹果的基本状况、股价近期表现、市场情绪和官方文件概览，但无法回答关于估值合理性、财务健康深度评估或相对于同行的竞争力等问题。需要注意的是，行情数据来源为Alpaca IEX，其真实性和延迟情况可能影响实时判断。报告仅供教育研究目的。
+          - generic [ref=e1740]:
+            - generic [ref=e1741] [cursor=pointer]:
+              - text: 02核心摘要
+              - img [ref=e1743]
+            - list [ref=e1746]:
+              - listitem [ref=e1747]:
+                - strong [ref=e1748]: 行情质量
+                - text: ：当前报价308.81美元来自Alpaca Markets（IEX），数据显示今日上涨1.23%，波动率指标0.17。但该报价可能为实时或略有延迟，且缺乏历史对比，无法评估波动率高低。
+              - listitem [ref=e1749]:
+                - strong [ref=e1750]: 基本面概览
+                - text: ：苹果公司市值高达4.54万亿美元，市盈率37.0倍，营收4514亿美元，每股收益8.29美元，属于电子计算机行业。这些基础指标显示公司规模庞大，但缺少净利润率、增长率和分部细节，无法深入估值。
+              - listitem [ref=e1751]:
+                - strong [ref=e1752]: 新闻与情绪
+                - text: ：近期5条新闻中，4条为正面情绪、1条中性，无负面，总体偏向积极。但新闻多涉及行业或竞争，仅间接提及苹果，且来源权威性一般。社交情绪（Stocktwits）也呈现“Very Positive”，内部交易记录显示净买入，暗示内部人士信心。
+              - listitem [ref=e1753]:
+                - strong [ref=e1754]: 来源可信度
+                - text: ：官方来源（苹果官网、IR、新闻室、SEC EDGAR）权威性高（分数81-98），SEC文件10份可用，验证过。新闻来源主要为The Motley Fool，其层级未知、置信度较低（约49）。整体来源信任得分82，水平较高。
+              - listitem [ref=e1755]:
+                - strong [ref=e1756]: 数据缺失
+                - text: ：缺乏详细财务数据、行业比较、分析师一致预期、期权隐含波动率等，限制了对公司全面评估的能力。
+          - generic [ref=e1757]:
+            - generic [ref=e1758] [cursor=pointer]:
+              - text: 03数据质量评估
+              - img [ref=e1760]
+            - generic [ref=e1762]:
+              - paragraph [ref=e1763]:
+                - text: 本报告所依据的数据来源多样，整体质量评级为
+                - strong [ref=e1764]: 良好
+                - text: ，但需注意以下具体方面：
+              - list [ref=e1765]:
+                - listitem [ref=e1766]:
+                  - strong [ref=e1767]: 成功获取的数据源
+                  - text: ：行情数据（Alpaca IEX）、基本面摘要（市值、PE、EPS、营收等）、90天价格历史、5条新闻及已验证新闻、10份SEC文件、4个官方来源、社交情绪（Stocktwits）以及20条内部交易记录。这些数据点均显示为“成功”获取，覆盖了股票分析的核心维度。
+                - listitem [ref=e1768]:
+                  - strong [ref=e1769]: 数据完整性局限
+                  - text: ：尽管基础信息完善，但缺失对深度分析至关重要的数据。首先，财务数据仅提供EPS和营收，没有利润表（如毛利、营业利润）、资产负债表或现金流量表，这导致无法评估盈利质量、负债水平和自由现金流。其次，缺乏行业可比公司与历史估值范围（例如5年平均PE），无法判断当前37倍市盈率是否合理。再次，未提供分析师一致预期或目标价，难以衡量市场共识。最后，期权链数据缺失，限制了波动率和情绪分析。
+                - listitem [ref=e1770]:
+                  - strong [ref=e1771]: 数据来源置信度
+                  - text: ：行情数据来自Alpaca IEX，可能是延迟或实时，需注意其准确性；新闻源主要为The Motley Fool，尽管已验证，但其来源层级标记为“unknown”，置信度仅49左右，可信度中等；官方来源（SEC、官网）权威性高。总体而言，现有数据可支撑对苹果近期表现和基本特征的描述，但无法进行深层次估值或财务健康判断，分析结论应谨慎解读。
+          - generic [ref=e1772]:
+            - generic [ref=e1773] [cursor=pointer]:
+              - text: 04行情表现分析
+              - img [ref=e1775]
+            - generic [ref=e1777]:
+              - paragraph [ref=e1778]: 苹果股票当前报价308.81美元，较上一交易日上涨3.74美元，涨幅1.23%。行情源为Alpaca Markets (IEX)，数据性质可能为实时或略有延迟，但可反映近期市场定价。
+              - paragraph [ref=e1779]: 从提供的90个交易日价格历史（2026年1月14日至5月22日）来看，股价整体呈现上升趋势。年初（1月14日）收盘价为259.96美元，至报告日收盘308.82美元，累计涨幅约18.8%。期间走势并非单调，经历了显著回调：2月中旬股价触及区间低点（2月13日255.78美元），3月18日进一步下探至249.94美元，随后展开强劲反弹。反弹过程中，4月30日及5月1日出现大幅跳升，收盘价从270美元附近升至280.14美元，成交量明显放大（4月30日成交量在price history显示为91848230）。之后股价在293至305美元区间内高位震荡，并在5月22日收于308.82美元。
+              - paragraph [ref=e1780]: 成交量方面，多数交易日维持在3000万至6000万股之间，但4月30日成交量超过9100万，3月20日高达8800多万，表明在关键转折点市场参与度提升。当前价格接近历史高位，但90天历史相对较短，无法描绘长期趋势。由于缺乏技术指标和资金流向数据，难以进一步量化动能或潜在风险。
+              - paragraph [ref=e1781]: 由于priceHistoryStatus为“available”，上述价格走势基于真实历史收盘价。
+          - generic [ref=e1782]:
+            - generic [ref=e1783] [cursor=pointer]:
+              - text: 05基本面分析
+              - img [ref=e1785]
+            - generic [ref=e1787]:
+              - paragraph [ref=e1788]: 根据提供的基本面数据，苹果公司（AAPL）市值约为4.54万亿美元，位居全球上市公司前列。其市盈率（P/E）为37.0倍，每股收益（EPS）为8.29美元，由此计算出的股价与EPS相符。最近财年营收高达4514亿美元，反映出巨大的业务规模。Beta系数为1.08，表明其股价波动性略高于整体市场。
+              - paragraph [ref=e1789]: 然而，这些指标仅勾勒出公司的粗略轮廓。市值巨大意味着公司已相当成熟，潜在增长相对有限，但无法确定其增长动力来自哪里。市盈率37倍显著高于市场平均水平，表明投资者对其未来盈利增长有较高期待，但缺乏历史PE区间数据（如过去5年的高/低点）和行业平均PE，无法判断当前估值是偏高还是偏低。EPS为8.29美元，但未提供稀释/非稀释差异或非经常性项目调整，其质量难以评估。营收4514亿美元虽然庞大，但未提供分业务部门（如iPhone、服务、Mac等）的收入构成和增长趋势，因此无法判断核心业务的健康程度。
+              - paragraph [ref=e1790]: 基本的财务指标严重缺失：没有毛利率、营业利润率或净利润，无法分析盈利能力和成本控制；没有自由现金流，无法评估其自我融资和股东回报能力；没有资产负债信息，无法判断债务水平和财务风险。此外，缺少可比公司数据（如三星、微软），使得相对估值变得不可能。因此，当前基本面分析只能确认公司规模大、盈利为正，但无法做出有意义的估值或财务健康判断。
+          - generic [ref=e1791]:
+            - generic [ref=e1792] [cursor=pointer]:
+              - text: 06新闻与事件分析
+              - img [ref=e1794]
+            - generic [ref=e1796]:
+              - paragraph [ref=e1797]: 提供的5条新闻报道中，4条情绪为正面，1条为中性，无负面，整体偏向积极。但多数新闻与苹果的直接相关性有限：
+              - list [ref=e1798]:
+                - listitem [ref=e1799]:
+                  - strong [ref=e1800]: 与苹果相关的提及
+                  - text: ：一篇关于伯克希尔·哈撒韦持仓的文章指出，苹果在其投资组合中占比20.7%，被列为AI受益股之一；另一篇关于市场创新高的报道提到苹果属于当日表现强劲的个股。这两条正面提及可能支撑市场情绪。
+                - listitem [ref=e1801]:
+                  - strong [ref=e1802]: 间接或行业新闻
+                  - text: ：其余3条分别涉及Roku股票、微软“七巨头”表现以及Oura IPO，虽提及苹果作为行业竞争者或相关背景，但并非直接新闻驱动。因此，这些报道对苹果的股价影响可能偏中立，更多是反映了科技板块的整体基调。
+                - listitem [ref=e1803]:
+                  - strong [ref=e1804]: 情绪分布
+                  - text: ：基于sentimentSummary，5条新闻中正面4，中性1，负面0。社交情绪（Whisper）显示“Very Positive”（98分），内部交易记录也偏向净买入（净买入3522万股），这些迹象均指向当前市场情绪乐观。
+                - listitem [ref=e1805]:
+                  - strong [ref=e1806]: 催化剂与事件
+                  - text: ：近期SEC文件显示苹果提交了10-Q（季度报告）和8-K（重大事件）表格，最近一份10-Q于2026年5月1日提交，报告期截至2026年3月28日。但报告并未提供这些文件的具体内容摘要，投资者需自行查阅以获取详细业绩、业务更新或风险披露。
+              - paragraph [ref=e1807]: 综上，近期新闻中缺乏直接影响股价的苹果专属重大消息或数据，情绪指示作用强于事件驱动。
+          - generic [ref=e1808]:
+            - generic [ref=e1809] [cursor=pointer]:
+              - text: 07来源可信度分析
+              - img [ref=e1811]
+            - generic [ref=e1813]:
+              - paragraph [ref=e1814]:
+                - text: 本报告所依赖的信息源多样，整体信源可信度评级为
+                - strong [ref=e1815]: 高
+                - text: ，具体分析如下：
+              - list [ref=e1816]:
+                - listitem [ref=e1817]:
+                  - strong [ref=e1818]: 来源多样性与权威性
+                  - text: ：官方来源4个，包括苹果官网（apple.com，权威分数85）、投资者关系（investor.apple.com，89）、新闻室（apple.com/newsroom，81）以及SEC EDGAR（sec.gov，98）。这些渠道直接来自公司或监管机构，可视为高度权威，尤其SEC文件具有法律效力。
+                - listitem [ref=e1819]:
+                  - strong [ref=e1820]: SEC文件可用性
+                  - text: ：共有10份SEC文件，含1份10-K年报、2份10-Q季报和多份8-K重大事件公告，全部来自SEC EDGAR系统，权威性最高。这些文件提供了未经筛选的、标准化的财务和法律披露。
+                - listitem [ref=e1821]:
+                  - strong [ref=e1822]: 新闻来源可信度
+                  - text: ：5条已验证新闻，均来自The Motley Fool（3条）和Benzinga（2条）。在verifiedNews中，这些来源的层级标记为“unknown”，置信度分数在46-49之间，相对较低。这意味着其内容可能包含市场营销或偏颇观点，需交叉验证。但总体来说，它们不构成虚假信息威胁。
+                - listitem [ref=e1823]:
+                  - strong [ref=e1824]: 交叉验证与AI评估
+                  - text: ：所有已验证新闻均至少有一个来源匹配，未出现自动生成来源。sourceTrustSummary显示autoGeneratedCount为0，因此无需担忧AI捏造。信任总分82属于高水平，意味着整体信息环境健康。
+              - paragraph [ref=e1825]: 尽管如此，需注意新闻源的低置信度可能小幅降低关于市场情绪的结论可靠性，但核心公司数据（财务、文件）是可靠的。
+          - generic [ref=e1826]:
+            - generic [ref=e1827] [cursor=pointer]:
+              - text: 08波动率与期权观察
+              - img [ref=e1829]
+            - generic [ref=e1831]:
+              - paragraph [ref=e1832]: 当前报价中提供的波动率（volatility）数值为0.17（即17%），但未明确该数值是历史波动率、隐含波动率还是基于日内波动的度量。通常，此类单一波动率指标可用于教育性参考：若为年化波动率，表明市场预计苹果股价在一年内可能有约17个百分点的波动范围。结合Beta值1.08，可初步认为苹果的波动性略高于市场整体。
+              - paragraph [ref=e1833]: 然而，由于缺乏历史波动率数据（如过去30天或90天波动率对比），无法判断当前17%的波动率在苹果的历史中处于何种水平（是偏高还是偏低），因此其本身的指示意义有限。
+              - paragraph [ref=e1834]: 更重要的是，本报告未提供任何期权链数据（如看涨/看跌期权价格、隐含波动率曲线、未平仓合约等）。因此，无法进行常规的期权分析，包括：通过看跌/看涨比率判断市场情绪、利用隐含波动率百分位评估期权定价的昂贵程度、观察最大痛位等。没有这些数据，任何关于期权市场对苹果未来走势预期的推断都是不存在的。本部分内容仅为基于报价指标的教育性说明，绝非交易建议。
+          - generic [ref=e1835]:
+            - generic [ref=e1836]:
+              - generic [ref=e1837]: 关键风险
+              - generic [ref=e1838]: (8)
+            - generic [ref=e1839]:
+              - generic [ref=e1840]:
+                - generic [ref=e1841]: "!"
+                - generic [ref=e1842]: 宏观经济放缓风险：全球经济增长乏力或消费者信心下降，可能抑制对苹果价格较高的产品需求，尤其是占收入大头的iPhone等设备。
+              - generic [ref=e1843]:
+                - generic [ref=e1844]: "!"
+                - generic [ref=e1845]: 竞争加剧风险：智能手机和可穿戴设备市场竞争激烈，三星、华为及新兴厂商可能通过价格或技术创新侵蚀苹果市场份额，尤其在关键市场如中国。
+              - generic [ref=e1846]:
+                - generic [ref=e1847]: "!"
+                - generic [ref=e1848]: 供应链中断风险：苹果高度依赖台积电、富士康等少数供应商，地缘政治紧张、自然灾害或疫情可能造成关键组件短缺或生产中断，影响供货能力。
+              - generic [ref=e1849]:
+                - generic [ref=e1850]: "!"
+                - generic [ref=e1851]: 监管与反垄断风险：全球范围内针对App Store支付规则、数字服务税和隐私法的监管审查日益严格，可能迫使苹果改变商业模式，从而减少服务收入或增加合规成本。
+              - generic [ref=e1852]:
+                - generic [ref=e1853]: "!"
+                - generic [ref=e1854]: 估值回调风险：当前市盈率约37倍，处于较高水平，若未来盈利增长不及市场预期，或者宏观利率环境变化，可能面临估值收缩，股价大幅回撤。
+              - generic [ref=e1855]:
+                - generic [ref=e1856]: "!"
+                - generic [ref=e1857]: 创新与产品周期风险：苹果长期以来的高溢价依赖于持续创新，若新产品发布会未能带来突破性产品，可能导致消费者升级周期延长，收入增长停滞。
+              - generic [ref=e1858]:
+                - generic [ref=e1859]: "!"
+                - generic [ref=e1860]: 数据质量风险：本报告分析基于有限的数据集，缺乏详细的财务报表、行业比较和历史估值数据，可能遗漏关键负面因素，导致对公司的评估不够全面或存在偏差。
+              - generic [ref=e1861]:
+                - generic [ref=e1862]: "!"
+                - generic [ref=e1863]: 汇率波动风险：苹果大量收入来自海外，若美元大幅走强，将直接转换为报告的营收和利润下降，影响财务表现。
+          - generic [ref=e1864]:
+            - generic [ref=e1865]:
+              - generic [ref=e1866]: 后续跟踪清单
+              - generic [ref=e1867]: (10)
+            - generic [ref=e1868]:
+              - generic [ref=e1869]:
+                - generic [ref=e1870]: "1"
+                - generic [ref=e1871]: 获取并深入分析苹果最新10-Q和10-K报告，重点关注分业务部门（如iPhone、服务、可穿戴设备）的收入趋势、毛利率以及运营现金流，以便评估核心业务动力和盈利质量。
+              - generic [ref=e1872]:
+                - generic [ref=e1873]: "2"
+                - generic [ref=e1874]: 收集苹果主要竞争对手（三星电子、微软、谷歌等）的估值指标和财务数据，构建可比公司分析表，判断苹果的相对估值是否合理。
+              - generic [ref=e1875]:
+                - generic [ref=e1876]: "3"
+                - generic [ref=e1877]: 查阅主流财经平台上的分析师一致预期数据，包括未来几个季度的营收和EPS预测，以及目标价和评级分布，了解市场预期。
+              - generic [ref=e1878]:
+                - generic [ref=e1879]: "4"
+                - generic [ref=e1880]: 密切关注苹果官方新闻室和SEC 8-K文件，跟踪产品发布、管理层变动、股票回购计划等可能构成股价催化剂的重大事件。
+              - generic [ref=e1881]:
+                - generic [ref=e1882]: "5"
+                - generic [ref=e1883]: 研究苹果服务业务（App Store、Apple Music、iCloud等）的详细收入增长和毛利率，评估其作为未来增长驱动力的潜力。
+              - generic [ref=e1884]:
+                - generic [ref=e1885]: "6"
+                - generic [ref=e1886]: 监控机构投资者持仓变化（如13F文件）和后续内部交易活动，以捕捉专业投资者和内部人士对公司前景的信心的变化。
+              - generic [ref=e1887]:
+                - generic [ref=e1888]: "7"
+                - generic [ref=e1889]: 分析苹果在各个主要地域市场（美洲、欧洲、大中华区）的收入分布和增长情况，识别可能的地缘政治或竞争风险。
+              - generic [ref=e1890]:
+                - generic [ref=e1891]: "8"
+                - generic [ref=e1892]: 查看第三方供应链调查或台积电等行业报告，评估苹果当前产品和未来组件的供应稳定性，防范物料短缺风险。
+              - generic [ref=e1893]:
+                - generic [ref=e1894]: "9"
+                - generic [ref=e1895]: 评估苹果的资本分配政策：包括股息支付、股份回购的规模与历史，以及资产负债表的净现金状况，以判断股东回报的可持续性。
+              - generic [ref=e1896]:
+                - generic [ref=e1897]: "10"
+                - generic [ref=e1898]: 跟踪与苹果相关的监管诉讼进展，尤其是欧盟和美国关于App Store垄断的案例，评估潜在的法律成本和商业模式影响。
+          - generic [ref=e1899]:
+            - generic [ref=e1900] [cursor=pointer]:
+              - text: 09总结
+              - img [ref=e1902]
+            - generic [ref=e1904]:
+              - paragraph [ref=e1905]: 苹果公司作为全球市值领先的科技巨头，展现出强大的市场地位和品牌影响力，近期股价表现强劲，市场情绪偏向乐观。从有限的财务数据来看，公司营收规模庞大，盈利能力明确，但当前市盈率37倍表明市场对其未来增长有较高预期，而由于缺乏深入财务分析和行业对比，我们无法判断该估值是否合理。近期股价自1月以来上涨逾18%，伴随成交量放大的关键突破点，显示出买盘兴趣，但波动率指标和较小的历史窗口限制了趋势可持续性的评估。
+              - paragraph [ref=e1906]: 积极的一面在于，内部交易记录显示净买入，官方文件（10-Q/10-K）可用，且社交情绪评分积极，这些为投资者提供了相对可靠的信息基础。然而，必须重视上述提到的关键风险，尤其是宏观需求放缓、竞争加剧和监管打击可能对苹果构成实质性威胁。此外，数据缺失（详细的利润率、现金流、同行比较）意味着任何关于公司内在价值或未来股价方向的结论都是不完整的。
+              - paragraph [ref=e1907]: 改变本报告观点的因素包括：若后续10-Q或8-K文件揭示毛利率下滑或iPhone销售显著减弱，则正面情绪可能逆转；相反，若新产品发布或服务业务增长超预期，将提供额外支撑。目前，基于现有数据，我们无法形成关于苹果股票买卖的任何建议，报告的唯一目的是汇总已知数据并指出信息缺口，供进一步研究参考。
+          - generic [ref=e1909]: 本报告仅基于给定的结构化数据生成，不构成任何形式的投资建议。报告中提及的数据可能不完整或存在延迟，投资者应自行进行独立研究和分析。所有信息仅供教育目的使用，过往表现不代表未来结果。使用本报告的任何信息而导致的投资决策及结果由使用者自行承担风险。
+        - generic [ref=e1910]:
+          - generic [ref=e1911]:
+            - img [ref=e1913]
+            - heading "风险免责声明" [level=3] [ref=e1915]
+          - generic [ref=e1917]:
+            - paragraph [ref=e1918]: 本报告仅基于给定的结构化数据生成，不构成任何形式的投资建议。报告中提及的数据可能不完整或存在延迟，投资者应自行进行独立研究和分析。所有信息仅供教育目的使用，过往表现不代表未来结果。使用本报告的任何信息而导致的投资决策及结果由使用者自行承担风险。
+            - paragraph [ref=e1919]: 新闻情绪基于可获得的标题与摘要自动估计，可能并不完整。
+            - paragraph [ref=e1920]: Whisper 数据来自 Finnhub 的真实社交媒体信号，属于实验性另类信号，不应视为完整或经过验证的社交媒体数据集。
+  - generic [ref=e1921]: 2026-02-17

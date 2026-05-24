@@ -16,6 +16,7 @@ import { handleServerChat } from './chatRouteService.js';
 import { buildServerChatSseEvents, formatSseEvent } from './chatStreamService.js';
 import { handleAcademyAgent } from './academyAgentService.js';
 import { handleAcademyTutor } from './academyTutorService.js';
+import { handleNewsImpact } from './newsImpactService.js';
 import {
     getPolygonCompatibleBaseUrl,
     getPolygonCompatibleKey,
@@ -755,6 +756,18 @@ app.post('/api/ai/report', async (req, res) => {
   }
 });
 
+app.post('/api/academy/news-impact', async (req, res) => {
+  try {
+    const result = await handleNewsImpact(req.body || {});
+    res.status(result.ok === false ? 400 : 200).json(result);
+  } catch (e) {
+    res.status(500).json({
+      ok: false,
+      error: e instanceof Error ? e.message : 'News impact analysis failed.',
+    });
+  }
+});
+
 app.post('/api/chat', async (req, res) => {
   try {
     const result = await handleServerChat(req.body || {}, {
@@ -816,6 +829,7 @@ app.post('/api/chat/stream', async (req, res) => {
     res.end();
   }
 });
+
 
 app.post('/api/chat/intent', async (req, res) => {
   try {

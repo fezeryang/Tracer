@@ -78,7 +78,7 @@ const ChatMessageRenderer: React.FC<ChatMessageRendererProps> = ({
 
       {message.quote && <QuoteCard quote={message.quote} />}
       {message.fundamentals && <FundamentalsCard data={message.fundamentals} />}
-      {message.news && <NewsFeed news={message.news} />}
+      {message.news && <NewsFeed news={message.news} language={language} />}
 
       {message.impactAnalysis && (
         <div className="mt-4 rounded-r-lg border-l-2 border-rose-500 bg-rose-500/5 py-2 pl-4">
