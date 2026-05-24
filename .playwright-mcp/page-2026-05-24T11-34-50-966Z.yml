@@ -1,0 +1,91 @@
+- generic [ref=e26]:
+  - complementary [ref=e27]:
+    - generic [ref=e28]:
+      - generic [ref=e29]: "N"
+      - generic [ref=e30]:
+        - generic [ref=e31]: NUX
+        - generic [ref=e32]: AI Research Terminal
+    - navigation [ref=e33]:
+      - button "总览" [ref=e34] [cursor=pointer]:
+        - img [ref=e35]
+        - text: 总览
+      - button "智能报告" [ref=e40] [cursor=pointer]:
+        - img [ref=e41]
+        - text: 智能报告
+      - button "聊天分析" [ref=e44] [cursor=pointer]:
+        - img [ref=e45]
+        - text: 聊天分析
+      - button "期权链" [ref=e47] [cursor=pointer]:
+        - img [ref=e48]
+        - text: 期权链
+      - button "策略回测" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: 策略回测
+      - button "新闻影响" [ref=e57] [cursor=pointer]:
+        - img [ref=e58]
+        - text: 新闻影响
+      - button "宏观数据" [ref=e64] [cursor=pointer]:
+        - img [ref=e65]
+        - text: 宏观数据
+      - button "模拟交易" [ref=e68] [cursor=pointer]:
+        - img [ref=e69]
+        - text: 模拟交易
+      - button "时间机器" [ref=e73] [cursor=pointer]:
+        - img [ref=e74]
+        - text: 时间机器
+      - button "市场情绪" [ref=e77] [cursor=pointer]:
+        - img [ref=e78]
+        - text: 市场情绪
+      - button "学院" [ref=e83] [cursor=pointer]:
+        - img [ref=e84]
+        - text: 学院
+      - button "反馈" [ref=e87] [cursor=pointer]:
+        - img [ref=e88]
+        - text: 反馈
+      - button "管理后台" [ref=e90] [cursor=pointer]:
+        - img [ref=e91]
+        - text: 管理后台
+    - generic [ref=e94]:
+      - generic [ref=e95]: 风险概览
+      - generic [ref=e96]: "42"
+      - generic [ref=e97]: 中等
+  - generic [ref=e100]:
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - img
+        - textbox "搜索资产、市场、报告..." [ref=e103]
+      - generic [ref=e104]:
+        - generic [ref=e107]:
+          - generic [ref=e108]: 市场已收盘
+          - generic [ref=e109]: "当前时间: 07:34:50 PM"
+        - button "English" [ref=e110] [cursor=pointer]:
+          - img [ref=e111]
+          - text: English
+        - button [ref=e116] [cursor=pointer]:
+          - img [ref=e117]
+        - button [ref=e120] [cursor=pointer]:
+          - img [ref=e121]
+        - button [ref=e124] [cursor=pointer]:
+          - img [ref=e125]
+    - generic [ref=e674]:
+      - generic [ref=e677]:
+        - generic [ref=e678]: NUX 智能金融研究终端
+        - heading "新闻影响分析" [level=1] [ref=e679]
+        - paragraph [ref=e680]: 估算突发新闻对短期价格波动的潜在影响。
+      - generic [ref=e681]:
+        - generic [ref=e682]:
+          - heading "新闻影响分析" [level=2] [ref=e683]:
+            - img [ref=e684]
+            - text: 新闻影响分析
+          - paragraph [ref=e690]: 估算突发新闻对短期价格波动的潜在影响。
+        - generic [ref=e691]:
+          - textbox "股票代码" [ref=e692]: AAPL
+          - button "预测" [ref=e693] [cursor=pointer]:
+            - img [ref=e694]
+            - text: 预测
+      - generic [ref=e696]:
+        - strong [ref=e697]: 等待新闻分析
+        - text: 输入股票代码后运行预测。无实时新闻时会使用模拟标题。
+      - generic [ref=e699]:
+        - img [ref=e700]
+        - generic [ref=e702]: 仅供学习与研究，不构成投资建议。

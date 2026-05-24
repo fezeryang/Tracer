@@ -6,3 +6,4 @@ dist/
 .zed/
 *.db
 volt_local.db
+*.png

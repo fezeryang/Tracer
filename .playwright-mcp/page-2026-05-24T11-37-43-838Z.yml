@@ -1,0 +1,97 @@
+- generic [ref=e26]:
+  - complementary [ref=e27]:
+    - generic [ref=e28]:
+      - generic [ref=e29]: "N"
+      - generic [ref=e30]:
+        - generic [ref=e31]: NUX
+        - generic [ref=e32]: AI Research Terminal
+    - navigation [ref=e33]:
+      - button "总览" [ref=e34] [cursor=pointer]:
+        - img [ref=e35]
+        - text: 总览
+      - button "智能报告" [ref=e40] [cursor=pointer]:
+        - img [ref=e41]
+        - text: 智能报告
+      - button "聊天分析" [ref=e44] [cursor=pointer]:
+        - img [ref=e45]
+        - text: 聊天分析
+      - button "期权链" [ref=e47] [cursor=pointer]:
+        - img [ref=e48]
+        - text: 期权链
+      - button "策略回测" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: 策略回测
+      - button "新闻影响" [ref=e57] [cursor=pointer]:
+        - img [ref=e58]
+        - text: 新闻影响
+      - button "宏观数据" [ref=e64] [cursor=pointer]:
+        - img [ref=e65]
+        - text: 宏观数据
+      - button "模拟交易" [ref=e68] [cursor=pointer]:
+        - img [ref=e69]
+        - text: 模拟交易
+      - button "时间机器" [ref=e73] [cursor=pointer]:
+        - img [ref=e74]
+        - text: 时间机器
+      - button "市场情绪" [ref=e77] [cursor=pointer]:
+        - img [ref=e78]
+        - text: 市场情绪
+      - button "学院" [ref=e83] [cursor=pointer]:
+        - img [ref=e84]
+        - text: 学院
+      - button "反馈" [ref=e87] [cursor=pointer]:
+        - img [ref=e88]
+        - text: 反馈
+      - button "管理后台" [ref=e90] [cursor=pointer]:
+        - img [ref=e91]
+        - text: 管理后台
+    - generic [ref=e94]:
+      - generic [ref=e95]: 风险概览
+      - generic [ref=e96]: "42"
+      - generic [ref=e97]: 中等
+  - generic [ref=e100]:
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - img
+        - textbox "搜索资产、市场、报告..." [ref=e103]
+      - generic [ref=e104]:
+        - generic [ref=e107]:
+          - generic [ref=e108]: 市场已收盘
+          - generic [ref=e109]: "当前时间: 07:37:43 PM"
+        - button "English" [ref=e110] [cursor=pointer]:
+          - img [ref=e111]
+          - text: English
+        - button [ref=e116] [cursor=pointer]:
+          - img [ref=e117]
+        - button [ref=e120] [cursor=pointer]:
+          - img [ref=e121]
+        - button [ref=e124] [cursor=pointer]:
+          - img [ref=e125]
+    - generic [ref=e818]:
+      - generic [ref=e821]:
+        - generic [ref=e822]:
+          - generic [ref=e825]: NUX
+          - heading "AI 股票分析报告" [level=2] [ref=e826]
+          - paragraph [ref=e827]: 整合行情、基本面、新闻与实验性另类信号的研究型报告。
+          - generic [ref=e829]: 仅供学习与研究，不构成投资建议。
+        - generic [ref=e830]:
+          - generic [ref=e831]: 股票代码
+          - generic [ref=e832]:
+            - generic [ref=e833]:
+              - img
+              - textbox "NVDA" [ref=e834]: AAPL
+            - button "生成报告" [disabled] [ref=e835]:
+              - img [ref=e844]
+              - text: 生成报告
+      - generic [ref=e849]:
+        - generic [ref=e850]:
+          - img [ref=e851]
+          - text: 正在核验新闻来源
+        - generic [ref=e856]:
+          - generic [ref=e857]: 正在获取行情数据
+          - generic [ref=e858]: 正在获取公司基本面
+          - generic [ref=e859]: 正在核验新闻来源
+          - generic [ref=e860]: 正在检查官方文件与官方来源
+          - generic [ref=e861]: 正在生成 AI 分析
+          - generic [ref=e862]: 正在整理报告
+      - generic [ref=e838]: 配置 VITE_GEMINI_API_KEY 后可启用 AI 生成分析。

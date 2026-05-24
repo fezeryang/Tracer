@@ -12,6 +12,7 @@ import { getSecFilingsForTicker } from './secService.js';
 import { getOfficialSourcesForTicker } from './officialSourceService.js';
 import { generateDeepSeekReport } from './aiReportService.js';
 import { classifyChatIntent } from './chatIntentService.js';
+import { handleNewsImpact } from './newsImpactService.js';
 import {
     getPolygonCompatibleBaseUrl,
     getPolygonCompatibleKey,
@@ -729,6 +730,18 @@ app.post('/api/ai/report', async (req, res) => {
       ok: false,
       provider: 'deepseek',
       error: e instanceof Error ? e.message : 'AI report generation failed.',
+    });
+  }
+});
+
+app.post('/api/academy/news-impact', async (req, res) => {
+  try {
+    const result = await handleNewsImpact(req.body || {});
+    res.status(result.ok === false ? 400 : 200).json(result);
+  } catch (e) {
+    res.status(500).json({
+      ok: false,
+      error: e instanceof Error ? e.message : 'News impact analysis failed.',
     });
   }
 });

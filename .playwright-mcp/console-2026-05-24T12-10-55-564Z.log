@@ -1,0 +1,23 @@
+[     837ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[    1755ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-NUMECXU6.js?v=3afc9807:21550
+[    2144ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[    2145ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[    2150ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[    2152ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[    3532ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[    3754ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[    4342ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[    4732ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[    4931ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[    6102ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   55637ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   88507ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   88508ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   88509ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   88510ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   89978ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   89978ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   90816ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   90949ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   91298ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:32
+[   92482ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:32

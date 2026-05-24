@@ -66,20 +66,20 @@
   },
   "suites": [
     {
-      "title": "options-chain-terminal.spec.ts",
-      "file": "options-chain-terminal.spec.ts",
+      "title": "report.spec.ts",
+      "file": "report.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
-          "title": "Options Chain Terminal Workspace",
-          "file": "options-chain-terminal.spec.ts",
-          "line": 27,
+          "title": "Phase 4F-2 Report Layout Polish",
+          "file": "report.spec.ts",
+          "line": 94,
           "column": 6,
           "specs": [
             {
-              "title": "loads aligned chain grid with status and inspector",
+              "title": "ZH: Hero — NUX branding, no VOLT, cached notice, NVDA ticker",
               "ok": true,
               "tags": [],
               "tests": [
@@ -94,12 +94,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 10559,
+                      "duration": 13946,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-08T11:21:04.400Z",
+                      "startTime": "2026-05-24T11:18:13.567Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -107,13 +107,13 @@
                   "status": "expected"
                 }
               ],
-              "id": "0e5a32cd96e3ec22a328-e0d8003f22e51a379354",
-              "file": "options-chain-terminal.spec.ts",
-              "line": 28,
+              "id": "de0b0b91aa0163f47401-e30d1045b77d6d25553e",
+              "file": "report.spec.ts",
+              "line": 96,
               "column": 3
             },
             {
-              "title": "supports row selection and analysis workspace switching",
+              "title": "ZH: Evidence Panel — price trend, sentiment, data availability, fundamentals",
               "ok": true,
               "tags": [],
               "tests": [
@@ -128,12 +128,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 7594,
+                      "duration": 13386,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-08T11:21:15.650Z",
+                      "startTime": "2026-05-24T11:18:27.618Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -141,13 +141,13 @@
                   "status": "expected"
                 }
               ],
-              "id": "0e5a32cd96e3ec22a328-131067959ebe9c158fa8",
-              "file": "options-chain-terminal.spec.ts",
-              "line": 42,
+              "id": "de0b0b91aa0163f47401-808261796c248dd2c00f",
+              "file": "report.spec.ts",
+              "line": 114,
               "column": 3
             },
             {
-              "title": "runs scanner workspace without crashing in live or synthetic mode",
+              "title": "ZH: Source Trust Center — score 85, high confidence, official sources",
               "ok": true,
               "tags": [],
               "tests": [
@@ -162,12 +162,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9146,
+                      "duration": 13128,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-08T11:21:23.262Z",
+                      "startTime": "2026-05-24T11:18:41.019Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -175,9 +175,213 @@
                   "status": "expected"
                 }
               ],
-              "id": "0e5a32cd96e3ec22a328-f7464f47bdf9fd446d6f",
-              "file": "options-chain-terminal.spec.ts",
-              "line": 66,
+              "id": "de0b0b91aa0163f47401-fbe2cd2c4a05575a333e",
+              "file": "report.spec.ts",
+              "line": 131,
+              "column": 3
+            },
+            {
+              "title": "ZH: AI Research Report — executive summary, price, fundamentals, risks, checklist, conclusion",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13423,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:18:54.163Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-6c1bcb158430c970c91d",
+              "file": "report.spec.ts",
+              "line": 146,
+              "column": 3
+            },
+            {
+              "title": "ZH: No undefined text visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13238,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:19:07.597Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-d7c56f5e30b019f7dacd",
+              "file": "report.spec.ts",
+              "line": 164,
+              "column": 3
+            },
+            {
+              "title": "ZH: Risk disclaimer and research notice",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13482,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:19:20.848Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-f939ceac0b9256e7600d",
+              "file": "report.spec.ts",
+              "line": 173,
+              "column": 3
+            },
+            {
+              "title": "EN: Language switch — AI Research Report, Source Trust, Executive Summary, Disclaimer",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17159,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:19:34.344Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-cb1ff03561ca4e46a3c4",
+              "file": "report.spec.ts",
+              "line": 183,
+              "column": 3
+            },
+            {
+              "title": "EN: Price Trend and Fundamentals visible in English mode",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17190,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:19:51.519Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-58cc4aa5631d1c41f60d",
+              "file": "report.spec.ts",
+              "line": 201,
+              "column": 3
+            },
+            {
+              "title": "ZH: Switch back to Chinese from English",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19802,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-24T11:20:08.727Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-76c6c8a7a07dad6af4ad",
+              "file": "report.spec.ts",
+              "line": 218,
               "column": 3
             }
           ]
@@ -187,9 +391,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-05-08T11:21:03.236Z",
-    "duration": 29347.954,
-    "expected": 3,
+    "startTime": "2026-05-24T11:18:12.809Z",
+    "duration": 135864.44,
+    "expected": 9,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
