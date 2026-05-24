@@ -14,6 +14,8 @@ import { generateDeepSeekReport } from './aiReportService.js';
 import { classifyChatIntent } from './chatIntentService.js';
 import { handleServerChat } from './chatRouteService.js';
 import { buildServerChatSseEvents, formatSseEvent } from './chatStreamService.js';
+import { handleAcademyAgent } from './academyAgentService.js';
+import { handleAcademyTutor } from './academyTutorService.js';
 import {
     getPolygonCompatibleBaseUrl,
     getPolygonCompatibleKey,
@@ -748,6 +750,30 @@ app.post('/api/chat', async (req, res) => {
       ok: false,
       messages: [],
       error: 'server_chat_failed',
+    });
+  }
+});
+
+app.post('/api/academy/tutor', async (req, res) => {
+  try {
+    const result = await handleAcademyTutor(req.body || {});
+    res.json(result);
+  } catch {
+    res.json({
+      ok: false,
+      error: 'academy_tutor_failed',
+    });
+  }
+});
+
+app.post('/api/academy/agent', async (req, res) => {
+  try {
+    const result = await handleAcademyAgent(req.body || {});
+    res.json(result);
+  } catch {
+    res.json({
+      ok: false,
+      error: 'academy_agent_failed',
     });
   }
 });

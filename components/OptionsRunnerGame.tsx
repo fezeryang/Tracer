@@ -1,7 +1,9 @@
 
 import React, { useRef, useEffect, useState } from 'react';
 import { TrendingUp, TrendingDown, Play, RotateCcw, X, DollarSign, Clock, Briefcase, Activity, Wallet, Pause, FastForward, Rewind, Layers, Calendar, BrainCircuit, MessageSquare } from 'lucide-react';
-import { createChatSession } from '../services/geminiService';
+import { Language, t } from '../i18n';
+import { callAcademyTutor } from '../services/academyTutorClient';
+import type { AcademyInteractionEventInput, AcademyTutorFeedback } from '../services/academyTypes';
 
 interface Position {
   type: 'CALL' | 'PUT';
@@ -61,7 +63,11 @@ const HISTORICAL_NEWS: NewsEvent[] = [
     { time: 350, headline: "MOC Imbalance: $2.5B Buy Side.", impact: 1.0, volatility: 1.5 }
 ];
 
-const OptionsRunnerGame: React.FC = () => {
+const OptionsRunnerGame: React.FC<{
+  language?: Language;
+  onInteractionEvent?: (event: AcademyInteractionEventInput) => void;
+}> = ({ language, onInteractionEvent }) => {
+  const lang = language ?? 'en';
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   
@@ -114,10 +120,23 @@ const OptionsRunnerGame: React.FC = () => {
   });
 
   // Coaching State
-  const [coachAnalysis, setCoachAnalysis] = useState<string | null>(null);
+  const [coachFeedback, setCoachFeedback] = useState<AcademyTutorFeedback | null>(null);
   const [isAnalyzing, setIsAnalyzing] = useState(false);
 
   // --- Engine Logic ---
+
+  const emitGameEvent = (
+    type: AcademyInteractionEventInput['type'],
+    summary: string,
+    metadata?: Record<string, unknown>,
+  ) => {
+      onInteractionEvent?.({
+          type,
+          source: 'game',
+          summary,
+          metadata,
+      });
+  };
 
   const getTargetPrice = (min: number) => {
       // Find the two waypoints we are between
@@ -161,7 +180,8 @@ const OptionsRunnerGame: React.FC = () => {
           speedMultiplier: ui.speed
       };
       
-      setCoachAnalysis(null);
+      setCoachFeedback(null);
+      emitGameEvent('lesson_opened', 'Started CPI reversal scenario replay', { scenario: 'SPY CPI reversal' });
 
       // Seed pre-market candles (Simulated gap down)
       let prePrice = 358.00; // Previous day high
@@ -187,7 +207,6 @@ const OptionsRunnerGame: React.FC = () => {
   const getAiCoaching = async () => {
       setIsAnalyzing(true);
       try {
-          const session = createChatSession();
           const s = state.current;
           
           const performanceSummary = `
@@ -198,24 +217,54 @@ const OptionsRunnerGame: React.FC = () => {
             Key Events Survived: ${s.events.map(e => e.text).join(', ')}.
           `;
 
-          const prompt = `
-            You are a tough, veteran Wall Street trading coach. 
-            Review my trading session on the historical "CPI Reversal Day" (Oct 13, 2022).
-            
-            My stats:
-            ${performanceSummary}
-            
-            Analyze my timing. Did I panic sell the bottom? Did I FOMO the top? 
-            Give me 3 specific bullet points on my psychology and execution. 
-            Be concise, sharp, and use financial slang (paper hands, catching knives, theta burn).
-            Conclude with a grade (A-F).
-          `;
+          const result = await callAcademyTutor({
+            language: lang,
+            lessonId: 'scenario-cpi-reversal',
+            intent: 'coach',
+            userAnswer: performanceSummary,
+            academySnapshot: {
+              tool: 'game',
+              lessonId: 'scenario-cpi-reversal',
+              game: {
+                finalPnL: ui.totalPnL,
+                tradeCount: s.tradeLog.length,
+                lastEvent: ui.lastEvent,
+              },
+            },
+          });
 
-          const response = await session.sendMessage(prompt);
-          setCoachAnalysis(response.text);
+          setCoachFeedback(result?.feedback || {
+            explanation: lang === 'zh'
+              ? 'Tutor 服务暂时不可用。请复盘你的进出场时机、事件波动率变化和是否及时控制风险。'
+              : 'Tutor service is temporarily unavailable. Review your entry timing, event-volatility changes, and whether risk was controlled promptly.',
+            hint: lang === 'zh'
+              ? '重点不是盈亏数字，而是你是否能解释时机、波动率和风险控制。'
+              : 'Focus less on P&L and more on explaining timing, volatility, and risk control.',
+            score: 0,
+            passed: false,
+            misconceptions: [],
+            nextAction: lang === 'zh' ? '重新复盘关键新闻触发点。' : 'Replay the key news trigger points.',
+            safetyNotes: [
+              lang === 'zh' ? '仅供学习研究使用，不构成投资建议。' : 'For educational research only, not investment advice.',
+            ],
+          });
 
       } catch (e) {
-          setCoachAnalysis("Coach is out to lunch. (Connection Error)");
+          setCoachFeedback({
+            explanation: lang === 'zh'
+              ? 'Tutor 连接失败。你仍可以根据课程目标进行自我复盘。'
+              : 'Tutor connection failed. You can still self-review against the lesson objectives.',
+            hint: lang === 'zh'
+              ? '检查交易时机、波动率变化和风险边界。'
+              : 'Check timing, volatility change, and risk boundaries.',
+            score: 0,
+            passed: false,
+            misconceptions: [],
+            nextAction: lang === 'zh' ? '稍后重新提交复盘。' : 'Submit the debrief again later.',
+            safetyNotes: [
+              lang === 'zh' ? '仅供学习研究使用，不构成投资建议。' : 'For educational research only, not investment advice.',
+            ],
+          });
       } finally {
           setIsAnalyzing(false);
       }
@@ -245,6 +294,12 @@ const OptionsRunnerGame: React.FC = () => {
           s.events.push({ time: s.marketTime, text: activeEvent.headline, priceAtEvent: s.price });
           s.cameraShake = 15;
           setUi(prev => ({ ...prev, lastEvent: activeEvent.headline }));
+          emitGameEvent('chart_clicked', 'Historical news event reached', {
+              headline: activeEvent.headline,
+              marketTime: s.marketTime,
+              price: s.price,
+              volatility: s.volatility,
+          });
       }
 
       // --- Realistic Price Physics ---
@@ -527,6 +582,12 @@ const OptionsRunnerGame: React.FC = () => {
               if (s.position) closePosition(); 
               s.position = { type, contracts: 1, avgEntry: s.price };
           }
+          emitGameEvent('trade_opened', `Opened ${type} scenario position`, {
+              type,
+              price: s.price,
+              marketTime: s.marketTime,
+              cash: s.cash,
+          });
       }
   };
 
@@ -541,6 +602,12 @@ const OptionsRunnerGame: React.FC = () => {
               pnl: s.unrealizedPnL
           });
           s.realizedPnL += s.unrealizedPnL;
+          emitGameEvent('trade_closed', `Closed ${s.position.type} scenario position`, {
+              type: s.position.type,
+              price: s.price,
+              pnl: s.unrealizedPnL,
+              marketTime: s.marketTime,
+          });
           s.cash += (250 * s.position.contracts) + s.unrealizedPnL; 
           s.position = null;
           s.unrealizedPnL = 0;
@@ -550,6 +617,7 @@ const OptionsRunnerGame: React.FC = () => {
   const adjustSpeed = (val: number) => {
       state.current.speedMultiplier = val;
       setUi(prev => ({ ...prev, speed: val }));
+      emitGameEvent('slider_changed', 'Changed scenario replay speed', { speed: val });
   };
 
   // Loop
@@ -580,9 +648,9 @@ const OptionsRunnerGame: React.FC = () => {
         {!ui.isPlaying && !ui.isFinished && (
             <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/80 backdrop-blur-md z-50">
                 <div className="text-center space-y-6 max-w-lg">
-                    <h1 className="text-5xl font-black text-white tracking-tighter mb-2">PRO TRADER SIM</h1>
+                    <h1 className="text-5xl font-black text-white tracking-tighter mb-2">{t(lang, 'academy.gameTitle')}</h1>
                     <div className="flex items-center justify-center gap-2 text-indigo-400 font-bold uppercase tracking-widest text-xs mb-4">
-                        <Calendar className="w-4 h-4" /> Historical Replay: Oct 13, 2022 (CPI)
+                        <Calendar className="w-4 h-4" /> {t(lang, 'academy.gameSubtitle')} (CPI)
                     </div>
                     <div className="grid grid-cols-2 gap-4 text-left bg-slate-900/50 p-6 rounded-2xl border border-white/10">
                         <div className="space-y-2">
@@ -601,7 +669,7 @@ const OptionsRunnerGame: React.FC = () => {
                         onClick={startGame}
                         className="w-full py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl text-lg tracking-widest shadow-[0_0_30px_rgba(79,70,229,0.4)] transition-all hover:scale-[1.02]"
                     >
-                        INITIATE SESSION
+                        {t(lang, 'academy.gameStart').toUpperCase()}
                     </button>
                 </div>
             </div>
@@ -611,26 +679,36 @@ const OptionsRunnerGame: React.FC = () => {
         {ui.isFinished && (
             <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/90 backdrop-blur-md z-50">
                 <div className="bg-slate-900 border border-white/10 p-8 rounded-3xl text-center max-w-lg w-full shadow-2xl">
-                    <h2 className="text-3xl font-black text-white mb-6">MARKET CLOSED</h2>
+                    <h2 className="text-3xl font-black text-white mb-6">{t(lang, 'academy.gameTitle')} — {t(lang, 'academy.gameFinalPnL')}</h2>
                     <div className="space-y-4 mb-8">
                         <div className="flex justify-between items-center text-slate-400 text-sm">
-                            <span>Final P&L</span>
+                            <span>{t(lang, 'academy.gameFinalPnL')}</span>
                             <span className={`font-mono text-xl font-bold ${ui.totalPnL >= 0 ? 'text-emerald-400' : 'text-rose-400'}`}>
                                 {ui.totalPnL >= 0 ? '+' : ''}${Math.floor(ui.totalPnL).toLocaleString()}
                             </span>
                         </div>
                         <div className="flex justify-between items-center text-slate-400 text-sm">
-                            <span>Ending Balance</span>
+                            <span>{t(lang, 'academy.gamePosition')}</span>
                             <span className="font-mono text-white font-bold">${Math.floor(ui.cash + ui.totalPnL).toLocaleString()}</span>
                         </div>
                     </div>
 
-                    {coachAnalysis ? (
+                    {coachFeedback ? (
                         <div className="text-left bg-indigo-900/30 p-4 rounded-xl border border-indigo-500/30 mb-6 max-h-48 overflow-y-auto">
                             <div className="flex items-center gap-2 mb-2 text-indigo-300 font-bold uppercase text-xs">
-                                <BrainCircuit className="w-4 h-4" /> AI Performance Coach
+                                <BrainCircuit className="w-4 h-4" /> {t(lang, 'academy.gameAiCoach')}
                             </div>
-                            <p className="text-sm text-slate-300 whitespace-pre-line leading-relaxed">{coachAnalysis}</p>
+                            <div className="flex items-center justify-between mb-2 text-xs">
+                                <span className="text-slate-400 font-bold uppercase">{t(lang, 'academy.score')}</span>
+                                <span className={`font-black ${coachFeedback.passed ? 'text-emerald-300' : 'text-amber-300'}`}>{coachFeedback.score}</span>
+                            </div>
+                            <p className="text-sm text-slate-300 whitespace-pre-line leading-relaxed">{coachFeedback.explanation}</p>
+                            <p className="mt-3 text-xs text-cyan-200 leading-relaxed">{coachFeedback.hint}</p>
+                            {coachFeedback.misconceptions.length > 0 && (
+                                <ul className="mt-3 text-xs text-amber-200 space-y-1">
+                                    {coachFeedback.misconceptions.map((item) => <li key={item}>{item}</li>)}
+                                </ul>
+                            )}
                         </div>
                     ) : (
                         <button 
@@ -639,12 +717,12 @@ const OptionsRunnerGame: React.FC = () => {
                             className="w-full py-3 mb-4 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-bold rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-indigo-500/20"
                         >
                             {isAnalyzing ? <Activity className="w-4 h-4 animate-spin" /> : <BrainCircuit className="w-4 h-4" />}
-                            {isAnalyzing ? 'Analyzing Tape...' : 'Generate AI Performance Coach'}
+                            {isAnalyzing ? '...' : t(lang, 'academy.gameAiCoach')}
                         </button>
                     )}
 
                     <button onClick={startGame} className="w-full py-3 bg-white text-black font-bold rounded-xl flex items-center justify-center gap-2 hover:bg-slate-200 transition-colors">
-                        <RotateCcw className="w-4 h-4" /> Replay Session
+                        <RotateCcw className="w-4 h-4" /> {t(lang, 'academy.gamePlayAgain')}
                     </button>
                 </div>
             </div>
@@ -673,7 +751,7 @@ const OptionsRunnerGame: React.FC = () => {
             </div>
 
             <div className={`bg-slate-900/80 backdrop-blur border px-6 py-2 rounded-xl flex flex-col items-end ${ui.totalPnL >= 0 ? 'border-emerald-500/30' : 'border-rose-500/30'}`}>
-                <span className="text-[10px] text-slate-500 uppercase font-bold tracking-wider">Session P&L</span>
+                <span className="text-[10px] text-slate-500 uppercase font-bold tracking-wider">{t(lang, 'academy.gameSessionPnL')}</span>
                 <span className={`font-mono text-2xl font-black ${ui.totalPnL >= 0 ? 'text-emerald-400' : 'text-rose-400'}`}>
                     {ui.totalPnL >= 0 ? '+' : ''}${Math.floor(ui.totalPnL).toLocaleString()}
                 </span>
@@ -697,8 +775,8 @@ const OptionsRunnerGame: React.FC = () => {
                 className="group w-28 h-24 bg-emerald-600/10 hover:bg-emerald-600/20 border border-emerald-500/30 hover:border-emerald-400 rounded-xl backdrop-blur-md flex flex-col items-center justify-center transition-all active:scale-95"
             >
                 <TrendingUp className="w-6 h-6 text-emerald-400 mb-1 group-hover:scale-110 transition-transform" />
-                <span className="text-xs font-bold text-emerald-100">BUY CALL</span>
-                <span className="text-[9px] text-emerald-500/70 mt-1">Bullish</span>
+                <span className="text-xs font-bold text-emerald-100">{t(lang, 'academy.gameBuyCall')}</span>
+                <span className="text-[9px] text-emerald-500/70 mt-1">{t(lang, 'academy.filterBullish')}</span>
                 {ui.position?.type === 'CALL' && (
                     <div className="absolute -top-2 -right-2 bg-emerald-500 text-slate-900 w-6 h-6 rounded-full flex items-center justify-center font-bold text-xs shadow-lg">
                         {ui.position.contracts}
@@ -712,16 +790,16 @@ const OptionsRunnerGame: React.FC = () => {
                         onClick={closePosition}
                         className="w-full h-16 bg-slate-800 hover:bg-slate-700 border border-white/20 hover:border-white/40 rounded-xl flex flex-col items-center justify-center shadow-lg transition-all active:scale-95"
                     >
-                        <span className="text-[10px] text-slate-400 font-bold uppercase mb-1">Unrealized</span>
+                        <span className="text-[10px] text-slate-400 font-bold uppercase mb-1">{t(lang, 'academy.gameUnrealizedPnL')}</span>
                         <span className={`font-mono text-lg font-bold ${ui.pnl >= 0 ? 'text-emerald-400' : 'text-rose-400'}`}>
                             {ui.pnl >= 0 ? '+' : ''}${Math.floor(ui.pnl)}
                         </span>
-                        <span className="text-[9px] text-slate-500 mt-1">CLICK TO CLOSE</span>
+                        <span className="text-[9px] text-slate-500 mt-1">{t(lang, 'academy.gameClosePosition').toUpperCase()}</span>
                     </button>
                 ) : (
                     <div className="text-center opacity-30">
                         <Briefcase className="w-6 h-6 mx-auto mb-1" />
-                        <span className="text-[10px] font-bold uppercase">No Position</span>
+                        <span className="text-[10px] font-bold uppercase">{t(lang, 'academy.gameNoPosition')}</span>
                     </div>
                 )}
             </div>
@@ -731,8 +809,8 @@ const OptionsRunnerGame: React.FC = () => {
                 className="group w-28 h-24 bg-rose-600/10 hover:bg-rose-600/20 border border-rose-500/30 hover:border-rose-400 rounded-xl backdrop-blur-md flex flex-col items-center justify-center transition-all active:scale-95"
             >
                 <TrendingDown className="w-6 h-6 text-rose-400 mb-1 group-hover:scale-110 transition-transform" />
-                <span className="text-xs font-bold text-rose-100">BUY PUT</span>
-                <span className="text-[9px] text-rose-500/70 mt-1">Bearish</span>
+                <span className="text-xs font-bold text-rose-100">{t(lang, 'academy.gameBuyPut')}</span>
+                <span className="text-[9px] text-rose-500/70 mt-1">{t(lang, 'academy.filterBearish')}</span>
                 {ui.position?.type === 'PUT' && (
                     <div className="absolute -top-2 -right-2 bg-rose-500 text-slate-900 w-6 h-6 rounded-full flex items-center justify-center font-bold text-xs shadow-lg">
                         {ui.position.contracts}

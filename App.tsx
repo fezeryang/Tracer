@@ -1236,7 +1236,7 @@ const App: React.FC = () => {
           />
         );
       case 'chain':
-        return <OptionsChainView language={language} initialTicker={selectedTicker} onSelectContract={handleContractSelect} />;
+        return <OptionsChainView language={language} initialTicker={selectedTicker || 'SPY'} onSelectContract={handleContractSelect} />;
       case 'academy':
         return <EducationView language={language} />;
       case 'backtest':
