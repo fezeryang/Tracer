@@ -5,6 +5,22 @@ import { OptionLeg, StrategyRecommendation, Greeks, OptionContract } from '../ty
 import PayoffChart from './PayoffChart';
 import { calculateBlackScholes, calculateGreeks } from '../services/marketDataService';
 import OptionsChainView from './OptionsChainView';
+import type { AcademyInteractionEventInput } from '../services/academyTypes';
+import { t } from '../i18n';
+
+export interface StrategyBuilderSnapshot {
+  stockPrice: number;
+  dte: number;
+  iv: number;
+  legCount: number;
+  netGreeks: Greeks;
+}
+
+interface StrategyBuilderProps {
+  language?: 'zh' | 'en';
+  onSnapshotChange?: (snapshot: StrategyBuilderSnapshot) => void;
+  onInteractionEvent?: (event: AcademyInteractionEventInput) => void;
+}
 
 const MiniGreekDisplay = ({ label, value, type }: { label: string, value: number, type: 'delta' | 'theta' | 'vega' }) => {
     let colorClass = 'bg-slate-500';
@@ -49,7 +65,7 @@ const MiniGreekDisplay = ({ label, value, type }: { label: string, value: number
     );
 };
 
-const StrategyBuilder: React.FC = () => {
+const StrategyBuilder: React.FC<StrategyBuilderProps> = ({ language = 'en', onSnapshotChange, onInteractionEvent }) => {
   const [stockPrice, setStockPrice] = useState(100);
   const [iv, setIv] = useState(0.35); // 35%
   const [dte, setDte] = useState(30);
@@ -115,6 +131,16 @@ const StrategyBuilder: React.FC = () => {
     }));
 
   }, [stockPrice, iv, dte, legs.map(l => `${l.strike}-${l.action}-${l.type}`).join('|')]);
+
+  useEffect(() => {
+    onSnapshotChange?.({
+      stockPrice,
+      dte,
+      iv,
+      legCount: legs.length,
+      netGreeks: metrics.netGreeks,
+    });
+  }, [dte, iv, legs.length, metrics.netGreeks, onSnapshotChange, stockPrice]);
 
 
   // 2. Analyze Payoff for Max Profit/Loss/Breakeven
@@ -184,20 +210,36 @@ const StrategyBuilder: React.FC = () => {
 
 
   // Handlers
+  const emitLabEvent = (
+    type: AcademyInteractionEventInput['type'],
+    summary: string,
+    metadata?: Record<string, unknown>,
+  ) => {
+      onInteractionEvent?.({
+          type,
+          source: 'lab',
+          summary,
+          metadata,
+      });
+  };
+
   const addLeg = () => {
       setLegs([...legs, { type: 'call', action: 'buy', strike: stockPrice, premium: 0, expiration: '30d' }]);
+      emitLabEvent('strategy_leg_added', 'Added manual strategy leg', { legCount: legs.length + 1 });
   };
 
   const removeLeg = (idx: number) => {
       const newLegs = [...legs];
       newLegs.splice(idx, 1);
       setLegs(newLegs);
+      emitLabEvent('strategy_leg_removed', 'Removed strategy leg', { index: idx, legCount: newLegs.length });
   };
 
   const updateLeg = (idx: number, field: keyof OptionLeg, value: any) => {
       const newLegs = [...legs];
       newLegs[idx] = { ...newLegs[idx], [field]: value };
       setLegs(newLegs);
+      emitLabEvent('strategy_leg_updated', `Updated strategy leg ${field}`, { index: idx, field, value });
   };
   
   const handleImportChain = (ticker: string, expiration: string, contract: OptionContract, currentPrice: number) => {
@@ -221,6 +263,13 @@ const StrategyBuilder: React.FC = () => {
           expiration: expiration
       }]);
       setShowChainModal(false);
+      emitLabEvent('contract_loaded', 'Imported option contract from chain', {
+          ticker,
+          expiration,
+          strike: contract.strike,
+          type: contract.type,
+          currentPrice,
+      });
   };
 
   // Construct object for Chart
@@ -283,7 +332,13 @@ const StrategyBuilder: React.FC = () => {
                 </div>
                 
                 <div className="flex-grow w-full relative">
-                    <PayoffChart strategy={strategyForChart} daysToExpiry={dte} volatility={iv} />
+                    <PayoffChart
+                        strategy={strategyForChart}
+                        daysToExpiry={dte}
+                        volatility={iv}
+                        dataModeLabel={t(language, 'academy.dataMode.simulation')}
+                        onInteractionEvent={onInteractionEvent}
+                    />
                 </div>
 
                 {/* Greeks Dashboard */}
@@ -325,7 +380,11 @@ const StrategyBuilder: React.FC = () => {
                             max={Math.ceil(stockPrice * 1.5)} 
                             step="1" 
                             value={stockPrice} 
-                            onChange={e => setStockPrice(Number(e.target.value))} 
+                            onChange={e => {
+                                const value = Number(e.target.value);
+                                setStockPrice(value);
+                                emitLabEvent('slider_changed', 'Changed lab stock price', { field: 'stockPrice', value });
+                            }}
                             className="w-full accent-indigo-500 h-1 bg-slate-800 rounded-lg appearance-none cursor-pointer" 
                         />
                     </div>
@@ -334,14 +393,22 @@ const StrategyBuilder: React.FC = () => {
                             <span className="text-slate-400">Implied Volatility</span>
                             <span className="text-cyan-400 font-mono">{(iv*100).toFixed(0)}%</span>
                         </div>
-                        <input type="range" min="0.1" max="1.5" step="0.05" value={iv} onChange={e => setIv(Number(e.target.value))} className="w-full accent-cyan-500 h-1 bg-slate-800 rounded-lg appearance-none cursor-pointer" />
+                        <input type="range" min="0.1" max="1.5" step="0.05" value={iv} onChange={e => {
+                            const value = Number(e.target.value);
+                            setIv(value);
+                            emitLabEvent('slider_changed', 'Changed lab implied volatility', { field: 'iv', value });
+                        }} className="w-full accent-cyan-500 h-1 bg-slate-800 rounded-lg appearance-none cursor-pointer" />
                     </div>
                     <div>
                         <div className="flex justify-between text-xs mb-1.5">
                             <span className="text-slate-400">Days to Expiration</span>
                             <span className="text-amber-400 font-mono">{dte} Days</span>
                         </div>
-                        <input type="range" min="1" max="120" step="1" value={dte} onChange={e => setDte(Number(e.target.value))} className="w-full accent-amber-500 h-1 bg-slate-800 rounded-lg appearance-none cursor-pointer" />
+                        <input type="range" min="1" max="120" step="1" value={dte} onChange={e => {
+                            const value = Number(e.target.value);
+                            setDte(value);
+                            emitLabEvent('slider_changed', 'Changed lab days to expiration', { field: 'dte', value });
+                        }} className="w-full accent-amber-500 h-1 bg-slate-800 rounded-lg appearance-none cursor-pointer" />
                     </div>
                 </div>
             </div>

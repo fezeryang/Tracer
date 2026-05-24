@@ -1,11 +1,14 @@
 import React, { useEffect, useState } from 'react';
-import { Bell, Globe2, Search, Settings, UserCircle2 } from 'lucide-react';
+import { Bell, Globe2, Menu, PanelLeftClose, PanelLeftOpen, Search, Settings, UserCircle2 } from 'lucide-react';
 import { Language, t } from '../i18n';
 import { theme } from '../designTokens';
 
 interface TopBarProps {
   language: Language;
   onToggleLanguage: () => void;
+  onToggleSidebar?: () => void;
+  showSidebarToggle?: boolean;
+  isSidebarCollapsed?: boolean;
 }
 
 const formatClock = () =>
@@ -26,7 +29,13 @@ const getMarketStatus = () => {
   return { isOpen, clock: formatClock() };
 };
 
-const TopBar: React.FC<TopBarProps> = ({ language, onToggleLanguage }) => {
+const TopBar: React.FC<TopBarProps> = ({
+  language,
+  onToggleLanguage,
+  onToggleSidebar,
+  showSidebarToggle = false,
+  isSidebarCollapsed = false,
+}) => {
   const [marketStatus, setMarketStatus] = useState(getMarketStatus());
 
   useEffect(() => {
@@ -39,32 +48,48 @@ const TopBar: React.FC<TopBarProps> = ({ language, onToggleLanguage }) => {
 
   return (
     <div
-      className="flex flex-col gap-3 rounded-[24px] border p-4 lg:flex-row lg:items-center lg:justify-between"
+      className="flex flex-col gap-3 rounded-[22px] border p-3 md:p-4 xl:flex-row xl:items-center xl:justify-between"
       style={{
         backgroundColor: theme.colors.cardAltBg,
         borderColor: theme.colors.borderSubtle,
         boxShadow: theme.colors.shadowCard,
       }}
     >
-      <div className="relative w-full lg:max-w-xl">
-        <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2" style={{ color: theme.colors.textMuted }} />
-        <input
-          type="text"
-          readOnly
-          value=""
-          placeholder={t(language, 'topbar.searchPlaceholder')}
-          className="w-full rounded-[14px] border bg-transparent py-3 pl-11 pr-4 text-sm outline-none"
-          style={{
-            color: theme.colors.textPrimary,
-            borderColor: theme.colors.borderSubtle,
-            backgroundColor: theme.colors.input.bg,
-          }}
-        />
+      <div className="flex min-w-0 flex-1 items-center gap-3">
+        {showSidebarToggle && (
+          <button
+            type="button"
+            onClick={onToggleSidebar}
+            className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[14px] border transition-colors hover:bg-white/5"
+            style={{ borderColor: theme.colors.borderSubtle, color: theme.colors.textSecondary }}
+            title={isSidebarCollapsed ? t(language, 'common.expandSidebar') : t(language, 'common.collapseSidebar')}
+            aria-label={isSidebarCollapsed ? t(language, 'common.expandSidebar') : t(language, 'common.collapseSidebar')}
+          >
+            <Menu className="h-4 w-4 lg:hidden" />
+            {isSidebarCollapsed ? <PanelLeftOpen className="hidden h-4 w-4 lg:block" /> : <PanelLeftClose className="hidden h-4 w-4 lg:block" />}
+          </button>
+        )}
+
+        <div className="relative min-w-0 flex-1 xl:max-w-xl">
+          <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2" style={{ color: theme.colors.textMuted }} />
+          <input
+            type="text"
+            readOnly
+            value=""
+            placeholder={t(language, 'topbar.searchPlaceholder')}
+            className="w-full rounded-[14px] border bg-transparent py-3 pl-11 pr-4 text-sm outline-none"
+            style={{
+              color: theme.colors.textPrimary,
+              borderColor: theme.colors.borderSubtle,
+              backgroundColor: theme.colors.input.bg,
+            }}
+          />
+        </div>
       </div>
 
-      <div className="flex flex-wrap items-center gap-3 lg:justify-end">
+      <div className="flex flex-wrap items-center gap-2 md:gap-3 xl:justify-end">
         <div
-          className="flex items-center gap-3 rounded-[14px] border px-4 py-2"
+          className="flex items-center gap-3 rounded-[14px] border px-3 py-2 md:px-4"
           style={{ borderColor: theme.colors.borderSubtle, backgroundColor: theme.colors.background.elevated }}
         >
           <span

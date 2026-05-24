@@ -66,130 +66,63 @@
   },
   "suites": [
     {
-      "title": "options-chain-terminal.spec.ts",
-      "file": "options-chain-terminal.spec.ts",
+      "title": "manual-academy-explore.spec.ts",
+      "file": "manual-academy-explore.spec.ts",
       "column": 0,
       "line": 0,
-      "specs": [],
-      "suites": [
+      "specs": [
         {
-          "title": "Options Chain Terminal Workspace",
-          "file": "options-chain-terminal.spec.ts",
-          "line": 27,
-          "column": 6,
-          "specs": [
+          "title": "manual headed exploration across academy modules",
+          "ok": true,
+          "tags": [],
+          "tests": [
             {
-              "title": "loads aligned chain grid with status and inspector",
-              "ok": true,
-              "tags": [],
-              "tests": [
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
                 {
-                  "timeout": 60000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 20939,
+                  "errors": [],
+                  "stdout": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 10559,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-05-08T11:21:04.400Z",
-                      "annotations": [],
-                      "attachments": []
+                      "text": "ACADEMY_MANUAL_RESULTS=[{\"module\":\"pricing\",\"lesson\":\"Moneyness and Breakeven\",\"observations\":[\"pricing_inputs_changed:stock=108,strike=100,vol=0.55,dte=14\",\"remotion_rendered:true\",\"agent_visible:DIAGNOSIS\\n\\nThe current step changed the lesson state in a way the learner can explain.\",\"tutor_visible:HINT\\n\\nConnect the parameter change to payoff, timing, or volatility.\"]},{\"module\":\"surface\",\"lesson\":\"Surface, Skew, and Term Structure\",\"observations\":[\"surface_inputs_changed:strike=110,type=put,vol=0.75,rate=0.08\",\"remotion_rendered:true\",\"agent_visible:DIAGNOSIS\\n\\nThe current step changed the lesson state in a way the learner can explain.\",\"tutor_visible:HINT\\n\\nConnect the parameter change to payoff, timing, or volatility.\"]},{\"module\":\"lab\",\"lesson\":\"Vertical Spread Risk Boundaries\",\"observations\":[\"lab_strategy_updated:added_second_leg,second_leg=sell_put,stock=120,iv=0.45,dte=21\",\"remotion_rendered:false\",\"agent_visible:DIAGNOSIS\\n\\nThe current step changed the lesson state in a way the learner can explain.\",\"tutor_visible:HINT\\n\\nConnect the parameter change to payoff, timing, or volatility.\"]},{\"module\":\"game\",\"lesson\":\"SPY CPI Reversal Replay\",\"observations\":[\"game_flow_started:opened_call_and_closed_position\",\"remotion_rendered:true\",\"agent_visible:DIAGNOSIS\\n\\nThe current step changed the lesson state in a way the learner can explain.\",\"tutor_visible:HINT\\n\\nConnect the parameter change to payoff, timing, or volatility.\"]}]\n"
+                    },
+                    {
+                      "text": "ACADEMY_CONSOLE_ERRORS=[\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.%s \\n    at VolatilitySurface (http://localhost:3000/components/VolatilitySurface.tsx:21:30)\\n    at div\\n    at div\\n    at SurfaceView (http://localhost:3000/components/academy/SurfaceView.tsx:23:3)\\n    at section\\n    at main\\n    at div\\n    at div\\n    at AcademyWorkspace (http://localhost:3000/components/academy/AcademyWorkspace.tsx:102:3)\\n    at div\\n    at EducationView (http://localhost:3000/components/EducationView.tsx:23:26)\\n    at div\\n    at div\\n    at div\\n    at div\\n    at div\\n    at AppShell (http://localhost:3000/components/AppShell.tsx:57:3)\\n    at div\\n    at ErrorBoundary (http://localhost:3000/App.tsx:116:5)\\n    at App (http://localhost:3000/App.tsx:371:35)\",\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.\",\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.%s \\n    at VolatilitySurface (http://localhost:3000/components/VolatilitySurface.tsx:21:30)\\n    at div\\n    at div\\n    at SurfaceView (http://localhost:3000/components/academy/SurfaceView.tsx:23:3)\\n    at section\\n    at main\\n    at div\\n    at div\\n    at AcademyWorkspace (http://localhost:3000/components/academy/AcademyWorkspace.tsx:102:3)\\n    at div\\n    at EducationView (http://localhost:3000/components/EducationView.tsx:23:26)\\n    at div\\n    at div\\n    at div\\n    at div\\n    at div\\n    at AppShell (http://localhost:3000/components/AppShell.tsx:57:3)\\n    at div\\n    at ErrorBoundary (http://localhost:3000/App.tsx:116:5)\\n    at App (http://localhost:3000/App.tsx:371:35)\",\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.%s \\n    at VolatilitySurface (http://localhost:3000/components/VolatilitySurface.tsx:21:30)\\n    at div\\n    at div\\n    at SurfaceView (http://localhost:3000/components/academy/SurfaceView.tsx:23:3)\\n    at section\\n    at main\\n    at div\\n    at div\\n    at AcademyWorkspace (http://localhost:3000/components/academy/AcademyWorkspace.tsx:102:3)\\n    at div\\n    at EducationView (http://localhost:3000/components/EducationView.tsx:23:26)\\n    at div\\n    at div\\n    at div\\n    at div\\n    at div\\n    at AppShell (http://localhost:3000/components/AppShell.tsx:57:3)\\n    at div\\n    at ErrorBoundary (http://localhost:3000/App.tsx:116:5)\\n    at App (http://localhost:3000/App.tsx:371:35)\",\"Warning: Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.%s \\n    at StrategyBuilder (http://localhost:3000/components/StrategyBuilder.tsx:90:28)\\n    at LabView (http://localhost:3000/components/academy/LabView.tsx:18:20)\\n    at section\\n    at main\\n    at div\\n    at div\\n    at AcademyWorkspace (http://localhost:3000/components/academy/AcademyWorkspace.tsx:102:3)\\n    at div\\n    at EducationView (http://localhost:3000/components/EducationView.tsx:23:26)\\n    at div\\n    at div\\n    at div\\n    at div\\n    at div\\n    at AppShell (http://localhost:3000/components/AppShell.tsx:57:3)\\n    at div\\n    at ErrorBoundary (http://localhost:3000/App.tsx:116:5)\\n    at App (http://localhost:3000/App.tsx:371:35)\"]\n"
+                    },
+                    {
+                      "text": "ACADEMY_PAGE_ERRORS=[]\n"
                     }
                   ],
-                  "status": "expected"
-                }
-              ],
-              "id": "0e5a32cd96e3ec22a328-e0d8003f22e51a379354",
-              "file": "options-chain-terminal.spec.ts",
-              "line": 28,
-              "column": 3
-            },
-            {
-              "title": "supports row selection and analysis workspace switching",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 60000,
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-05-24T10:30:59.649Z",
                   "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 7594,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-05-08T11:21:15.650Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
+                  "attachments": []
                 }
               ],
-              "id": "0e5a32cd96e3ec22a328-131067959ebe9c158fa8",
-              "file": "options-chain-terminal.spec.ts",
-              "line": 42,
-              "column": 3
-            },
-            {
-              "title": "runs scanner workspace without crashing in live or synthetic mode",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 60000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 9146,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-05-08T11:21:23.262Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "0e5a32cd96e3ec22a328-f7464f47bdf9fd446d6f",
-              "file": "options-chain-terminal.spec.ts",
-              "line": 66,
-              "column": 3
+              "status": "expected"
             }
-          ]
+          ],
+          "id": "221fc4d50b9c29cb91f7-897c21d17d4db554fb80",
+          "file": "manual-academy-explore.spec.ts",
+          "line": 55,
+          "column": 1
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-05-08T11:21:03.236Z",
-    "duration": 29347.954,
-    "expected": 3,
+    "startTime": "2026-05-24T10:30:58.407Z",
+    "duration": 22752.127,
+    "expected": 1,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
