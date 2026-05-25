@@ -1,0 +1,124 @@
+[     229ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[     787ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-NUMECXU6.js?v=3afc9807:21550
+[    1111ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    1113ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    1118ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    1120ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    2658ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    2684ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    3474ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    3533ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    4071ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    5026ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  120627ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  122413ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  123759ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  240184ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  247270ms] [WARNING] [MarketService] Backend fetch failed for SPY. Falling back to simulation. TypeError: Cannot read properties of null (reading 'toFixed')
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:62:33)
+    at async load (http://localhost:3000/components/MarketOverviewStrip.tsx:52:54) @ http://localhost:3000/services/marketDataService.ts:68
+[  247775ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  256292ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  276163ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3000/@vite/client:559
+[  276209ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://localhost:24678/:0
+[  277215ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  278219ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  279222ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  280226ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  281229ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  282232ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  283236ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  284240ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  285248ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  286252ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  287256ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  288260ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  289264ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  290267ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  291270ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  292273ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  293276ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  294280ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  295283ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  296286ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  297288ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  298293ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  299295ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  299697ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  299700ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/quote/SPY:0
+[  299701ms] [WARNING] [MarketService] Backend fetch failed for SPY. Falling back to simulation. TypeError: Failed to fetch
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:31:28)
+    at load (http://localhost:3000/components/MarketOverviewStrip.tsx:52:60)
+    at http://localhost:3000/components/MarketOverviewStrip.tsx:77:15
+    at http://localhost:3000/components/MarketOverviewStrip.tsx:78:9 @ http://localhost:3000/services/marketDataService.ts:68
+[  299704ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/auth/heartbeat:0
+[  299704ms] [ERROR] Heartbeat failed TypeError: Failed to fetch
+    at http://localhost:3000/App.tsx?t=1779629675860:392:7 @ http://localhost:3000/App.tsx?t=1779629675860:398
+[  300202ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  300206ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/quote/QQQ:0
+[  300206ms] [WARNING] [MarketService] Backend fetch failed for QQQ. Falling back to simulation. TypeError: Failed to fetch
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:31:28)
+    at load (http://localhost:3000/components/MarketOverviewStrip.tsx:52:60)
+    at async http://localhost:3000/components/MarketOverviewStrip.tsx:77:9 @ http://localhost:3000/services/marketDataService.ts:68
+[  300300ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  300706ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  300709ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/quote/DIA:0
+[  300709ms] [WARNING] [MarketService] Backend fetch failed for DIA. Falling back to simulation. TypeError: Failed to fetch
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:31:28)
+    at load (http://localhost:3000/components/MarketOverviewStrip.tsx:52:60)
+    at async http://localhost:3000/components/MarketOverviewStrip.tsx:77:9 @ http://localhost:3000/services/marketDataService.ts:68
+[  301210ms] [LOG] [MarketService] Fetching data for GLD from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  301214ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/quote/GLD:0
+[  301214ms] [WARNING] [MarketService] Backend fetch failed for GLD. Falling back to simulation. TypeError: Failed to fetch
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:31:28)
+    at load (http://localhost:3000/components/MarketOverviewStrip.tsx:52:60)
+    at async http://localhost:3000/components/MarketOverviewStrip.tsx:77:9 @ http://localhost:3000/services/marketDataService.ts:68
+[  301303ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  301714ms] [LOG] [MarketService] Fetching data for USO from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  301717ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/quote/USO:0
+[  301718ms] [WARNING] [MarketService] Backend fetch failed for USO. Falling back to simulation. TypeError: Failed to fetch
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:31:28)
+    at load (http://localhost:3000/components/MarketOverviewStrip.tsx:52:60)
+    at async http://localhost:3000/components/MarketOverviewStrip.tsx:77:9 @ http://localhost:3000/services/marketDataService.ts:68
+[  302218ms] [LOG] [MarketService] Fetching data for BTC from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  302221ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/quote/BTC:0
+[  302221ms] [WARNING] [MarketService] Backend fetch failed for BTC. Falling back to simulation. TypeError: Failed to fetch
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:31:28)
+    at load (http://localhost:3000/components/MarketOverviewStrip.tsx:52:60)
+    at async http://localhost:3000/components/MarketOverviewStrip.tsx:77:9 @ http://localhost:3000/services/marketDataService.ts:68
+[  302306ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  303309ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  303558ms] [LOG] [MarketService] Fetching data for MSFT from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  303562ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/quote/MSFT:0
+[  303562ms] [WARNING] [MarketService] Backend fetch failed for MSFT. Falling back to simulation. TypeError: Failed to fetch
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:31:28)
+    at http://localhost:3000/components/OverviewView.tsx?t=1779629270502:96:41
+    at http://localhost:3000/components/OverviewView.tsx?t=1779629270502:105:11 @ http://localhost:3000/services/marketDataService.ts:68
+[  304063ms] [LOG] [MarketService] Fetching data for GOOGL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  304067ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/quote/GOOGL:0
+[  304067ms] [WARNING] [MarketService] Backend fetch failed for GOOGL. Falling back to simulation. TypeError: Failed to fetch
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:31:28)
+    at http://localhost:3000/components/OverviewView.tsx?t=1779629270502:96:41 @ http://localhost:3000/services/marketDataService.ts:68
+[  304313ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  304568ms] [LOG] [MarketService] Fetching data for AMZN from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  304571ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/quote/AMZN:0
+[  304571ms] [WARNING] [MarketService] Backend fetch failed for AMZN. Falling back to simulation. TypeError: Failed to fetch
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:31:28)
+    at http://localhost:3000/components/OverviewView.tsx?t=1779629270502:96:41 @ http://localhost:3000/services/marketDataService.ts:68
+[  305317ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  306322ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  307327ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  308332ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[  309348ms] [ERROR] Failed to load resource: the server responded with a status of 426 (Upgrade Required) @ http://localhost:24678/:0
+[  309698ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  314472ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-NUMECXU6.js?v=3afc9807:21550
+[  314869ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  314872ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  314883ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  314918ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  316320ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  316392ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  317271ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  317287ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  317691ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  318751ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29

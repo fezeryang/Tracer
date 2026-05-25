@@ -1,0 +1,88 @@
+[      67ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[     534ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-NUMECXU6.js?v=3afc9807:21550
+[     718ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[     719ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[     721ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[     723ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    2271ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    2290ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    3099ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    3191ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    3600ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    4495ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  118837ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  120204ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  121623ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  237335ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  238817ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  240377ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  296008ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  297374ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  298878ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  299848ms] [LOG] [MarketService] Fetching data for MSFT from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  300326ms] [LOG] [MarketService] Fetching data for GLD from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  301391ms] [LOG] [MarketService] Fetching data for GOOGL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  301746ms] [LOG] [MarketService] Fetching data for USO from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  302853ms] [LOG] [MarketService] Fetching data for AMZN from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  303142ms] [LOG] [MarketService] Fetching data for BTC from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  338305ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3000/@vite/client:559
+[  338320ms] [ERROR] Failed to load resource: the server responded with a status of 426 (Upgrade Required) @ http://localhost:24678/:0
+[  340107ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  340546ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-NUMECXU6.js?v=3afc9807:21550
+[  340699ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  340701ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  340704ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  340705ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  342107ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  342242ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  343107ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  343155ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  343517ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  344575ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  458505ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  460067ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  461560ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  577578ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  579178ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  581509ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  637085ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  639444ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  640904ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  640929ms] [LOG] [MarketService] Fetching data for MSFT from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  642666ms] [LOG] [MarketService] Fetching data for GOOGL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  642940ms] [LOG] [MarketService] Fetching data for GLD from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  644502ms] [LOG] [MarketService] Fetching data for AMZN from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  644906ms] [LOG] [MarketService] Fetching data for USO from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  646730ms] [LOG] [MarketService] Fetching data for BTC from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  696048ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  698129ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  700262ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  815169ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  816767ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  818622ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  870412ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/components/MacroAiPanel.tsx?t=1779631306216:0
+[  870419ms] [ERROR] [hmr] Failed to reload /components/MacroAiPanel.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:175
+[  895967ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/components/MacroAiPanel.tsx?t=1779631331923:0
+[  895968ms] [ERROR] [hmr] Failed to reload /components/MacroAiPanel.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:175
+[  905434ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/components/MacroAiPanel.tsx?t=1779631341395:0
+[  905435ms] [ERROR] [hmr] Failed to reload /components/MacroAiPanel.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:3000/@vite/client:175
+[  933125ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  934498ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  935812ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1031974ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3000/@vite/client:559
+[ 1032008ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://localhost:24678/:0
+[ 1033013ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[ 1034016ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:24678/:0
+[ 1036294ms] [ERROR] Failed to load resource: the server responded with a status of 426 (Upgrade Required) @ http://localhost:24678/:0
+[ 1037167ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[ 1039160ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-NUMECXU6.js?v=3afc9807:21550
+[ 1039386ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1039388ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1039392ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1039395ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1040716ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1040741ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1041518ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1041550ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1042023ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1042904ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29

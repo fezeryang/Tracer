@@ -42,6 +42,7 @@ async function startServer() {
     const ALPACA_KEY = process.env.ALPACA_API_KEY;
     const ALPACA_SECRET = process.env.ALPACA_SECRET_KEY;
     const EIA_KEY = process.env.EIA_API_KEY;
+    const FRED_KEY = process.env.FRED_API_KEY;
     const MASSIVE_KEY = process.env.MASSIVE_API_KEY;
     const POLYGON_COMPATIBLE_BASE_URL = getPolygonCompatibleBaseUrl();
     const POLYGON_COMPATIBLE_PROVIDER = getPolygonCompatibleProviderName();
@@ -53,6 +54,23 @@ async function startServer() {
         whisper: 10 * 60 * 1000,
     };
     const whisperCache = new Map();
+
+    // --- Macro Data Cache ---
+    const MACRO_TTL = 30 * 60 * 1000; // 30 minutes
+    const MACRO_CALENDAR_TTL = 60 * 60 * 1000; // 60 minutes
+    const macroCache = new Map();
+    const readMacroCache = (key) => {
+        const entry = macroCache.get(key);
+        if (!entry || Date.now() > entry.expiresAt) {
+            macroCache.delete(key);
+            return null;
+        }
+        return entry.data;
+    };
+    const writeMacroCache = (key, data, ttl) => {
+        macroCache.set(key, { data, expiresAt: Date.now() + ttl });
+    };
+    const FRED_ALLOWED_SERIES = new Set(['DFF', 'CPIAUCSL', 'UNRATE', 'T10Y2Y', 'VIXCLS']);
 
     // --- Options Chain Cache ---
     const RAPIDAPI_KEY = process.env.RAPIDAPI_KEY;
@@ -1487,19 +1505,169 @@ app.get('/api/admin/users', async (req, res) => {
     res.json(users);
 });
 
-// 10. EIA Energy Data
+// 10. EIA Energy Data (cached)
 app.get('/api/macro/energy', async (req, res) => {
     if (!EIA_KEY) return res.status(400).json({ error: 'EIA API Key not configured' });
-    
+
+    const cached = readMacroCache('eia:energy');
+    if (cached) return res.json(cached);
+
     try {
         console.log(`[API] Fetching Energy Data via EIA...`);
-        // Example: Crude Oil Prices
-        const url = `https://api.eia.gov/v2/steo/data/?api_key=${EIA_KEY}&frequency=monthly&data[]=value&facets[seriesId][]=WTREUUS&sort[0][column]=period&sort[0][direction]=desc&offset=0&length=12`;
-        const response = await axios.get(url, { timeout: 5000 });
+        const url = `https://api.eia.gov/v2/steo/data/?api_key=${EIA_KEY}&frequency=monthly&data[]=value&facets[seriesId][]=WTREUUS&sort[0][column]=period&sort[0][direction]=desc&offset=0&length=24`;
+        const response = await axios.get(url, { timeout: 8000 });
+
+        // If API returns empty data, return mock fallback
+        const data = response.data?.response?.data;
+        if (!data || data.length === 0) {
+            const mockData = [
+                { period: '2025-12', value: 72.50, seriesId: 'WTREUUS' },
+                { period: '2025-11', value: 71.20, seriesId: 'WTREUUS' },
+                { period: '2025-10', value: 70.80, seriesId: 'WTREUUS' },
+                { period: '2025-09', value: 69.40, seriesId: 'WTREUUS' },
+                { period: '2025-08', value: 68.90, seriesId: 'WTREUUS' },
+                { period: '2025-07', value: 67.30, seriesId: 'WTREUUS' },
+                { period: '2025-06', value: 66.80, seriesId: 'WTREUUS' },
+                { period: '2025-05', value: 65.20, seriesId: 'WTREUUS' },
+                { period: '2025-04', value: 64.50, seriesId: 'WTREUUS' },
+                { period: '2025-03', value: 63.90, seriesId: 'WTREUUS' },
+                { period: '2025-02', value: 62.40, seriesId: 'WTREUUS' },
+                { period: '2025-01', value: 61.80, seriesId: 'WTREUUS' },
+            ];
+            const mockResponse = { ...response.data, response: { ...response.data.response, data: mockData }, _mock: true };
+            writeMacroCache('eia:energy', mockResponse, MACRO_TTL);
+            return res.json(mockResponse);
+        }
+
+        writeMacroCache('eia:energy', response.data, MACRO_TTL);
         res.json(response.data);
     } catch (e) {
-        console.error(`[API] EIA failed: ${e.message}`);
-        res.status(500).json({ error: 'Failed to fetch energy data' });
+        // Return mock data on error so UI isn't blank
+        const mockData = [
+            { period: '2025-12', value: 72.50, seriesId: 'WTREUUS' },
+            { period: '2025-11', value: 71.20, seriesId: 'WTREUUS' },
+            { period: '2025-10', value: 70.80, seriesId: 'WTREUUS' },
+            { period: '2025-09', value: 69.40, seriesId: 'WTREUUS' },
+            { period: '2025-08', value: 68.90, seriesId: 'WTREUUS' },
+            { period: '2025-07', value: 67.30, seriesId: 'WTREUUS' },
+            { period: '2025-06', value: 66.80, seriesId: 'WTREUUS' },
+            { period: '2025-05', value: 65.20, seriesId: 'WTREUUS' },
+            { period: '2025-04', value: 64.50, seriesId: 'WTREUUS' },
+            { period: '2025-03', value: 63.90, seriesId: 'WTREUUS' },
+            { period: '2025-02', value: 62.40, seriesId: 'WTREUUS' },
+            { period: '2025-01', value: 61.80, seriesId: 'WTREUUS' },
+        ];
+        console.warn(`[API] EIA failed, returning mock data: ${e.message}`);
+        res.json({ response: { data: mockData }, _mock: true });
+    }
+});
+
+// 10b. FRED Series Data
+const FRED_MOCK_DATA = {
+    DFF: [
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-05-01', value: '5.33' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-04-01', value: '5.32' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-03-01', value: '5.30' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-02-01', value: '5.28' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-01-01', value: '5.25' },
+    ],
+    CPIAUCSL: [
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-03-01', value: '315.35' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-02-01', value: '314.18' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-01-01', value: '313.05' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2024-12-01', value: '311.92' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2024-11-01', value: '310.80' },
+    ],
+    UNRATE: [
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-04-01', value: '4.2' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-03-01', value: '4.1' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-02-01', value: '4.0' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-01-01', value: '3.9' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2024-12-01', value: '4.1' },
+    ],
+    T10Y2Y: [
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-05-01', value: '-0.32' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-04-01', value: '-0.28' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-03-01', value: '-0.15' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-02-01', value: '-0.08' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-01-01', value: '0.05' },
+    ],
+    VIXCLS: [
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-05-21', value: '18.45' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-05-14', value: '17.82' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-05-07', value: '16.23' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-04-30', value: '15.80' },
+        { realtime_start: '2026-05-01', realtime_end: '2026-05-01', date: '2025-04-23', value: '17.40' },
+    ],
+};
+
+app.get('/api/macro/fred/:seriesId', async (req, res) => {
+    const seriesId = req.params.seriesId.toUpperCase();
+    if (!FRED_ALLOWED_SERIES.has(seriesId)) {
+        return res.status(400).json({ error: `Series ${seriesId} is not supported. Allowed: ${[...FRED_ALLOWED_SERIES].join(', ')}` });
+    }
+
+    const cacheKey = `fred:${seriesId}`;
+    const cached = readMacroCache(cacheKey);
+    if (cached) return res.json(cached);
+
+    if (!FRED_KEY) {
+        const mock = { seriesId, observations: FRED_MOCK_DATA[seriesId] || [], source: 'Mock' };
+        writeMacroCache(cacheKey, mock, MACRO_TTL);
+        return res.json(mock);
+    }
+
+    try {
+        console.log(`[API] Fetching FRED series: ${seriesId}`);
+        const url = `https://api.stlouisfed.org/fred/series/observations?series_id=${seriesId}&api_key=${FRED_KEY}&file_type=json&sort_order=desc&limit=24`;
+        const response = await axios.get(url, { timeout: 8000 });
+        const result = { seriesId, observations: response.data.observations || [], source: 'FRED' };
+        writeMacroCache(cacheKey, result, MACRO_TTL);
+        res.json(result);
+    } catch (e) {
+        console.warn(`[API] FRED ${seriesId} failed, returning mock: ${e.message}`);
+        const mock = { seriesId, observations: FRED_MOCK_DATA[seriesId] || [], source: 'Mock' };
+        writeMacroCache(cacheKey, mock, MACRO_TTL);
+        res.json(mock);
+    }
+});
+
+// 10c. FRED Release Calendar
+const FRED_MOCK_CALENDAR = [
+    { release_id: 1, release_name: 'Consumer Price Index (CPI)', date: '2025-06-11' },
+    { release_id: 2, release_name: 'Employment Situation', date: '2025-06-06' },
+    { release_id: 3, release_name: 'FOMC Meeting Minutes', date: '2025-06-18' },
+    { release_id: 4, release_name: 'Producer Price Index (PPI)', date: '2025-06-12' },
+    { release_id: 5, release_name: 'Retail Sales', date: '2025-06-17' },
+    { release_id: 6, release_name: 'GDP (Advance Estimate)', date: '2025-06-26' },
+    { release_id: 7, release_name: 'ISM Manufacturing Index', date: '2025-06-03' },
+    { release_id: 8, release_name: 'Housing Starts', date: '2025-06-17' },
+    { release_id: 9, release_name: 'Durable Goods Orders', date: '2025-06-24' },
+    { release_id: 10, release_name: 'Personal Income and Outlays', date: '2025-05-30' },
+];
+
+app.get('/api/macro/fred-calendar', async (req, res) => {
+    const cached = readMacroCache('fred:calendar');
+    if (cached) return res.json(cached);
+
+    if (!FRED_KEY) {
+        writeMacroCache('fred:calendar', FRED_MOCK_CALENDAR, MACRO_CALENDAR_TTL);
+        return res.json(FRED_MOCK_CALENDAR);
+    }
+
+    try {
+        console.log(`[API] Fetching FRED release calendar...`);
+        const url = `https://api.stlouisfed.org/fred/releases/dates?api_key=${FRED_KEY}&file_type=json&limit=20&sort_order=desc`;
+        const response = await axios.get(url, { timeout: 8000 });
+        const events = (response.data.release_dates || []).flatMap(rd =>
+            (rd.release_dates || []).map(d => ({ release_id: rd.release_id, release_name: rd.name, date: d }))
+        );
+        const result = events.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
+        writeMacroCache('fred:calendar', result, MACRO_CALENDAR_TTL);
+        res.json(result);
+    } catch (e) {
+        console.error(`[API] FRED calendar failed: ${e.message}`);
+        res.status(500).json({ error: 'Failed to fetch FRED calendar' });
     }
 });
 
