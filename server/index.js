@@ -17,6 +17,10 @@ import { buildServerChatSseEvents, formatSseEvent } from './chatStreamService.js
 import { handleAcademyAgent } from './academyAgentService.js';
 import { handleAcademyTutor } from './academyTutorService.js';
 import { handleNewsImpact } from './newsImpactService.js';
+import { handleServerChat } from './chatRouteService.js';
+import { buildServerChatSseEvents, formatSseEvent } from './chatStreamService.js';
+import { handleAcademyAgent } from './academyAgentService.js';
+import { handleAcademyTutor } from './academyTutorService.js';
 import {
     getPolygonCompatibleBaseUrl,
     getPolygonCompatibleKey,
@@ -784,6 +788,7 @@ app.post('/api/chat', async (req, res) => {
     });
   }
 });
+
 
 app.post('/api/academy/tutor', async (req, res) => {
   try {

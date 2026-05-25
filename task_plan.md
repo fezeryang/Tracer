@@ -1,114 +1,53 @@
-# Task Plan: News Impact Module Optimization
+# Chat Phase D-6C to D-10: Backend Chat Rollout, Session Context, Streaming, and Merge Readiness
 
 ## Goal
-Optimize the news/impact module: unify sentiment analysis, replace fake impact prediction with real AI-driven analysis, fix UI hardcoding, add caching, and complete i18n.
+Complete the remaining D-stage rollout after D-6B by expanding the safe backend command path, adding evidence/trust as a separate pilot flag, introducing short-term server session context, prototyping analysis-only SSE streaming, and documenting persistence/agent/merge decisions.
 
-## Branch
-`feature/news` (from `main`)
+## Scope
+- D-6C: Expand frontend server command flag allowlist to `/quote`, `/sec`, `/history`, `/chart`, `/official`
+- D-6D: Add focused parity coverage through routing, adapter, route, and smoke-level tests
+- D-6E: Add separate `VITE_USE_SERVER_EVIDENCE_COMMANDS` pilot for `/evidence` and `/trust`
+- D-7A: Add server-side short-term `conversationId` context with in-memory TTL storage
+- D-7B: Record trace/evidence persistence decision without introducing a database
+- D-8A: Record streaming strategy audit
+- D-8B: Add analysis-only SSE pilot endpoint
+- D-9: Record Agent Core feasibility audit
+- D-10: Record merge-readiness strategy
 
-## Current Phase
-Complete
+## Constraints
+- Do not replace the frontend Chat main path by default
+- Do not add backend trading execution
+- Do not add packages or change server startup
+- Do not expose API keys, raw provider responses, stacks, cookies, tokens, or raw payload bodies
+- Keep backend command paths behind feature flags by default
+- Do not introduce long-term memory or database persistence in D-7A/D-7B
 
 ## Phases
+- [complete] D-6C: Expand backend command rollout to `/history`, `/chart`, and `/official`
+- [complete] D-6D: Add focused backend/frontend parity guardrails through unit and smoke coverage
+- [complete] D-6E: Gate `/evidence` and `/trust` behind `VITE_USE_SERVER_EVIDENCE_COMMANDS`
+- [complete] D-7A: Add server-side in-memory session context MVP
+- [complete] D-7B: Document trace/evidence persistence plan
+- [complete] D-8A: Document streaming strategy audit
+- [complete] D-8B: Add `/api/chat/stream` analysis-only SSE pilot
+- [complete] D-9: Document Agent Core feasibility audit
+- [complete] D-10: Document merge strategy and default-off rollout posture
 
-### Phase 1: Unified Sentiment Service
-Create `services/sentimentAnalysisService.ts` as single source of truth for all sentiment logic.
+## Verification
+- Focused routing/session/route tests passed: 19 tests
+- Server chat client conversationId test passed: 1 test
+- SSE stream service tests passed: 2 tests
+- Full verification passed after final diff: `npm run lint`, `npm run test`, `npm run build`
+- API smoke passed: `/api/chat` command mode for `/help` and `/sec AAPL`, plus `/api/chat/stream` SSE start/delta/done events
+- Final cleanup verification passed after removing phase/migration/provider implementation wording from backend command and analysis responses: focused server chat/model tests, `npm run lint`, `npm run test`, `npm run build`, and API smoke for `/api/chat` plus `/api/chat/stream`
 
-- [x] Create unified keyword dictionary with word-boundary matching (`\b` regex)
-- [x] Implement weighted scoring: financial-significance weights per keyword
-- [x] Handle negation patterns ("not strong", "failed to beat", "denies crash")
-- [x] Handle degree modifiers ("slightly beat" vs "crushed estimates")
-- [x] Export `analyzeSentiment(text)` returning `{ sentiment, score, matchedKeywords }`
-- [x] Update `marketDataService.ts` to import from new service
-- [x] Update `geminiService.ts` `predictNewsImpact` handler to use new service
-- [x] Add unit tests for sentiment service (boundary matching, negation, degree modifiers)
-- **Status:** complete
-
-### Phase 2: Server-Side Impact Analysis
-Move impact prediction from client-side keyword hack to server-side AI route.
-
-- [x] Create `server/newsImpactService.js` — POST handler that calls AI model with structured prompt
-- [x] Build structured prompt: headline, ticker, currentMove, sentiment pre-score, similar event search
-- [x] Parse AI response into `NewsImpactAnalysis` shape with validation
-- [x] Implement keyword-based fallback (reuse unified sentiment service) when AI unavailable
-- [x] Add route `POST /api/academy/news-impact` in `server/index.js`
-- [x] Create `services/newsImpactClient.ts` — thin HTTP client for the new endpoint
-- [x] Update `NewsImpactView.tsx` to call server endpoint instead of creating temp Gemini session
-- [x] Update `geminiService.ts` `predictNewsImpact` handler to call server endpoint
-- [x] Add unit tests for server service (validation, fallback, response parsing)
-- **Status:** complete
-
-### Phase 3: Multi-Headline Aggregation
-Enhance impact analysis to process all available headlines, not just `news[0]`.
-
-- [x] Add `aggregateNewsSentiment(news: NewsItem[])` to sentiment service
-- [x] Compute: aggregate score, dominant direction, headline count by sentiment, confidence spread
-- [x] Define `NewsSentimentAggregate` type in `types.ts`
-- [x] Update impact analysis to accept aggregate as input
-- [x] Update `NewsImpactView` UI to show top-3 headlines with individual scores + aggregate view
-- [x] Add unit tests for aggregation logic
-- **Status:** complete
-
-### Phase 4: UI Fixes & Dynamic Data
-Replace all hardcoded visual elements with computed data.
-
-- [x] Replace hardcoded sentiment velocity `[20,35,45,60,55,75,85,92]` with computed from news timeline
-- [x] Fix impact gauge to derive marker positions from actual predictedMoveLow/High/currentMove values
-- [x] Remove simulated headline `Math.random()` — use deterministic fallback based on ticker hash
-- [x] Remove `console.warn`/`console.error` from `NewsImpactView.tsx`
-- [x] Remove `console.log` from `geminiService.ts:321`
-- **Status:** complete
-
-### Phase 5: Client-Side Caching
-Add memoization layer for verified news to prevent redundant fetch+transform.
-
-- [x] Create simple TTL cache (e.g., `Map<ticker, { data, expiry }>`)
-- [x] Wrap `fetchVerifiedStockNews()` with cache layer (5-min TTL, invalidate on ticker change)
-- [x] Wrap `fetchStockNews()` with same cache (reuse server's 7-min TTL window)
-- [x] Add cache invalidation on explicit user refresh
-- [x] Add unit tests for cache behavior
-- **Status:** complete
-
-### Phase 6: i18n Completion
-Move all hardcoded English strings to i18n keys.
-
-- [x] Add ~15 new keys to `i18n.ts` under `news.*` and `impact.*` namespaces (both en/zh)
-- [x] Update `NewsFeed.tsx`: "Market Intelligence", "Live Sentiment Feed", "Read"
-- [x] Update `NewsImpactView.tsx`: "Breaking", "Price Impact Velocity", "Current", "Predicted", "Alpha Left", "Historical Patterns", "Sentiment Velocity", "News Break", "Now", empty state text
-- [x] Verify no remaining hardcoded strings in news/impact components
-- **Status:** complete
-
-### Phase 7: Deduplication Improvement
-Upgrade news dedup to be more accurate.
-
-- [x] Add Jaccard similarity for title comparison (word overlap) alongside containment
-- [x] Reduce false positives for short titles
-- [x] Add source URL domain normalization before URL comparison
-- [x] Update unit tests in existing test files
-- **Status:** complete
-
-### Phase 8: Integration Testing & Verification
-End-to-end verification of all changes.
-
-- [x] Run `npm run build` — verify no TypeScript errors
-- [x] Run `npm run lint` — verify no lint errors
-- [x] Run existing E2E tests (`e2e/report.spec.ts`)
-- [x] Browser verification: load app, navigate to Impact view, trigger analysis
-- [x] Verify chat `/news` and `/impact` paths compile with updated impact/news rendering
-- [x] Verify report generation still includes verified news
-- **Status:** complete
-
-## Decisions Made
-| Decision | Rationale |
-|----------|-----------|
-| Create new `sentimentAnalysisService.ts` rather than extending marketDataService | Single responsibility; marketDataService is already large |
-| Server-side AI for impact prediction | Client-side Gemini session creation is wasteful; server has modelProviderService already |
-| TTL cache over SWR library | No new dependency; simple Map-based cache sufficient for this use case |
-| Jaccard similarity for dedup | Lightweight, no external dependency, significantly better than title containment |
-| Phase ordering: sentiment → server AI → aggregation → UI → cache → i18n → dedup | Each phase builds on previous; UI fixes depend on new data; i18n is last sweep |
+## Risks
+- Route handlers in `server/index.js` still own quote/news/fundamentals/history data logic, so backend tools reuse internal fetch instead of fully shared server services
+- In-memory server session context is process-local and intentionally lost on restart
+- `/evidence` and `/trust` remain higher risk; they are behind a second flag
+- SSE pilot streams completed model text in chunks and does not stream tool/evidence execution
 
 ## Errors Encountered
-| Error | Resolution |
-|-------|------------|
-| `e2e/news-impact-acceptance.spec.ts` initially matched the same headline in two places | Tightened the assertion to exact headline text in the aggregate list |
-| `e2e/report.spec.ts` expected `localhost:5175` while the app server runs on `localhost:3000` | Used a temporary local proxy from 5175 to 3000 for verification |
+- Initial curl smoke used unquoted JSON and hit Express JSON parse errors; reran with single-quoted JSON payloads and confirmed `/api/chat`
+- Security scan matched existing URL templates containing environment-variable names like `token=${FINNHUB_KEY}`; no hardcoded secret value was found
+- TDD red run failed as expected before `chatSessionContextService.js` and `chatStreamService.js` existed
