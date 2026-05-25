@@ -7,3 +7,4 @@ dist/
 *.db
 volt_local.db
 *.png
+.playwright-mcp/
