@@ -332,6 +332,50 @@ export interface NewsImpactAnalysis {
     verdict: 'Positive Event Signal' | 'Negative Event Signal' | 'Mixed Event Signal' | 'Likely Priced In' | 'Needs More Evidence';
 }
 
+// --- Macro Data Types ---
+
+export interface EnergyDataPoint {
+    period: string;
+    value: number;
+    seriesId: string;
+}
+
+export interface FredObservation {
+    realtime_start: string;
+    realtime_end: string;
+    date: string;
+    value: string;
+}
+
+export interface FredSeriesResponse {
+    seriesId: string;
+    observations: FredObservation[];
+    source: 'FRED';
+}
+
+export interface MacroCalendarEvent {
+    release_id: number;
+    release_name: string;
+    date: string;
+}
+
+export type MacroTab = 'dashboard' | 'calendar' | 'analysis';
+
+export interface MacroAiAnalysis {
+    overallOutlook: string; // "Expansionary" | "Contractionary" | "Neutral" | "Mixed" (supports bilingual values)
+    summary: string;
+    interestRateView: string;
+    inflationView: string;
+    employmentView: string;
+    yieldCurveSignal: string;
+    volatilitySignal: string;
+    energyImpact: string;
+    tickerContext: string;
+    risks: string[];
+    keyTakeaways: string[];
+    confidence: number;
+}
+
 export interface OptionContract {
   contractName?: string;
   contractSymbol?: string;

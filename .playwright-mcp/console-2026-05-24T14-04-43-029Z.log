@@ -1,0 +1,1087 @@
+[      88ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[     418ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-NUMECXU6.js?v=3afc9807:21550
+[     558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[     562ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[     567ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[     568ms] [LOG] [MarketService] Fetching data for AAPL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    1927ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    1941ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    2729ms] [LOG] [MarketService] Fetching data for NVDA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    2831ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    3260ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[    4220ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  118856ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  120206ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  121574ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  236681ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  238880ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  240372ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  295406ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  298899ms] [LOG] [MarketService] Fetching data for MSFT from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  300679ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  300679ms] [LOG] [MarketService] Fetching data for GOOGL from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  302460ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  302474ms] [LOG] [MarketService] Fetching data for AMZN from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  304177ms] [LOG] [MarketService] Fetching data for GLD from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  306713ms] [LOG] [MarketService] Fetching data for USO from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  308743ms] [LOG] [MarketService] Fetching data for BTC from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  315489ms] [WARNING] [MarketService] Backend fetch failed for BTC. Falling back to simulation. TypeError: Cannot read properties of null (reading 'toFixed')
+    at fetchStockQuote (http://localhost:3000/services/marketDataService.ts:62:33)
+    at async load (http://localhost:3000/components/MarketOverviewStrip.tsx:52:54)
+    at async http://localhost:3000/components/MarketOverviewStrip.tsx:77:9 @ http://localhost:3000/services/marketDataService.ts:68
+[  354020ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  356853ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  358770ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  471972ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  474878ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  476634ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  590009ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  592104ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  593717ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  707636ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  709014ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  710379ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  825549ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  826894ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  828259ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  942881ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  944349ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[  945688ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1060891ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1062237ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1063590ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1187596ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1189002ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1190323ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1307594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1308917ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1310296ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1427594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1428921ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1430240ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1547596ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1549007ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1550336ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1667594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1668901ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1670214ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1787594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1788987ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1790329ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1907593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1908912ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 1910242ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2027594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2036141ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2044653ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2147593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2148930ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2150339ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2267594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2270076ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2272383ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2387594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2389224ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2391316ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2507594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2508925ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2510363ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2627593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2628965ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2630273ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2747594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2749007ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2750320ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2867594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2868920ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2870247ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2987594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2988996ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 2990303ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3107594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3109007ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3110405ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3227594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3228907ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3230306ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3347593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3348926ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3350241ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3467593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3468934ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3470284ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3587594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3588923ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3590269ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3707594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3708917ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3710252ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3827594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3829006ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3830354ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3947593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3948922ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 3950249ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4067594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4069963ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4071420ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4187594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4188948ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4190283ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4307594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4309116ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4310913ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4427595ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4429865ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4432196ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4547593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4549285ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4552332ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4667594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4669844ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4672457ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4787594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4789165ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4791096ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4907608ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4909667ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 4912471ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5027593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5029910ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5031524ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5147593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5148931ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5150252ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5267594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5268904ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5270236ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5387595ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5388922ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5390237ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5507595ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5508986ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5510320ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5627594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5628923ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5630241ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5747594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5748928ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5750255ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5867594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5868993ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5870317ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5987593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5988921ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 5990299ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6107593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6108935ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6110258ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6227594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6229172ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6232484ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6347593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6349112ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6352229ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6467593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6470501ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6472190ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6587593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6589272ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6592121ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6707594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6708911ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6710223ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6827593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6828924ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6830245ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6947593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6948921ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 6950256ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7067594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7068931ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7070329ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7187595ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7188941ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7190274ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7307593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7309009ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7310396ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7427594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7428943ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7430276ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7547593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7548903ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7550242ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7667594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7669694ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7671813ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7787594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7789111ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7790829ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7907593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7909153ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 7911471ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8027594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8028914ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8030252ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8147593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8148933ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8150246ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8267593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8268980ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8270288ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8387593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8389005ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8390344ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8507594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8508904ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8510234ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8627593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8628937ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8630265ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8747594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8749015ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8750420ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8867593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8869570ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8871030ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8987593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8989051ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 8990472ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9107593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9109162ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9110696ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9227593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9229109ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9231148ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9347593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9349536ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9351640ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9467593ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9468928ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9470262ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9587595ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9588923ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9590241ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9707594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9708938ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9710255ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9827594ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9828921ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[ 9830235ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[16985558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[16987046ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[16988363ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17105557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17107029ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17108366ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17225558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17226896ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17228216ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17345558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17346892ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17348202ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17465557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17466970ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17468293ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17585557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17586883ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17588200ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17705559ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17706887ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17708380ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17825557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17826889ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17828279ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17945557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17946914ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[17948223ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18065558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18067057ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18068375ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18185557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18186896ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18188227ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18305557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18306900ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18308250ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18425558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18426901ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18428228ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18545558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18546968ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18548302ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18665557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18666904ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18668226ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18785557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18786990ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18788386ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18905557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18906909ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[18908314ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19025557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19026907ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19028239ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19145557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19146908ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19148253ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19265557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19266903ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19268225ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19385557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19386910ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19388230ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19505558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19506949ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19508268ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19625558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19626885ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19628294ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19745557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19746901ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19748235ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19865559ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19866889ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19868203ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19985557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19986911ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[19988252ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20105557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20106901ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20108218ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20225557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20226953ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20228271ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20345557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20346957ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20348277ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20465557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20466876ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20468216ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20585557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20586994ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20588401ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20705557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20706971ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20708381ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20825557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20826889ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20828233ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20945558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20946961ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[20948292ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21065557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21066967ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21068304ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21185557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21186920ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21188340ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21305558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21306953ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21308280ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21425557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21427060ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21428386ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21545557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21546896ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21548239ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21665557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21666996ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21668353ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21785558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21786928ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21788331ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21905557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21906903ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[21908336ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22025558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22026965ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22028305ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22145557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22146896ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22148216ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22265558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22266886ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22268251ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22385557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22386962ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22388305ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22505557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22506881ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22508299ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22625558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22626966ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22628298ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22745558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22746893ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22748217ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22865557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22866888ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22868336ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22985560ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22986908ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[22988233ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23105557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23106965ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23108294ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23225557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23226899ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23228302ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23345558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23346896ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23348239ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23465557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23466893ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23468345ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23585557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23586895ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23588294ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23705557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23706898ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23708245ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23825557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23826921ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23828323ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23945557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23946958ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[23948370ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24065557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24066879ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24068215ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24185557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24187008ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24188339ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24305557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24306909ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24308261ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24425557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24426875ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24428291ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24545557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24546974ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24548301ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24665558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24666883ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24668209ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24785558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24786963ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24788307ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24905558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24906911ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[24908312ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25025558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25026961ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25028293ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25145557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25146899ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25148241ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25265557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25266908ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25268254ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25385558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25386902ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25388222ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25505557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25506901ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25508241ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25625557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25626887ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25628215ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25745557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25746960ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25748377ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25865560ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25866969ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25868299ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25985559ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25986895ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[25988223ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26105558ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26106888ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26108278ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26225557ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26226891ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26228218ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26345139ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26346443ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26347836ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26465138ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26466502ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26467859ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26585138ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26586504ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26587917ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26704702ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26706030ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26707361ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26824701ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26826099ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26827434ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26944701ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26946094ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[26947448ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27064702ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27066046ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27067375ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27184701ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27186126ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27187476ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27303693ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27305028ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27306443ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27422756ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27424122ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27425503ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27541941ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27543298ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27544742ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27660490ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27661842ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27663176ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27778806ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27780177ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27781503ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27897311ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27898693ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[27900069ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28015281ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28016635ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28017985ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28133813ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28135182ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28136622ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28251615ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28252959ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28254313ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28369668ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28371020ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28372358ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28488167ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28489504ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28490851ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28606296ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28607642ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28609081ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28724143ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28725578ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28726936ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28842888ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28844226ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28845573ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28961157ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28962501ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[28963839ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29079789ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29081224ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29082558ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29198265ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29199685ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29201042ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29316169ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29317603ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29318949ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29434630ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29435466ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29436800ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29553032ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29554398ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29555752ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29670338ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29671690ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29673031ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29788678ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29789560ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29790882ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29906497ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29907847ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[29909200ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30024309ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30025672ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30027017ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30142148ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30143523ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30144876ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30260370ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30261735ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30263093ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30377850ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30379226ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30380633ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30495692ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30497107ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30498466ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30613193ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30614523ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30615912ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30730668ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30732093ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30733616ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30848695ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30850058ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30851400ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30966168ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30967548ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[30968990ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31083956ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31085312ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31086657ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31201181ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31202611ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31203962ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31319302ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31320662ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31322036ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31437197ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31438557ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31439263ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31554586ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31555928ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31557342ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31672074ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31673446ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31674862ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31789429ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31790791ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31792143ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31907369ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31908720ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[31910072ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32024701ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32026064ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32027412ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32142123ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32143481ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32144815ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32260461ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32261877ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32263380ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32378822ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32379615ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32381108ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32496565ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32497903ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32499243ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32615579ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32617041ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32618405ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32733420ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32734754ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32736101ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32851559ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32852964ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32854308ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32969599ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32970956ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[32972312ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33086866ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33088231ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33089589ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33204788ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33205451ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33206799ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33322052ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33323388ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33324734ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33439183ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33440528ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33441867ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33556289ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33557657ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33559014ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33674031ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33675412ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33676771ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33791085ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33792423ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33793785ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33907999ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33909354ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[33910783ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34025701ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34027072ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34028421ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34142632ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34143990ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34145334ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34260000ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34261422ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34262856ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34376898ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34378245ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34379590ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34493834ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34495178ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34496521ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34611420ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34612764ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34614097ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34728205ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34729628ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34730995ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34844979ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34846349ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34847699ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34962534ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34963969ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[34964559ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35079208ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35080584ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35081998ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35195988ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35197335ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35198689ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35313357ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35314740ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35316117ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35429959ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35431310ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35432722ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35547378ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35548815ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35550172ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35663917ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35665292ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35666717ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35780375ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35781722ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35783171ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35897723ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35899111ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[35899583ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36014199ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36015552ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36016903ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36131135ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36132566ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36133935ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36247645ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36249019ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36250381ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36364920ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36366356ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36367704ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36482940ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36484290ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36485637ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36600080ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36601510ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36602885ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36719524ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36720878ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36722210ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36837216ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36838559ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36839986ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36954755ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36956100ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[36957505ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37072799ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37074114ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37075531ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37190142ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37191470ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37192907ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37307471ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37308967ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37310334ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37425186ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37426600ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37427937ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37543426ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37544755ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37546067ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37662100ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37663461ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37664873ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37779372ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37780729ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37782060ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37898190ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37899542ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[37900858ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38016375ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38017718ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38019140ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38134262ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38135594ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38136940ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38252017ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38253352ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38254692ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38369265ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38370713ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38372099ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38486502ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38487865ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38489180ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38603721ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38605074ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38606525ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38720759ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38722144ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38723499ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38838442ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38839817ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38841153ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38954715ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38956069ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[38957445ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39071776ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39073157ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39074616ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39188098ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39189586ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39191081ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39304401ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39312967ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39321503ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39421251ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39422612ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39424092ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39538342ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39539701ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39540233ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39654658ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39656016ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39657369ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39770731ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39772085ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39773515ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39887488ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39888829ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[39890231ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40003520ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40005000ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40006335ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40120180ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40121604ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40122985ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40236354ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40237719ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40239072ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40353258ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40354641ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40356011ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40468981ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40470244ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40471490ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40586297ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40587662ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40589009ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40702798ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40704267ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40705688ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40819605ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40820945ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40822451ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40936862ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40938256ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[40938201ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41053200ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41054552ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41055904ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41169249ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41170598ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41171970ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41285266ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41286618ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41288057ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41402490ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41403832ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41405170ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41518107ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41519457ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41520880ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41635120ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41636484ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41637837ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41751157ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41752612ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41753959ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41867045ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41868498ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41869940ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41983703ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41992246ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[41997439ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42099700ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42101048ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42102389ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42216126ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42217486ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42218837ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42332461ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42333790ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42335116ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42448236ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42449608ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42451010ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42565099ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42566613ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42567963ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42680669ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42682095ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42683468ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42796490ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42797908ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42799327ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42912156ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42913508ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[42914860ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43028491ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43029838ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43031174ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43144805ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43146184ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43147535ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43261436ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43262805ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43264181ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43377235ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43378804ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43379122ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43492294ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43493641ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43494997ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43609047ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43610481ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43611912ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43724589ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43725944ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43727306ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43840677ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43842122ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43843478ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43956873ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43957112ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[43958481ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44072434ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44073783ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44075111ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44187692ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44189096ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44190474ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44304340ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44305683ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44307114ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44419266ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44420674ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44422016ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44534814ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44536166ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44537501ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44651485ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44652806ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44654238ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44767984ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44767648ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44769055ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44882932ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44884301ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44885667ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44998330ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[44999674ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45001074ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45113487ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45114851ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45116224ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45229906ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45237381ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45245928ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45344916ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45346526ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45347901ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45459991ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45461358ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45462719ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45575736ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45577075ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45578426ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45690700ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45692048ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45693392ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45806966ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45808355ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45809716ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45921895ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45923274ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[45924653ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46036615ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46037968ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46039331ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46152231ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46153602ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46155029ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46267928ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46269320ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46270677ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46382770ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46384131ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46385565ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46498357ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46499742ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46501182ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46613173ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46614549ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46615966ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46729225ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46730753ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46730756ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46843951ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46845359ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46846746ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46958602ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46960145ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[46961522ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47073181ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47074524ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47075940ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47189176ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47190526ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47191904ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47303724ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47305068ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47306429ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47418195ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47419554ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47420895ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47533947ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47535324ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47536688ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47648473ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47649851ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47651244ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47762860ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47764205ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47765746ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47878580ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47879955ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47881321ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47993023ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47994400ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[47995773ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48107335ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48108701ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48110221ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48222552ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48223986ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48225363ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48338438ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48339782ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48341133ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48453819ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48455185ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48456540ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48572052ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48573354ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48574670ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48688673ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48690023ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48691366ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48805062ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48806400ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48806735ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48920845ms] [LOG] [MarketService] Fetching data for SPY from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48922184ms] [LOG] [MarketService] Fetching data for QQQ from Backend... @ http://localhost:3000/services/marketDataService.ts:29
+[48923566ms] [LOG] [MarketService] Fetching data for DIA from Backend... @ http://localhost:3000/services/marketDataService.ts:29
