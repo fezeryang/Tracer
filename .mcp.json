@@ -8,7 +8,10 @@
 		},
 		"tavily": {
 			"type": "http",
-			"url": "https://mcp.tavily.com/mcp/?tavilyApiKey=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"
+			"url": "https://mcp.tavily.com/mcp/",
+			"headers": {
+				"Authorization": "Bearer ${TAVILY_API_KEY}"
+			}
 		}
 	}
 }
